@@ -14,6 +14,7 @@ import {
 import {
   AlertCircle,
   Bookmark,
+  ChevronDown,
   Compass,
   ExternalLink,
   LayoutGrid,
@@ -22,6 +23,7 @@ import {
   Map as MapIcon,
   Plus,
   Search,
+  SlidersHorizontal,
   Sparkles,
 } from 'lucide-react';
 import {
@@ -97,6 +99,7 @@ export default function App() {
   const [sortBy, setSortBy] = useState<SortOption>('rating_desc');
   const [viewMode, setViewMode] = useState<'grid' | 'split'>('grid');
   const [showBookmarksOnly, setShowBookmarksOnly] = useState(false);
+  const [showAdvancedFilters, setShowAdvancedFilters] = useState(false);
   const [displayLimit, setDisplayLimit] = useState(36);
 
   // Live Google Places state (session-only in-memory enrichment + district discovery)
@@ -668,6 +671,9 @@ export default function App() {
     [mergedRestaurants, selectedDetailKey]
   );
 
+  const activeAdvancedFilterCount =
+    (selectedSource !== 'all' ? 1 : 0) + (selectedYear !== 'all' ? 1 : 0);
+
   return (
     <div className="app-root">
       <header className="site-header">
@@ -678,7 +684,7 @@ export default function App() {
             </div>
             <div>
               <div className="brand-title">尋味台灣</div>
-              <div className="brand-sub">台灣縣市分區 × 公信力出處 × 即時 Google 星等檢索</div>
+              <div className="brand-sub">台灣縣市分區 × 權威美食 × 即時 Google 星等</div>
             </div>
           </div>
 
@@ -689,8 +695,9 @@ export default function App() {
               className={`header-btn ${showBookmarksOnly ? 'active' : ''}`}
               onClick={() => setShowBookmarksOnly((prev) => !prev)}
             >
-              <Bookmark size={15} />
-              口袋名單
+              <Bookmark size={14} />
+              <span className="btn-label-full">口袋名單</span>
+              <span className="btn-label-short">口袋</span>
               {bookmarks.length > 0 && <span className="count-dot">{bookmarks.length}</span>}
             </button>
 
@@ -700,8 +707,9 @@ export default function App() {
               className="header-btn header-btn-primary"
               onClick={() => setIsSubmitModalOpen(true)}
             >
-              <Plus size={15} />
-              投稿權威出處
+              <Plus size={14} />
+              <span className="btn-label-full">投稿美食</span>
+              <span className="btn-label-short">投稿</span>
             </button>
 
             {user ? (
@@ -709,7 +717,7 @@ export default function App() {
                 {user.photoURL && (
                   <img src={user.photoURL} alt={user.displayName || 'User'} className="user-avatar" />
                 )}
-                <span>{user.displayName || user.email}</span>
+                <span className="user-name-text">{user.displayName || user.email}</span>
                 <button type="button" className="user-signout-btn" onClick={signOutUser}>
                   登出
                 </button>
@@ -721,8 +729,9 @@ export default function App() {
                 className="header-btn"
                 onClick={handleGoogleSignIn}
               >
-                <LogIn size={15} />
-                Google 登入
+                <LogIn size={14} />
+                <span className="btn-label-full">Google 登入</span>
+                <span className="btn-label-short">登入</span>
               </button>
             )}
           </div>
@@ -730,48 +739,6 @@ export default function App() {
       </header>
 
       <main className="main-container">
-        {/* Editorial Hero */}
-        <section className="hero-banner">
-          <h1 className="hero-title">有憑有據的台灣美食地圖</h1>
-          <p className="hero-desc">
-            收錄 <strong>2022–2026 歷屆《臺灣米其林指南》</strong>、<strong>2023–2026《500碗》</strong>與<strong>葉穎儒 1,097 間美食清單</strong>，並全面透過 Google 地圖過濾永久歇業店家。支援台灣 22 縣市 × 368 行政區與 <code>$</code>～<code>$$$$</code> 價位篩選，即時串聯 Google 星等與顧客評論。
-          </p>
-          <div className="hero-source-links">
-            <a
-              href="https://guide.michelin.com/tw/zh_TW"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hero-ref-link"
-            >
-              《臺灣米其林指南 2022–2026》官網 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hero-ref-link"
-            >
-              葉穎儒 1,097 間 Google 美食清單 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://500times.udn.com/wtimes/story/122412/9754110"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hero-ref-link"
-            >
-              《500盤 2026》第六屆名單 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://500times.udn.com/wtimes/story/123497/9547367"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hero-ref-link"
-            >
-              《500碗 2023–2026》歷屆名單 <ExternalLink size={12} />
-            </a>
-          </div>
-        </section>
-
         {/* Auth / API / DB Alerts */}
         {authBanner && (
           <div className="inline-alert" role="alert">
@@ -809,152 +776,180 @@ export default function App() {
         {/* Search & Filter Panel */}
         <section className="search-panel" aria-label="美食搜尋與篩選條件">
           <div className="filter-primary-row">
-            <div className="control-group">
-              <label htmlFor="select-city">台灣縣市</label>
-              <select
-                id="select-city"
-                className="control-select"
-                value={selectedCity}
-                onChange={(e) => handleCityChange(e.target.value)}
-              >
-                <option value="">全台 22 縣市</option>
-                {TAIWAN_CITIES.map((c) => (
-                  <option key={c.name} value={c.name}>
-                    {c.name}（{c.regionGroup}）
+            <div className="region-select-pair">
+              <div className="control-group">
+                <label htmlFor="select-city">縣市</label>
+                <select
+                  id="select-city"
+                  className="control-select"
+                  value={selectedCity}
+                  onChange={(e) => handleCityChange(e.target.value)}
+                >
+                  <option value="">全台 22 縣市</option>
+                  {TAIWAN_CITIES.map((c) => (
+                    <option key={c.name} value={c.name}>
+                      {c.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="control-group">
+                <label htmlFor="select-district">行政區</label>
+                <select
+                  id="select-district"
+                  className="control-select"
+                  value={selectedDistrict}
+                  disabled={!currentCityObj}
+                  onChange={(e) => setSelectedDistrict(e.target.value)}
+                >
+                  <option value="">
+                    {currentCityObj ? `全部行政區` : '請先選縣市'}
                   </option>
-                ))}
-              </select>
+                  {currentCityObj?.districts.map((d) => (
+                    <option key={d} value={d}>
+                      {d}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
 
-            <div className="control-group">
-              <label htmlFor="select-district">行政區／鄉鎮市</label>
-              <select
-                id="select-district"
-                className="control-select"
-                value={selectedDistrict}
-                disabled={!currentCityObj}
-                onChange={(e) => setSelectedDistrict(e.target.value)}
+            <div className="keyword-action-pair">
+              <div className="control-group keyword-group">
+                <label htmlFor="input-keyword">關鍵字</label>
+                <input
+                  id="input-keyword"
+                  type="search"
+                  className="control-input"
+                  placeholder="搜尋店名、料理或標籤（例：牛肉湯、壽司、必比登）"
+                  value={keyword}
+                  onChange={(e) => setKeyword(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' && selectedCity) handleDiscoverDistrict();
+                  }}
+                />
+              </div>
+
+              <button
+                type="button"
+                id="btn-discover-google"
+                className="discover-cta-btn"
+                disabled={discovering}
+                onClick={handleDiscoverDistrict}
               >
-                <option value="">
-                  {currentCityObj ? `全部${currentCityObj.name}行政區` : '請先選擇縣市'}
-                </option>
-                {currentCityObj?.districts.map((d) => (
-                  <option key={d} value={d}>
-                    {d}
-                  </option>
-                ))}
-              </select>
+                {discovering ? (
+                  <>
+                    <Loader2 size={15} className="spin" /> 探索中…
+                  </>
+                ) : (
+                  <>
+                    <Compass size={15} /> Google 探索該區
+                  </>
+                )}
+              </button>
             </div>
-
-            <div className="control-group">
-              <label htmlFor="input-keyword">餐廳名、菜系或推薦者關鍵字</label>
-              <input
-                id="input-keyword"
-                type="search"
-                className="control-input"
-                placeholder="例如：壽司、牛肉湯、滷肉飯、三連霸、必比登…"
-                value={keyword}
-                onChange={(e) => setKeyword(e.target.value)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' && selectedCity) handleDiscoverDistrict();
-                }}
-              />
-            </div>
-
-            <button
-              type="button"
-              id="btn-discover-google"
-              className="discover-cta-btn"
-              disabled={discovering}
-              onClick={handleDiscoverDistrict}
-            >
-              {discovering ? (
-                <>
-                  <Loader2 size={16} className="spin" /> 即時探索中…
-                </>
-              ) : (
-                <>
-                  <Compass size={16} /> 即時探索該區 Google 美食
-                </>
-              )}
-            </button>
           </div>
 
           <div className="filter-secondary-row">
-            <div className="filter-strip">
-              <span className="strip-label">預估價位</span>
-              <div className="chip-group">
-                <button
-                  type="button"
-                  className={`price-pill ${selectedPrices.length === 0 ? 'active' : ''}`}
-                  onClick={() => setSelectedPrices([])}
-                >
-                  <strong>不限價位</strong>
-                </button>
-                {PRICE_TIERS.map((p) => {
-                  const active = selectedPrices.includes(p.tier);
-                  return (
-                    <button
-                      key={p.tier}
-                      type="button"
-                      className={`price-pill ${active ? 'active' : ''}`}
-                      onClick={() => togglePriceTier(p.tier)}
-                    >
-                      <strong>{p.symbol}</strong>
-                      <span>{p.rangeText}</span>
-                    </button>
-                  );
-                })}
+            <div className="filter-price-bar">
+              <div className="filter-strip">
+                <span className="strip-label">價位</span>
+                <div className="chip-group">
+                  <button
+                    type="button"
+                    className={`price-pill ${selectedPrices.length === 0 ? 'active' : ''}`}
+                    onClick={() => setSelectedPrices([])}
+                  >
+                    <strong>不限</strong>
+                  </button>
+                  {PRICE_TIERS.map((p) => {
+                    const active = selectedPrices.includes(p.tier);
+                    return (
+                      <button
+                        key={p.tier}
+                        type="button"
+                        className={`price-pill ${active ? 'active' : ''}`}
+                        onClick={() => togglePriceTier(p.tier)}
+                        title={p.rangeText}
+                      >
+                        <strong>{p.symbol}</strong>
+                        <span className="price-pill-range">{p.rangeText}</span>
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
+
+              <button
+                type="button"
+                className={`advanced-filter-toggle ${showAdvancedFilters || activeAdvancedFilterCount > 0 ? 'active' : ''}`}
+                aria-expanded={showAdvancedFilters}
+                onClick={() => setShowAdvancedFilters((prev) => !prev)}
+              >
+                <SlidersHorizontal size={13} />
+                <span>來源・年份</span>
+                {activeAdvancedFilterCount > 0 && (
+                  <span className="count-dot">{activeAdvancedFilterCount}</span>
+                )}
+                <ChevronDown
+                  size={14}
+                  className={showAdvancedFilters ? 'chevron-rotated' : ''}
+                />
+              </button>
             </div>
 
-            <div className="filter-strip">
-              <span className="strip-label">公信力出處</span>
-              <div className="chip-group">
-                {[
-                  { id: 'all', label: '全部來源' },
-                  { id: 'michelin_star', label: '米其林星級' },
-                  { id: 'michelin_bib', label: '必比登推介' },
-                  { id: 'michelin_selected', label: '米其林入選' },
-                  { id: 'curator_map', label: '葉穎儒清單' },
-                  { id: '500_awards', label: '500盤 / 500碗' },
-                  { id: 'community', label: '社群驗證投稿' },
-                  { id: 'live_google', label: '已載入 Google 評分' },
-                ].map((opt) => (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    className={`source-filter-pill ${selectedSource === opt.id ? 'active' : ''}`}
-                    onClick={() => setSelectedSource(opt.id)}
-                  >
-                    {opt.label}
-                  </button>
-                ))}
-              </div>
-            </div>
+            {showAdvancedFilters && (
+              <div className="advanced-filters-panel">
+                <div className="filter-strip">
+                  <span className="strip-label">推薦標籤</span>
+                  <div className="chip-group">
+                    {[
+                      { id: 'all', label: '全部' },
+                      { id: 'michelin_star', label: '米其林星級' },
+                      { id: 'michelin_bib', label: '必比登' },
+                      { id: 'michelin_selected', label: '米其林入選' },
+                      { id: '500_awards', label: '500盤 / 500碗' },
+                      { id: 'curator_map', label: '葉穎儒清單' },
+                      { id: 'community', label: '社群投稿' },
+                      { id: 'live_google', label: '已查 Google 評分' },
+                    ].map((opt) => (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        className={`source-filter-pill ${selectedSource === opt.id ? 'active' : ''}`}
+                        onClick={() => setSelectedSource(opt.id)}
+                      >
+                        {opt.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
 
-            <div className="filter-strip">
-              <span className="strip-label">入選年份</span>
-              <div className="chip-group">
-                {[
-                  { id: 'all', label: '2022–2026 全部年份' },
-                  { id: '2026', label: '2026' },
-                  { id: '2025', label: '2025' },
-                  { id: '2024', label: '2024' },
-                  { id: '2023', label: '2023' },
-                  { id: '2022', label: '2022' },
-                ].map((yr) => (
-                  <button
-                    key={yr.id}
-                    type="button"
-                    className={`source-filter-pill ${selectedYear === yr.id ? 'active' : ''}`}
-                    onClick={() => setSelectedYear(yr.id)}
-                  >
-                    {yr.label}
-                  </button>
-                ))}
+                <div className="filter-strip">
+                  <span className="strip-label">入選年份</span>
+                  <div className="chip-group">
+                    {[
+                      { id: 'all', label: '全部年份' },
+                      { id: '2026', label: '2026' },
+                      { id: '2025', label: '2025' },
+                      { id: '2024', label: '2024' },
+                      { id: '2023', label: '2023' },
+                      { id: '2022', label: '2022' },
+                    ].map((yr) => (
+                      <button
+                        key={yr.id}
+                        type="button"
+                        className={`source-filter-pill ${selectedYear === yr.id ? 'active' : ''}`}
+                        onClick={() => setSelectedYear(yr.id)}
+                      >
+                        {yr.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </section>
 
@@ -962,7 +957,7 @@ export default function App() {
         <section className="results-toolbar">
           <div className="results-summary">
             <span className="results-count">
-              {showBookmarksOnly ? '我的口袋名單：' : '符合條件共 '}
+              {showBookmarksOnly ? '我的口袋名單：' : '共 '}
               <strong>{visibleRestaurants.length}</strong> 間餐廳
             </span>
 
@@ -976,11 +971,11 @@ export default function App() {
               >
                 {batchEnriching ? (
                   <>
-                    <Loader2 size={14} className="spin" /> 載入 Google 星等中…
+                    <Loader2 size={14} className="spin" /> 載入星等中…
                   </>
                 ) : (
                   <>
-                    <Sparkles size={14} /> 載入前 {Math.min(6, unenrichedVisibleCount)} 間即時 Google 星等排名
+                    <Sparkles size={14} /> 載入前 {Math.min(6, unenrichedVisibleCount)} 間 Google 星等
                   </>
                 )}
               </button>
@@ -997,7 +992,7 @@ export default function App() {
             >
               <option value="rating_desc">依 Google 星等（高 → 低）</option>
               <option value="reviews_desc">依 Google 評論數（多 → 少）</option>
-              <option value="authority_desc">依公信力背書優先</option>
+              <option value="authority_desc">依推薦標籤優先</option>
               <option value="price_asc">依預估價位（低 → 高）</option>
             </select>
 
@@ -1014,7 +1009,7 @@ export default function App() {
                 className={viewMode === 'split' ? 'active' : ''}
                 onClick={() => setViewMode('split')}
               >
-                <MapIcon size={14} /> 地圖並排
+                <MapIcon size={14} /> 地圖
               </button>
             </div>
           </div>
@@ -1024,18 +1019,18 @@ export default function App() {
         {curatedLoading ? (
           <div className="empty-state">
             <Loader2 size={28} className="spin" />
-            <p>正在載入台灣權威美食名錄…</p>
+            <p>正在載入台灣美食名錄…</p>
           </div>
         ) : (
           <div className={`content-layout view-${viewMode}`}>
             <div className="cards-column">
               {visibleRestaurants.length === 0 ? (
                 <div className="empty-state">
-                  <h3>目前此篩選條件尚無已收錄的權威名單</h3>
+                  <h3>目前篩選條件尚無已收錄餐廳</h3>
                   <p>
-                    你可以直接點擊下方按鈕，透過 Google 地圖即時探索
+                    可直接點擊下方按鈕，透過 Google 地圖即時探索
                     {selectedCity ? `「${selectedCity}${selectedDistrict}」` : '該區域'}
-                    的高評分餐廳，或投稿你私藏的公信力美食出處！
+                    的高評分餐廳。
                   </p>
                   <button
                     type="button"
@@ -1091,35 +1086,129 @@ export default function App() {
         )}
       </main>
 
-      <footer className="site-footer">
+      <footer className="site-footer" id="sources-directory">
         <div className="footer-inner">
-          <div className="footer-refs">
-            <strong>主要公信力參考來源：</strong>
-            <a href="https://guide.michelin.com/tw/zh_TW" target="_blank" rel="noopener noreferrer">
-              《臺灣米其林指南 2026》 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              葉穎儒 Google 地圖收藏清單 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://500times.udn.com/wtimes/story/122412/9754110"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              《500盤 2026》 <ExternalLink size={12} />
-            </a>
-            <a
-              href="https://500times.udn.com/wtimes/story/123497/9547367"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              《500碗 2026》 <ExternalLink size={12} />
-            </a>
+          <div className="footer-sources-header">
+            <h2 className="footer-sources-title">資料來源與權威出處</h2>
+            <p className="footer-sources-note">
+              收錄 2022–2026 歷屆官方評鑑榜單與美食達人地圖清單，每週一凌晨 02:00 自動比對 Google 地圖營業狀態，點開任一餐廳亦可即時查看最新 Google 星等、評論與原始出處連結。
+            </p>
           </div>
+
+          <div className="footer-sources-grid">
+            <div className="footer-source-group">
+              <h3>《臺灣米其林指南》2022–2026</h3>
+              <ul>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW" target="_blank" rel="noopener noreferrer">
+                    臺灣米其林指南官網總覽 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list" target="_blank" rel="noopener noreferrer">
+                    2026 完整名單（星級／必比登／入選） <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026" target="_blank" rel="noopener noreferrer">
+                    2026 星級餐廳名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list" target="_blank" rel="noopener noreferrer">
+                    2026 必比登推介名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-guide-taiwan-2025-bib-gourmand-selection" target="_blank" rel="noopener noreferrer">
+                    2025 必比登推介名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-guide-taiwan-starred-restaurant-2024" target="_blank" rel="noopener noreferrer">
+                    2024 星級餐廳名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-guide-taiwan-2024-bib-gourmand-selection" target="_blank" rel="noopener noreferrer">
+                    2024 必比登推介名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-guide-taiwan-starred-restaurant-2023" target="_blank" rel="noopener noreferrer">
+                    2023 星級餐廳名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://guide.michelin.com/tw/zh_TW/article/news-and-views/michelin-guide-taipei-taichung-tainan-kaohsiung-2022-bib-gourmand-selection" target="_blank" rel="noopener noreferrer">
+                    2022 必比登推介名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div className="footer-source-group">
+              <h3>《500碗》2023–2026 ＆《500盤》</h3>
+              <ul>
+                <li>
+                  <a href="https://500times.udn.com/wtimes/story/123497/9547367" target="_blank" rel="noopener noreferrer">
+                    《500碗 2026》第四屆完整得獎名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://500times.udn.com/wtimes/story/123497/8882851" target="_blank" rel="noopener noreferrer">
+                    《500碗 2025》第三屆得獎與三連霸名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://500times.udn.com/wtimes/story/123497/8165823" target="_blank" rel="noopener noreferrer">
+                    《500碗 2024》第二屆得獎名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://500times.udn.com/wtimes/story/123497/7206408" target="_blank" rel="noopener noreferrer">
+                    《500碗 2023》第一屆完整得獎名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://500times.udn.com/wtimes/story/122412/9754110" target="_blank" rel="noopener noreferrer">
+                    《500盤 2026》第六屆得獎名單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://500times.udn.com/search/tagging/8787/500%E7%9B%A4" target="_blank" rel="noopener noreferrer">
+                    《500盤》歷屆專題總覽 <ExternalLink size={11} />
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div className="footer-source-group">
+              <h3>達人清單與即時評分來源</h3>
+              <ul>
+                <li>
+                  <a
+                    href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    葉穎儒 1,097 間 Google 地圖美食清單 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">
+                    Google 地圖即時星等、評論數與營業狀態 <ExternalLink size={11} />
+                  </a>
+                </li>
+                <li>
+                  <span className="footer-source-static">
+                    社群驗證投稿（需附公開出處連結）
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
           <div className="footer-legal">
             本網站整合 Google 地圖與即時星等評論資訊，使用本服務即代表同意{' '}
             <a
