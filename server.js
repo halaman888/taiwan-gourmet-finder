@@ -84,7 +84,7 @@ async function ensureSeededFirestore() {
 
     if (ops.length === 0) {
       console.log(`Firestore curated_restaurants up to date (${seedData.length} seeded records).`);
-      return;
+      return { ok: true, totalSeeded: seedData.length, updated: 0 };
     }
 
     for (let i = 0; i < ops.length; i += 400) {
@@ -96,9 +96,23 @@ async function ensureSeededFirestore() {
       await batch.commit();
     }
     console.log(`Synced ${ops.length} Firestore catalog updates (${seedData.length} verified open entries).`);
+    return { ok: true, totalSeeded: seedData.length, updated: ops.length };
   } catch (err) {
-    console.warn('Firestore auto-seed skipped:', err instanceof Error ? err.message : String(err));
+    const message = err instanceof Error ? err.message : String(err);
+    console.warn('Firestore auto-seed skipped:', message);
+    return { ok: false, error: message };
   }
+}
+
+let seedSyncPromise = null;
+function getSeedSyncPromise() {
+  if (!seedSyncPromise) {
+    seedSyncPromise = ensureSeededFirestore().then((res) => {
+      if (!res?.ok) seedSyncPromise = null;
+      return res;
+    });
+  }
+  return seedSyncPromise;
 }
 
 const app = express();
@@ -230,11 +244,15 @@ async function callPlacesApi({ url, fieldMask, body }) {
   }
 }
 
-app.get('/api/health', (_req, res) => {
-  res.json({
+app.get('/api/health', async (req, res) => {
+  const payload = {
     ok: true,
     hasPlacesServerKey: Boolean(process.env.GOOGLE_MAPS_API_KEY),
-  });
+  };
+  if (req.query.sync === '1') {
+    payload.seedSync = await getSeedSyncPromise();
+  }
+  res.json(payload);
 });
 
 // Discover live top restaurants in a Taiwan city + district (+ optional price levels & keyword)
@@ -455,5 +473,5 @@ const port = Number(process.env.PORT || portArg) || 8080;
 const host = process.env.K_SERVICE ? '0.0.0.0' : '127.0.0.1';
 app.listen(port, host, () => {
   console.log(`Taiwan Gourmet Finder listening on http://localhost:${port}`);
-  ensureSeededFirestore();
+  getSeedSyncPromise();
 });
