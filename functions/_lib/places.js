@@ -72,6 +72,7 @@ export function mapPlacePayload(p, includeDetails = false) {
     websiteUri: p.websiteUri || undefined,
     nationalPhoneNumber: p.nationalPhoneNumber || undefined,
     primaryTypeDisplayName: p.primaryTypeDisplayName?.text || undefined,
+    businessStatus: p.businessStatus || undefined,
     openNow:
       typeof p.currentOpeningHours?.openNow === 'boolean'
         ? p.currentOpeningHours.openNow

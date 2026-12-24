@@ -153,6 +153,22 @@ export function RestaurantDetailDrawer({
             </div>
           )}
 
+          {live?.businessStatus === 'CLOSED_PERMANENTLY' && (
+            <div className="inline-alert" role="alert">
+              <AlertCircle size={16} />
+              <span>
+                Google 地圖目前顯示此店家為「永久歇業」，系統將於下次每週一例行查核自動移出名錄。
+              </span>
+            </div>
+          )}
+
+          {live?.businessStatus === 'CLOSED_TEMPORARILY' && (
+            <div className="inline-alert" role="alert">
+              <AlertCircle size={16} />
+              <span>Google 地圖目前顯示此店家為「暫停營業」，前往前建議先確認官方公告。</span>
+            </div>
+          )}
+
           {/* Google Summary Box */}
           <section className="drawer-section google-summary-box">
             <div className="section-label-row">

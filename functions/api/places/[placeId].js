@@ -23,6 +23,7 @@ export async function onRequestGet({ params, env }) {
       'displayName',
       'formattedAddress',
       'location',
+      'businessStatus',
       'rating',
       'userRatingCount',
       'priceLevel',

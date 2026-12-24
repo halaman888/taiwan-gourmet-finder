@@ -186,6 +186,7 @@ function mapPlacePayload(p, includeDetails = false) {
     websiteUri: p.websiteUri || undefined,
     nationalPhoneNumber: p.nationalPhoneNumber || undefined,
     primaryTypeDisplayName: p.primaryTypeDisplayName?.text || undefined,
+    businessStatus: p.businessStatus || undefined,
     openNow:
       typeof p.currentOpeningHours?.openNow === 'boolean'
         ? p.currentOpeningHours.openNow
@@ -325,6 +326,7 @@ app.post('/api/places/enrich', async (req, res) => {
         'displayName',
         'formattedAddress',
         'location',
+        'businessStatus',
         'rating',
         'userRatingCount',
         'priceLevel',
@@ -362,6 +364,7 @@ app.post('/api/places/enrich', async (req, res) => {
       'places.displayName',
       'places.formattedAddress',
       'places.location',
+      'places.businessStatus',
       'places.rating',
       'places.userRatingCount',
       'places.priceLevel',
@@ -418,6 +421,7 @@ app.get('/api/places/:placeId', async (req, res) => {
       'displayName',
       'formattedAddress',
       'location',
+      'businessStatus',
       'rating',
       'userRatingCount',
       'priceLevel',

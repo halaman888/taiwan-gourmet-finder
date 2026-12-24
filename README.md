@@ -34,6 +34,14 @@ Cloudflare Pages 建置完成後會取得 `https://<你的專案名>.pages.dev`�
 1. **Google Maps 瀏覽器金鑰（HTTP 參照網址）**：將 `https://<你的網域>/*` 加入瀏覽器金鑰的允許來源清單。
 2. **Firebase Auth 授權網域**：將 `<你的網域>` 加入 Firebase Authentication 的 Authorized Domains，即可在該網址正常使用 Google 登入。
 
+## 每週一凌晨 2:00 自動查核 Google 地圖營業狀態
+
+本專案已內建 GitHub Actions 排程（`.github/workflows/weekly-verify-open-status.yml`），將於**每週一台灣時間凌晨 02:00（UTC 週日 18:00）**自動透過 Google Places API 查核名單營業狀態，若店家顯示 `CLOSED_PERMANENTLY`（永久歇業）將自動從名錄移除並提交更新：
+
+1. 在 GitHub Repository 進入 **Settings → Secrets and variables → Actions → New repository secret**。
+2. 新增 Secret：Name 填 `GOOGLE_MAPS_API_KEY`，Value 貼上你的 Google Maps Server Key（限縮為 `places.googleapis.com`）。
+3. 之後每週一凌晨 2:00 會自動增量驗證並推回 `main`（觸發 Cloudflare Pages 自動更新），也可隨時在 GitHub **Actions** 頁面手動按 **Run workflow** 執行。
+
 ## 本地開發
 
 ```bash

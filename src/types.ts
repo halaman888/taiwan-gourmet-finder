@@ -59,6 +59,7 @@ export interface LiveGooglePlaceData {
   websiteUri?: string;
   nationalPhoneNumber?: string;
   primaryTypeDisplayName?: string;
+  businessStatus?: string;
   openNow?: boolean;
   weekdayDescriptions?: string[];
   editorialSummary?: string;

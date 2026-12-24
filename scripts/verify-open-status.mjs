@@ -13,9 +13,14 @@ try {
 
 const API_KEY = process.env.GOOGLE_MAPS_API_KEY;
 if (!API_KEY) {
-  console.error('Missing GOOGLE_MAPS_API_KEY in .env');
+  console.error('Missing GOOGLE_MAPS_API_KEY environment variable.');
   process.exit(1);
 }
+
+const args = process.argv.slice(2);
+const maxArg = args.find((a) => a.startsWith('--max='));
+const MAX_CHECKS = maxArg ? Math.max(1, Number(maxArg.split('=')[1]) || 85) : 85;
+const seedPath = path.join(rootDir, 'data', 'seedRestaurants.json');
 
 const TAIWAN_CITIES = [
   { name: '台北市', districts: ['中正區','大同區','中山區','松山區','大安區','萬華區','信義區','士林區','北投區','內湖區','南港區','文山區'] },
@@ -53,7 +58,30 @@ function parseCityDistrict(address, fallbackCity, fallbackDistrict) {
   return { city: fallbackCity, district: fallbackDistrict };
 }
 
-async function verifyPlace(item) {
+async function verifyItem(item) {
+  if (item.googlePlaceId) {
+    const u = new URL(
+      `https://places.googleapis.com/v1/places/${encodeURIComponent(item.googlePlaceId)}`
+    );
+    u.searchParams.set('languageCode', 'zh-TW');
+    u.searchParams.set('regionCode', 'TW');
+    const resp = await fetch(u.toString(), {
+      method: 'GET',
+      headers: {
+        'X-Goog-Api-Key': API_KEY,
+        'X-Goog-FieldMask': 'id,displayName,businessStatus,formattedAddress',
+        'X-Goog-Maps-Solution-ID': 'gmp_git_agentskills_v1',
+      },
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok) {
+      const err = new Error(data?.error?.message || `HTTP ${resp.status}`);
+      err.status = resp.status;
+      throw err;
+    }
+    return data?.id ? data : null;
+  }
+
   const query = `${item.name} ${item.city}${item.district || ''} 台灣`.trim();
   const resp = await fetch('https://places.googleapis.com/v1/places:searchText', {
     method: 'POST',
@@ -79,76 +107,56 @@ async function verifyPlace(item) {
   return data?.places?.[0] || null;
 }
 
-const candidatesPath = process.argv[2];
-const outSeedPath = path.join(rootDir, 'data', 'seedRestaurants.json');
-const outReportPath = process.argv[3];
+const catalog = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
+const today = new Date().toISOString().slice(0, 10);
 
-const candidates = JSON.parse(fs.readFileSync(candidatesPath, 'utf8'));
-const verified = [];
-const excluded = [];
-const unverified = [];
-const verifiedDate = new Date().toISOString().slice(0, 10);
+// Prioritize unverified entries first, then oldest-verified entries
+const indicesToCheck = catalog
+  .map((item, idx) => ({ idx, verifiedAt: item.mapsVerifiedAt || '' }))
+  .sort((a, b) => a.verifiedAt.localeCompare(b.verifiedAt))
+  .slice(0, MAX_CHECKS)
+  .map((x) => x.idx);
 
-for (let i = 0; i < candidates.length; i++) {
-  const item = candidates[i];
+const removedIds = new Set();
+let checked = 0;
+let operational = 0;
+let tempClosed = 0;
+let permClosed = 0;
+
+for (const idx of indicesToCheck) {
+  const item = catalog[idx];
   try {
-    const match = await verifyPlace(item);
+    const match = await verifyItem(item);
+    checked++;
     if (!match) {
-      unverified.push({ id: item.id, name: item.name, city: item.city, reason: 'NOT_FOUND' });
-      console.log(`[${i + 1}/${candidates.length}] NOT_FOUND: ${item.name} (${item.city})`);
+      item.mapsVerifiedAt = today;
       continue;
     }
     const status = match.businessStatus || 'UNKNOWN';
     if (status === 'CLOSED_PERMANENTLY') {
-      excluded.push({
-        id: item.id,
-        name: item.name,
-        city: item.city,
-        matchedName: match.displayName?.text,
-        businessStatus: status,
-        formattedAddress: match.formattedAddress,
-      });
-      console.log(`[${i + 1}/${candidates.length}] EXCLUDED (CLOSED_PERMANENTLY): ${item.name} -> ${match.displayName?.text}`);
+      removedIds.add(item.id);
+      permClosed++;
+      console.log(`[REMOVED CLOSED_PERMANENTLY] ${item.name} (${item.city})`);
       continue;
     }
     const parsed = parseCityDistrict(match.formattedAddress, item.city, item.district);
-    verified.push({
-      ...item,
-      city: parsed.city,
-      district: parsed.district || item.district,
-      googlePlaceId: match.id,
-      mapsVerifiedStatus: status,
-      mapsVerifiedAt: verifiedDate,
-    });
-    if ((i + 1) % 15 === 0 || status !== 'OPERATIONAL') {
-      console.log(`[${i + 1}/${candidates.length}] ${status}: ${item.name} -> ${parsed.city}${parsed.district}`);
-    }
+    item.city = parsed.city;
+    item.district = parsed.district || item.district;
+    item.googlePlaceId = match.id;
+    item.mapsVerifiedStatus = status;
+    item.mapsVerifiedAt = today;
+    if (status === 'OPERATIONAL') operational++;
+    else if (status === 'CLOSED_TEMPORARILY') tempClosed++;
   } catch (err) {
-    console.error(`[${i + 1}/${candidates.length}] ERROR (${err.status || 'NET'}): ${item.name} - ${err.message}`);
+    console.error(`[HALT ${err.status || 'NET'}] ${item.name}: ${err.message}`);
     if (err.status === 429 || err.status === 403 || err.status === 400) {
-      console.error('Halting verification immediately due to API limit/permission error (no retries).');
       break;
     }
-    unverified.push({ id: item.id, name: item.name, city: item.city, reason: err.message });
   }
 }
 
-fs.writeFileSync(outSeedPath, JSON.stringify(verified, null, 2) + '\n');
-fs.writeFileSync(
-  outReportPath,
-  JSON.stringify(
-    {
-      verifiedDate,
-      totalCandidates: candidates.length,
-      verifiedCount: verified.length,
-      excludedCount: excluded.length,
-      unverifiedCount: unverified.length,
-      excluded,
-      unverified,
-    },
-    null,
-    2
-  ) + '\n'
+const updated = catalog.filter((item) => !removedIds.has(item.id));
+fs.writeFileSync(seedPath, JSON.stringify(updated, null, 2) + '\n');
+console.log(
+  `Weekly verification finished: checked=${checked}, operational=${operational}, tempClosed=${tempClosed}, removedPermanentlyClosed=${permClosed}, remainingTotal=${updated.length}`
 );
-
-console.log(`\nDONE! Verified open: ${verified.length}, Excluded permanently closed: ${excluded.length}, Not found/unverified: ${unverified.length}`);

@@ -5,6 +5,7 @@ import {
   collection,
   deleteDoc,
   doc,
+  getDocs,
   onSnapshot,
   query,
   where,
@@ -96,6 +97,7 @@ export default function App() {
   const [sortBy, setSortBy] = useState<SortOption>('rating_desc');
   const [viewMode, setViewMode] = useState<'grid' | 'split'>('grid');
   const [showBookmarksOnly, setShowBookmarksOnly] = useState(false);
+  const [displayLimit, setDisplayLimit] = useState(36);
 
   // Live Google Places state (session-only in-memory enrichment + district discovery)
   const [liveByCuratedId, setLiveByCuratedId] = useState<Record<string, LiveGooglePlaceData>>({});
@@ -110,13 +112,14 @@ export default function App() {
   const [selectedDetailKey, setSelectedDetailKey] = useState<string | null>(null);
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
 
-  // Subscribe to public curated_restaurants catalog in Firestore
+  // Fetch public curated_restaurants catalog once on mount to avoid reconnect read bursts on 800+ docs
   useEffect(() => {
+    let cancelled = false;
     setCuratedLoading(true);
     const colRef = collection(db, 'curated_restaurants');
-    const unsub = onSnapshot(
-      colRef,
-      (snap) => {
+    getDocs(colRef)
+      .then((snap) => {
+        if (cancelled) return;
         const docs: CuratedRestaurant[] = snap.docs.map((d) => {
           const data = d.data();
           return {
@@ -142,8 +145,9 @@ export default function App() {
         setCuratedList(docs);
         setCuratedLoading(false);
         setFirestoreError(null);
-      },
-      (err) => {
+      })
+      .catch((err) => {
+        if (cancelled) return;
         setCuratedLoading(false);
         setFirestoreError('讀取精選餐廳資料庫時發生權限或連線錯誤。');
         try {
@@ -151,9 +155,10 @@ export default function App() {
         } catch {
           // Structured error logged in handleFirestoreError
         }
-      }
-    );
-    return () => unsub();
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   // Auth listener + private bookmarks subscription ONLY when signed in
@@ -308,7 +313,8 @@ export default function App() {
     }
 
     try {
-      await addDoc(collection(db, 'curated_restaurants'), {
+      const createdAt = new Date().toISOString();
+      const newDocPayload = {
         name: payload.name,
         city: payload.city,
         district: payload.district,
@@ -331,8 +337,17 @@ export default function App() {
         isSeeded: false,
         ownerId: activeUser.uid,
         contributorName: activeUser.displayName || '美食貢獻者',
-        createdAt: new Date().toISOString(),
-      });
+        createdAt,
+      };
+      const docRef = await addDoc(collection(db, 'curated_restaurants'), newDocPayload);
+      setCuratedList((prev) => [
+        {
+          id: docRef.id,
+          ...newDocPayload,
+          city: normalizeCityName(payload.city),
+        },
+        ...prev,
+      ]);
     } catch (err) {
       handleFirestoreError(err, OperationType.CREATE, 'curated_restaurants');
     }
@@ -341,6 +356,7 @@ export default function App() {
   const handleDeleteSubmission = async (curatedId: string) => {
     try {
       await deleteDoc(doc(db, 'curated_restaurants', curatedId));
+      setCuratedList((prev) => prev.filter((item) => item.id !== curatedId));
       setSelectedDetailKey(null);
     } catch (err) {
       try {
@@ -604,6 +620,19 @@ export default function App() {
     selectedYear,
     keyword,
     sortBy,
+  ]);
+
+  useEffect(() => {
+    setDisplayLimit(36);
+  }, [
+    selectedCity,
+    selectedDistrict,
+    selectedPrices,
+    selectedSource,
+    selectedYear,
+    keyword,
+    sortBy,
+    showBookmarksOnly,
   ]);
 
   const unenrichedVisibleCount = useMemo(
@@ -1018,19 +1047,33 @@ export default function App() {
                   </button>
                 </div>
               ) : (
-                <div className="cards-grid">
-                  {visibleRestaurants.map((item) => (
-                    <RestaurantCard
-                      key={item.key}
-                      item={item}
-                      isBookmarked={bookmarkedKeys.has(item.key)}
-                      isEnriching={Boolean(enrichingKeys[item.key])}
-                      onToggleBookmark={handleToggleBookmark}
-                      onOpenDetail={(r) => setSelectedDetailKey(r.key)}
-                      onQuickEnrich={handleQuickEnrich}
-                    />
-                  ))}
-                </div>
+                <>
+                  <div className="cards-grid">
+                    {visibleRestaurants.slice(0, displayLimit).map((item) => (
+                      <RestaurantCard
+                        key={item.key}
+                        item={item}
+                        isBookmarked={bookmarkedKeys.has(item.key)}
+                        isEnriching={Boolean(enrichingKeys[item.key])}
+                        onToggleBookmark={handleToggleBookmark}
+                        onOpenDetail={(r) => setSelectedDetailKey(r.key)}
+                        onQuickEnrich={handleQuickEnrich}
+                      />
+                    ))}
+                  </div>
+                  {visibleRestaurants.length > displayLimit && (
+                    <div className="load-more-wrap">
+                      <button
+                        type="button"
+                        className="load-more-btn"
+                        onClick={() => setDisplayLimit((prev) => prev + 36)}
+                      >
+                        顯示更多餐廳（已顯示 {Math.min(displayLimit, visibleRestaurants.length)} / 共{' '}
+                        {visibleRestaurants.length} 間）
+                      </button>
+                    </div>
+                  )}
+                </>
               )}
             </div>
 

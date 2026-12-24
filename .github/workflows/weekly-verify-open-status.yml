@@ -1,0 +1,50 @@
+name: Weekly Verify Restaurant Open Status
+
+on:
+  schedule:
+    # Every Monday at 02:00 Asia/Taipei (UTC+8) = Sunday 18:00 UTC
+    - cron: '0 18 * * 0'
+  workflow_dispatch:
+    inputs:
+      max_checks:
+        description: 'Maximum restaurants to verify in this run'
+        required: false
+        default: '85'
+
+permissions:
+  contents: write
+
+jobs:
+  verify-open-status:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify Google Maps businessStatus (exclude CLOSED_PERMANENTLY)
+        env:
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          MAX_CHECKS: ${{ inputs.max_checks || '85' }}
+        run: |
+          if [ -z "${GOOGLE_MAPS_API_KEY}" ]; then
+            echo "Skipping verification: GOOGLE_MAPS_API_KEY secret is not configured in GitHub Repository Secrets."
+            exit 0
+          fi
+          node scripts/verify-open-status.mjs --max="${MAX_CHECKS}"
+
+      - name: Commit and push updated catalog if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet data/seedRestaurants.json; then
+            echo "No changes in data/seedRestaurants.json"
+            exit 0
+          fi
+          git add data/seedRestaurants.json
+          git commit -m "chore(data): weekly Monday 02:00 Google Maps open-status verification"
+          git push
