@@ -518,6 +518,38 @@ textarea {
   flex-wrap: wrap;
 }
 
+.discovery-toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid #c5d6e6;
+  background: #f1f6fb;
+  color: #2c4c6b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.discovery-toggle-pill:hover {
+  border-color: #8cb2d4;
+  background: #e7f1fa;
+}
+
+.discovery-toggle-pill.is-hidden {
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-muted);
+}
+
+.discovery-toggle-pill.is-hidden:hover {
+  border-color: var(--gold);
+  color: var(--ink-primary);
+}
+
 .results-count {
   font-family: var(--font-serif);
   font-size: 15px;

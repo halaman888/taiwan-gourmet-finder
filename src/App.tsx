@@ -18,6 +18,8 @@ import {
   ChevronDown,
   Compass,
   ExternalLink,
+  Eye,
+  EyeOff,
   Info,
   LayoutGrid,
   Loader2,
@@ -98,7 +100,8 @@ export default function App() {
   const [selectedCity, setSelectedCity] = useState<string>('');
   const [selectedDistrict, setSelectedDistrict] = useState<string>('');
   const [selectedPrices, setSelectedPrices] = useState<Array<1 | 2 | 3 | 4>>([]);
-  const [selectedSource, setSelectedSource] = useState<string>('all');
+  const [selectedSources, setSelectedSources] = useState<string[]>([]);
+  const [showLiveDiscovery, setShowLiveDiscovery] = useState(true);
   const [selectedYear, setSelectedYear] = useState<string>('all');
   const [keyword, setKeyword] = useState<string>('');
   const [sortBy, setSortBy] = useState<SortOption>('rating_desc');
@@ -564,6 +567,12 @@ export default function App() {
 
       setLiveDiscoveryPlaces(places);
       setDiscoverMeta({ city: targetCity, district: selectedDistrict });
+      setShowLiveDiscovery(true);
+      setSelectedSources((prev) =>
+        prev.length > 0 && !prev.includes('google_discovery')
+          ? [...prev, 'google_discovery']
+          : prev
+      );
 
       // Cross-match live places onto existing curated restaurants by normalized name
       setLiveByCuratedId((prev) => {
@@ -715,22 +724,44 @@ export default function App() {
         if (!selectedPrices.includes(tier)) return false;
       }
 
-      if (selectedSource !== 'all') {
-        if (selectedSource === 'live_google') {
-          if (!item.liveGoogle) return false;
-        } else if (selectedSource === '500_awards') {
-          if (
-            !item.sourceTypes.includes('500_dishes') &&
-            !item.sourceTypes.includes('500_bowls')
-          ) {
-            return false;
-          }
-        } else if (!item.sourceTypes.includes(selectedSource as SourceType)) {
-          return false;
+      if (
+        item.isLiveDiscoveryOnly &&
+        !showLiveDiscovery &&
+        !selectedSources.includes('google_discovery')
+      ) {
+        return false;
+      }
+
+      if (selectedSources.length > 0) {
+        const wantsLiveGoogle = selectedSources.includes('live_google');
+        const categoryTags = selectedSources.filter((s) => s !== 'live_google');
+
+        if (wantsLiveGoogle && !item.liveGoogle) return false;
+
+        if (categoryTags.length > 0) {
+          const matchesAnyCategory = categoryTags.some((tag) => {
+            if (tag === 'google_discovery') return Boolean(item.isLiveDiscoveryOnly);
+            if (tag === '500_awards') {
+              return (
+                item.sourceTypes.includes('500_dishes') ||
+                item.sourceTypes.includes('500_bowls')
+              );
+            }
+            if (tag === 'community') {
+              return Boolean(item.isCommunitySubmission) || item.sourceTypes.includes('community');
+            }
+            return item.sourceTypes.includes(tag as SourceType);
+          });
+          if (!matchesAnyCategory) return false;
         }
       }
 
-      if (!matchesSelectedYear(item, selectedYear)) return false;
+      if (
+        !(item.isLiveDiscoveryOnly && selectedSources.includes('google_discovery')) &&
+        !matchesSelectedYear(item, selectedYear)
+      ) {
+        return false;
+      }
 
       if (kw) {
         const haystack = [
@@ -792,7 +823,8 @@ export default function App() {
     selectedCity,
     selectedDistrict,
     selectedPrices,
-    selectedSource,
+    selectedSources,
+    showLiveDiscovery,
     selectedYear,
     keyword,
     sortBy,
@@ -804,7 +836,8 @@ export default function App() {
     selectedCity,
     selectedDistrict,
     selectedPrices,
-    selectedSource,
+    selectedSources,
+    showLiveDiscovery,
     selectedYear,
     keyword,
     sortBy,
@@ -816,8 +849,50 @@ export default function App() {
     [mergedRestaurants, selectedDetailKey]
   );
 
+  const liveDiscoveryCount = useMemo(
+    () => mergedRestaurants.filter((r) => r.isLiveDiscoveryOnly).length,
+    [mergedRestaurants]
+  );
+
+  const isLiveDiscoveryVisible =
+    selectedSources.length > 0
+      ? selectedSources.includes('google_discovery')
+      : showLiveDiscovery;
+
+  const toggleSourceFilter = (id: string) => {
+    if (id === 'all') {
+      setSelectedSources([]);
+      setShowLiveDiscovery(true);
+      return;
+    }
+    setSelectedSources((prev) => {
+      if (prev.includes(id)) {
+        return prev.filter((item) => item !== id);
+      }
+      if (id === 'google_discovery') {
+        setShowLiveDiscovery(true);
+      }
+      return [...prev, id];
+    });
+  };
+
+  const handleToggleDiscoveryVisibility = () => {
+    if (selectedSources.length > 0) {
+      setSelectedSources((prev) => {
+        if (prev.includes('google_discovery')) {
+          setShowLiveDiscovery(false);
+          return prev.filter((item) => item !== 'google_discovery');
+        }
+        setShowLiveDiscovery(true);
+        return [...prev, 'google_discovery'];
+      });
+    } else {
+      setShowLiveDiscovery((prev) => !prev);
+    }
+  };
+
   const activeAdvancedFilterCount =
-    (selectedSource !== 'all' ? 1 : 0) + (selectedYear !== 'all' ? 1 : 0);
+    selectedSources.length + (selectedYear !== 'all' ? 1 : 0);
 
   return (
     <div className="app-root">
@@ -1081,17 +1156,31 @@ export default function App() {
                       { id: '500_awards', label: '500盤 / 500碗' },
                       { id: 'curator_map', label: '葉穎儒清單' },
                       { id: 'community', label: '社群投稿' },
+                      {
+                        id: 'google_discovery',
+                        label:
+                          liveDiscoveryCount > 0
+                            ? `Google 即時探索 (${liveDiscoveryCount})`
+                            : 'Google 即時探索',
+                      },
                       { id: 'live_google', label: '已查 Google 評分' },
-                    ].map((opt) => (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        className={`source-filter-pill ${selectedSource === opt.id ? 'active' : ''}`}
-                        onClick={() => setSelectedSource(opt.id)}
-                      >
-                        {opt.label}
-                      </button>
-                    ))}
+                    ].map((opt) => {
+                      const isActive =
+                        opt.id === 'all'
+                          ? selectedSources.length === 0
+                          : selectedSources.includes(opt.id);
+                      return (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          aria-pressed={isActive}
+                          className={`source-filter-pill ${isActive ? 'active' : ''}`}
+                          onClick={() => toggleSourceFilter(opt.id)}
+                        >
+                          {opt.label}
+                        </button>
+                      );
+                    })}
                   </div>
                 </div>
 
@@ -1129,6 +1218,25 @@ export default function App() {
               {showBookmarksOnly ? '我的口袋名單：' : '共 '}
               <strong>{visibleRestaurants.length}</strong> 間餐廳
             </span>
+
+            {liveDiscoveryCount > 0 && (
+              <button
+                type="button"
+                className={`discovery-toggle-pill ${isLiveDiscoveryVisible ? '' : 'is-hidden'}`}
+                onClick={handleToggleDiscoveryVisibility}
+                title={
+                  isLiveDiscoveryVisible
+                    ? '點擊暫時隱藏 Google 即時探索結果'
+                    : '點擊重新顯示 Google 即時探索結果'
+                }
+              >
+                {isLiveDiscoveryVisible ? <Eye size={13} /> : <EyeOff size={13} />}
+                <span>
+                  Google 即時探索 ({liveDiscoveryCount})・
+                  {isLiveDiscoveryVisible ? '顯示中' : '已隱藏'}
+                </span>
+              </button>
+            )}
           </div>
 
           <div className="toolbar-right">
