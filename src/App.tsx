@@ -119,52 +119,124 @@ export default function App() {
   const [selectedDetailKey, setSelectedDetailKey] = useState<string | null>(null);
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
 
-  // Fetch public curated_restaurants catalog once on mount to avoid reconnect read bursts on 800+ docs
+  // Load 2,701 curated restaurants from Cloudflare static CDN JSON (0 Firestore reads),
+  // then merge live community submissions (isSeeded == false) and user reviews from Firestore.
   useEffect(() => {
     let cancelled = false;
     setCuratedLoading(true);
-    const colRef = collection(db, 'curated_restaurants');
-    getDocs(colRef)
+
+    const normalizeRecord = (
+      id: string,
+      data: Record<string, unknown>,
+      defaultSeeded: boolean
+    ): CuratedRestaurant => ({
+      id,
+      name: String(data.name || ''),
+      city: normalizeCityName(String(data.city || '')),
+      district: String(data.district || ''),
+      cuisine: String(data.cuisine || '精選餐廳'),
+      priceTier: (Number(data.priceTier) || 2) as 1 | 2 | 3 | 4,
+      estimatedPriceRange: String(data.estimatedPriceRange || ''),
+      signatureDish: data.signatureDish ? String(data.signatureDish) : '',
+      googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
+      mapsVerifiedStatus: data.mapsVerifiedStatus ? String(data.mapsVerifiedStatus) : '',
+      mapsVerifiedAt: data.mapsVerifiedAt ? String(data.mapsVerifiedAt) : '',
+      sources: Array.isArray(data.sources) ? (data.sources as CuratedRestaurant['sources']) : [],
+      sourceTypes: Array.isArray(data.sourceTypes)
+        ? (data.sourceTypes as CuratedRestaurant['sourceTypes'])
+        : [],
+      isSeeded: typeof data.isSeeded === 'boolean' ? data.isSeeded : defaultSeeded,
+      ownerId: String(data.ownerId || ''),
+      contributorName: data.contributorName ? String(data.contributorName) : '',
+      createdAt: String(data.createdAt || ''),
+    });
+
+    const mergeById = (
+      baseList: CuratedRestaurant[],
+      overlayList: CuratedRestaurant[]
+    ): CuratedRestaurant[] => {
+      if (overlayList.length === 0) return baseList;
+      const overlayIds = new Set(overlayList.map((item) => item.id));
+      return [...overlayList, ...baseList.filter((item) => !overlayIds.has(item.id))];
+    };
+
+    const catalogUrl = `/data/restaurants.json?v=${encodeURIComponent(__CATALOG_VERSION__)}`;
+    let staticLoaded = false;
+
+    const loadStaticCatalog = fetch(catalogUrl)
+      .then((resp) => {
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        return resp.json() as Promise<Array<Record<string, unknown>>>;
+      })
+      .then((rows) => {
+        if (cancelled) return [];
+        const normalized = Array.isArray(rows)
+          ? rows
+              .filter((r) => r && typeof r.id === 'string' && typeof r.name === 'string')
+              .map((r) => normalizeRecord(String(r.id), r, true))
+          : [];
+        if (normalized.length > 0) {
+          staticLoaded = true;
+          setCuratedList((prev) => {
+            const communityOnly = prev.filter((item) => !item.isSeeded);
+            return mergeById(normalized, communityOnly);
+          });
+          setCuratedLoading(false);
+          setFirestoreError(null);
+        }
+        return normalized;
+      });
+
+    // Only read community-submitted restaurants from Firestore (drastically reduces daily reads)
+    const communityQuery = query(
+      collection(db, 'curated_restaurants'),
+      where('isSeeded', '==', false)
+    );
+    getDocs(communityQuery)
       .then((snap) => {
         if (cancelled) return;
-        const docs: CuratedRestaurant[] = snap.docs.map((d) => {
-          const data = d.data();
-          return {
-            id: d.id,
-            name: String(data.name || ''),
-            city: normalizeCityName(String(data.city || '')),
-            district: String(data.district || ''),
-            cuisine: String(data.cuisine || '精選餐廳'),
-            priceTier: (Number(data.priceTier) || 2) as 1 | 2 | 3 | 4,
-            estimatedPriceRange: String(data.estimatedPriceRange || ''),
-            signatureDish: data.signatureDish ? String(data.signatureDish) : '',
-            googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
-            mapsVerifiedStatus: data.mapsVerifiedStatus ? String(data.mapsVerifiedStatus) : '',
-            mapsVerifiedAt: data.mapsVerifiedAt ? String(data.mapsVerifiedAt) : '',
-            sources: Array.isArray(data.sources) ? data.sources : [],
-            sourceTypes: Array.isArray(data.sourceTypes) ? data.sourceTypes : [],
-            isSeeded: Boolean(data.isSeeded),
-            ownerId: String(data.ownerId || ''),
-            contributorName: data.contributorName ? String(data.contributorName) : '',
-            createdAt: String(data.createdAt || ''),
-          };
-        });
-        setCuratedList(docs);
-        setCuratedLoading(false);
-        setFirestoreError(null);
+        const communityDocs = snap.docs.map((d) =>
+          normalizeRecord(d.id, d.data() as Record<string, unknown>, false)
+        );
+        if (communityDocs.length > 0) {
+          setCuratedList((prev) => mergeById(prev, communityDocs));
+        }
       })
       .catch((err) => {
         if (cancelled) return;
-        setCuratedLoading(false);
-        setFirestoreError('讀取精選餐廳資料庫時發生權限或連線錯誤。');
         try {
           handleFirestoreError(err, OperationType.LIST, 'curated_restaurants');
         } catch {
-          // Structured error logged in handleFirestoreError
+          // Static catalog remains fully usable even if Firestore community query fails
         }
       });
 
-    getDocs(query(collection(db, 'restaurant_reviews'), limit(500)))
+    // Fallback to Firestore only if the static CDN JSON fails to load
+    loadStaticCatalog.catch(() => {
+      if (cancelled || staticLoaded) return;
+      getDocs(collection(db, 'curated_restaurants'))
+        .then((snap) => {
+          if (cancelled) return;
+          const docs = snap.docs.map((d) =>
+            normalizeRecord(d.id, d.data() as Record<string, unknown>, true)
+          );
+          setCuratedList(docs);
+          setCuratedLoading(false);
+          setFirestoreError(null);
+        })
+        .catch((err) => {
+          if (cancelled) return;
+          setCuratedLoading(false);
+          setFirestoreError('讀取精選餐廳資料庫時發生權限或連線錯誤。');
+          try {
+            handleFirestoreError(err, OperationType.LIST, 'curated_restaurants');
+          } catch {
+            // Structured error logged in handleFirestoreError
+          }
+        });
+    });
+
+    getDocs(query(collection(db, 'restaurant_reviews'), limit(200)))
       .then((snap) => {
         if (cancelled) return;
         const list: UserRestaurantReview[] = snap.docs.map((d) => {
