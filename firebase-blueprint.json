@@ -1,0 +1,165 @@
+{
+  "entities": {
+    "CuratedRestaurant": {
+      "title": "CuratedRestaurant",
+      "description": "A Taiwan restaurant record backed by one or more verifiable authoritative recommendation sources and optional Google Place ID.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Restaurant display name",
+          "maxLength": 120
+        },
+        "city": {
+          "type": "string",
+          "description": "Taiwan city or county name (e.g., 台北市)",
+          "maxLength": 20
+        },
+        "district": {
+          "type": "string",
+          "description": "Administrative district name (e.g., 大安區)",
+          "maxLength": 30
+        },
+        "cuisine": {
+          "type": "string",
+          "description": "Cuisine category in Traditional Chinese",
+          "maxLength": 40
+        },
+        "priceTier": {
+          "type": "integer",
+          "description": "Estimated Google-style price tier 1 ($), 2 ($$), 3 ($$$), 4 ($$$$)"
+        },
+        "estimatedPriceRange": {
+          "type": "string",
+          "description": "Human-readable estimated average spend in TWD",
+          "maxLength": 40
+        },
+        "signatureDish": {
+          "type": "string",
+          "description": "Notable signature dishes or culinary highlights",
+          "maxLength": 160
+        },
+        "googlePlaceId": {
+          "type": "string",
+          "description": "Optional Google Maps Place ID for live enrichment",
+          "maxLength": 256
+        },
+        "sources": {
+          "type": "array",
+          "description": "List of verifiable authoritative recommendation sources with proof URLs"
+        },
+        "sourceTypes": {
+          "type": "array",
+          "description": "Normalized source category tags for filtering"
+        },
+        "isSeeded": {
+          "type": "boolean",
+          "description": "Whether this record was officially seeded by the editorial catalog"
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "UID of the authenticated contributor (or 'editorial_curator' for seeded entries)",
+          "maxLength": 128
+        },
+        "contributorName": {
+          "type": "string",
+          "description": "Display name of the contributor",
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO 8601 creation timestamp",
+          "maxLength": 40
+        }
+      },
+      "required": [
+        "name",
+        "city",
+        "district",
+        "cuisine",
+        "priceTier",
+        "estimatedPriceRange",
+        "sources",
+        "sourceTypes",
+        "isSeeded",
+        "ownerId",
+        "createdAt"
+      ]
+    },
+    "UserBookmark": {
+      "title": "UserBookmark",
+      "description": "A user's personal saved restaurant bookmark.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the bookmark owner",
+          "maxLength": 128
+        },
+        "restaurantKey": {
+          "type": "string",
+          "description": "Unique key identifying the bookmarked restaurant (curated doc ID or Google Place ID)",
+          "maxLength": 256
+        },
+        "restaurantName": {
+          "type": "string",
+          "description": "Display name of the bookmarked restaurant",
+          "maxLength": 120
+        },
+        "city": {
+          "type": "string",
+          "description": "Taiwan city or county",
+          "maxLength": 20
+        },
+        "district": {
+          "type": "string",
+          "description": "Taiwan district",
+          "maxLength": 30
+        },
+        "priceTier": {
+          "type": "integer",
+          "description": "Price tier 1 to 4"
+        },
+        "primarySourceBadge": {
+          "type": "string",
+          "description": "Primary authoritative badge label",
+          "maxLength": 60
+        },
+        "primaryProofUrl": {
+          "type": "string",
+          "description": "Primary clickable proof URL",
+          "maxLength": 500
+        },
+        "googlePlaceId": {
+          "type": "string",
+          "description": "Optional Google Place ID",
+          "maxLength": 256
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO 8601 timestamp",
+          "maxLength": 40
+        }
+      },
+      "required": [
+        "ownerId",
+        "restaurantKey",
+        "restaurantName",
+        "city",
+        "district",
+        "priceTier",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/curated_restaurants/{restaurantId}": {
+      "schema": "CuratedRestaurant",
+      "description": "Public Taiwan authoritative gourmet catalog and community-verified submissions with proof URLs"
+    },
+    "/bookmarks/{bookmarkId}": {
+      "schema": "UserBookmark",
+      "description": "Private user-owned restaurant bookmarks filtered by ownerId"
+    }
+  }
+}

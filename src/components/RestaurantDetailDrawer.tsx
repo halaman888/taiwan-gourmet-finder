@@ -1,0 +1,361 @@
+import React, { useEffect, useState } from 'react';
+import {
+  AlertCircle,
+  Award,
+  Bookmark,
+  Clock,
+  ExternalLink,
+  Globe,
+  Loader2,
+  MapPin,
+  MessageSquareQuote,
+  Phone,
+  RefreshCw,
+  Star,
+  Trash2,
+  X,
+} from 'lucide-react';
+import type { LiveGooglePlaceData, MergedRestaurant } from '../types';
+import { SOURCE_META } from '../data/taiwanRegions';
+import { enrichRestaurantPlace } from '../services/placesClient';
+
+interface RestaurantDetailDrawerProps {
+  restaurant: MergedRestaurant | null;
+  isBookmarked: boolean;
+  canDelete: boolean;
+  onClose: () => void;
+  onToggleBookmark: (item: MergedRestaurant) => void;
+  onDeleteSubmission: (curatedId: string) => void;
+  onEnriched: (key: string, liveData: LiveGooglePlaceData) => void;
+}
+
+export function RestaurantDetailDrawer({
+  restaurant,
+  isBookmarked,
+  canDelete,
+  onClose,
+  onToggleBookmark,
+  onDeleteSubmission,
+  onEnriched,
+}: RestaurantDetailDrawerProps) {
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [showHours, setShowHours] = useState(false);
+
+  useEffect(() => {
+    if (!restaurant) return;
+    setError(null);
+    setShowHours(false);
+
+    if (restaurant.liveGoogle?.loadedDetails) {
+      setLoading(false);
+      return;
+    }
+
+    let cancelled = false;
+    setLoading(true);
+    enrichRestaurantPlace({
+      placeId: restaurant.liveGoogle?.placeId,
+      name: restaurant.name,
+      city: restaurant.city,
+      district: restaurant.district,
+    })
+      .then((live) => {
+        if (!cancelled) {
+          onEnriched(restaurant.key, live);
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setError(err instanceof Error ? err.message : '無法取得 Google 地圖即時資訊。');
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [restaurant?.key]);
+
+  if (!restaurant) return null;
+
+  const live = restaurant.liveGoogle;
+  const effectiveTier = live?.priceTier || restaurant.priceTier;
+  const priceDisplay = live?.priceRangeText || restaurant.estimatedPriceRange;
+
+  const handleRetry = async () => {
+    setError(null);
+    setLoading(true);
+    try {
+      const fresh = await enrichRestaurantPlace({
+        placeId: live?.placeId,
+        name: restaurant.name,
+        city: restaurant.city,
+        district: restaurant.district,
+        forceRetry: true,
+      });
+      onEnriched(restaurant.key, fresh);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '重新查詢失敗。');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="drawer-backdrop" onClick={onClose} role="presentation">
+      <aside
+        className="detail-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="drawer-restaurant-title"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="drawer-header">
+          <div>
+            <div className="drawer-eyebrow">
+              {restaurant.city}
+              {restaurant.district ? ` · ${restaurant.district}` : ''} · {restaurant.cuisine}
+            </div>
+            <h2 id="drawer-restaurant-title" className="drawer-title">
+              {restaurant.name}
+            </h2>
+          </div>
+
+          <div className="drawer-header-actions">
+            <button
+              type="button"
+              className={`bookmark-btn ${isBookmarked ? 'active' : ''}`}
+              onClick={() => onToggleBookmark(restaurant)}
+              aria-label={isBookmarked ? '移除收藏' : '加入收藏'}
+            >
+              <Bookmark size={18} fill={isBookmarked ? 'currentColor' : 'none'} />
+            </button>
+            <button type="button" className="icon-close-btn" onClick={onClose} aria-label="關閉詳情">
+              <X size={20} />
+            </button>
+          </div>
+        </div>
+
+        <div className="drawer-body">
+          {/* Error Banner */}
+          {error && (
+            <div className="inline-alert" role="alert">
+              <AlertCircle size={16} />
+              <div className="inline-alert-text">
+                <span>{error}</span>
+                <button type="button" className="retry-link-btn" onClick={handleRetry}>
+                  <RefreshCw size={13} /> 重試查詢
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Google Summary Box */}
+          <section className="drawer-section google-summary-box">
+            <div className="section-label-row">
+              <h3 className="drawer-section-title">Google 地圖即時評分與資訊</h3>
+              {loading && (
+                <span className="loading-inline">
+                  <Loader2 size={14} className="spin" /> 同步 Google 評論中…
+                </span>
+              )}
+            </div>
+
+            <div className="drawer-metrics-grid">
+              <div className="metric-card">
+                <span className="metric-label">Google 星等</span>
+                <div className="metric-value metric-stars">
+                  <Star size={18} fill="#C58B2A" stroke="#C58B2A" />
+                  {live?.rating !== undefined ? live.rating.toFixed(1) : '—'}
+                </div>
+              </div>
+              <div className="metric-card">
+                <span className="metric-label">Google 評論總數</span>
+                <div className="metric-value">
+                  {live?.userRatingCount !== undefined
+                    ? `${live.userRatingCount.toLocaleString()} 則`
+                    : '—'}
+                </div>
+              </div>
+              <div className="metric-card">
+                <span className="metric-label">價位標籤 / 均消</span>
+                <div className="metric-value">
+                  {'$'.repeat(effectiveTier)}
+                  <span className="metric-sub">{priceDisplay}</span>
+                </div>
+              </div>
+            </div>
+
+            {live?.editorialSummary && (
+              <p className="google-editorial">{live.editorialSummary}</p>
+            )}
+
+            <div className="drawer-info-list">
+              {live?.formattedAddress && (
+                <div className="info-row">
+                  <MapPin size={15} />
+                  <span>{live.formattedAddress}</span>
+                </div>
+              )}
+              {live?.nationalPhoneNumber && (
+                <div className="info-row">
+                  <Phone size={15} />
+                  <span>{live.nationalPhoneNumber}</span>
+                </div>
+              )}
+              {live?.weekdayDescriptions && live.weekdayDescriptions.length > 0 && (
+                <div className="info-row info-hours">
+                  <Clock size={15} />
+                  <div className="hours-col">
+                    <button
+                      type="button"
+                      className="hours-toggle-btn"
+                      onClick={() => setShowHours((prev) => !prev)}
+                    >
+                      {typeof live.openNow === 'boolean' && (
+                        <span className={`open-pill ${live.openNow ? 'open' : 'closed'}`}>
+                          {live.openNow ? '目前營業中' : '目前休息'}
+                        </span>
+                      )}
+                      <span>{showHours ? '收合營業時間 ▲' : '檢視一週營業時間 ▼'}</span>
+                    </button>
+                    {showHours && (
+                      <ul className="hours-list">
+                        {live.weekdayDescriptions.map((line, i) => (
+                          <li key={i}>{line}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div className="drawer-external-actions">
+              {live?.googleMapsUri && (
+                <a
+                  href={live.googleMapsUri}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary-sm"
+                >
+                  在 Google 地圖開啟與導航 <ExternalLink size={14} />
+                </a>
+              )}
+              {live?.websiteUri && (
+                <a
+                  href={live.websiteUri}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary-sm"
+                >
+                  <Globe size={14} /> 官方網站
+                </a>
+              )}
+            </div>
+          </section>
+
+          {/* Authoritative Sources Section */}
+          <section className="drawer-section">
+            <h3 className="drawer-section-title">
+              <Award size={16} /> 公信力推薦出處與證明
+            </h3>
+            {restaurant.signatureDish && (
+              <p className="drawer-signature">
+                <strong>必點／招牌特色：</strong>
+                {restaurant.signatureDish}
+              </p>
+            )}
+            {restaurant.sources.length > 0 ? (
+              <div className="drawer-sources-list">
+                {restaurant.sources.map((src, idx) => {
+                  const meta = SOURCE_META[src.sourceType] || SOURCE_META.community;
+                  return (
+                    <div key={idx} className="drawer-source-card">
+                      <div className="proof-item-top">
+                        <span className={`source-badge ${meta.colorClass}`}>{src.badge}</span>
+                        {src.year && <span className="source-year">{src.year}</span>}
+                      </div>
+                      <div className="drawer-source-who">推薦者／榜單：{src.recommender}</div>
+                      <p className="drawer-source-reason">{src.reason}</p>
+                      {src.proofUrl && (
+                        <a
+                          href={src.proofUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="proof-cta-link"
+                        >
+                          點擊查證原始出處頁面 <ExternalLink size={14} />
+                        </a>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <p className="muted-copy">
+                此餐廳由 Google 地圖即時探索取得。如果你有這間餐廳的媒體報導、米其林或美食家推薦出處連結，歡迎使用上方「投稿權威出處」將它納入驗證名錄！
+              </p>
+            )}
+          </section>
+
+          {/* Google Reviews Section */}
+          <section className="drawer-section">
+            <h3 className="drawer-section-title">
+              <MessageSquareQuote size={16} /> Google 地圖精選顧客評論
+            </h3>
+            {loading && !live?.reviews ? (
+              <div className="reviews-skeleton">正在載入 Google 真實顧客評論…</div>
+            ) : live?.reviews && live.reviews.length > 0 ? (
+              <div className="reviews-list">
+                {live.reviews.map((rev, idx) => (
+                  <div key={idx} className="review-card">
+                    <div className="review-header">
+                      <div className="review-author">
+                        {rev.authorUri ? (
+                          <a href={rev.authorUri} target="_blank" rel="noopener noreferrer">
+                            {rev.authorName}
+                          </a>
+                        ) : (
+                          <span>{rev.authorName}</span>
+                        )}
+                        <span className="review-time">{rev.relativePublishTimeDescription}</span>
+                      </div>
+                      <span className="review-stars">
+                        <Star size={13} fill="#C58B2A" stroke="#C58B2A" />
+                        {rev.rating.toFixed(1)}
+                      </span>
+                    </div>
+                    <p className="review-text">{rev.text || '（此用戶僅留下星等評分）'}</p>
+                  </div>
+                ))}
+                <p className="google-attribution-note">
+                  評分與評論資料即時來源自 Google 地圖（Google Places）。
+                </p>
+              </div>
+            ) : (
+              <p className="muted-copy">
+                目前暫無可顯示的精選評論摘要，可直接點擊上方「在 Google 地圖開啟」瀏覽完整評論。
+              </p>
+            )}
+          </section>
+
+          {canDelete && restaurant.curatedId && (
+            <section className="drawer-section drawer-danger-zone">
+              <button
+                type="button"
+                className="btn-danger-outline"
+                onClick={() => onDeleteSubmission(restaurant.curatedId!)}
+              >
+                <Trash2 size={14} /> 刪除此筆我的投稿紀錄
+              </button>
+            </section>
+          )}
+        </div>
+      </aside>
+    </div>
+  );
+}

@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "tw-taipei-le-palais",
+    "name": "頤宮 Le Palais",
+    "city": "台北市",
+    "district": "大同區",
+    "cuisine": "粵菜",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,500–6,000+",
+    "signatureDish": "火焰片皮鴨、脆皮先知鴨、炸豆腐奶",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林三星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "蟬聯《臺灣米其林指南 2026》三星肯定，以精湛粵菜火候與經典點心著稱。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-tairroir",
+    "name": "態芮 Taïrroir",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "時尚台灣菜",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$4,000–6,500",
+    "signatureDish": "以法式技法重新詮釋台灣風土與季節滋味",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林三星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "2026 年持續維持米其林三星榮譽，將台灣記憶轉化為當代精緻餐飲。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-nobuo",
+    "name": "NOBUO",
+    "city": "台北市",
+    "district": "中正區",
+    "cuisine": "時尚歐陸菜",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,800–5,500",
+    "signatureDish": "極簡純粹的當季法式風味套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林二星（晉升）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年由米其林一星正式晉升為米其林二星餐廳。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-mizue",
+    "name": "Mizue",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "日本料理／壽司",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$5,000+",
+    "signatureDish": "金澤時令海鮮、香箱蟹、四季壽司與熟食套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林二星（新進）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年首度入選即一舉榮獲米其林二星，由日籍主廚原克德主理檜木板前。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-logy",
+    "name": "logy",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "亞洲創新料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$4,000–6,000",
+    "signatureDish": "融合台灣在地物產與亞洲香料的當代品嘗菜單",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林二星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "名列《臺灣米其林指南 2026》二星餐廳。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-ming-sushi",
+    "name": "明壽司",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "江戶前壽司",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,500–6,000",
+    "signatureDish": "熟成魚料握壽司、江戶前板前無菜單料理",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "名列《臺灣米其林指南 2026》一星餐廳，以紮實熟成技藝聞名。"
+      },
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開分享的精選美食地圖收藏清單。"
+      }
+    ],
+    "sourceTypes": ["michelin_star", "curator_map"]
+  },
+  {
+    "id": "tw-taipei-silks-house",
+    "name": "晶華軒 Silks House",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "粵菜",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,500–3,000",
+    "signatureDish": "西施泡飯、招牌片皮鴨、港式點心",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（晉升）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年由入選餐廳晉升榮獲米其林一星肯定。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（13盤榜首）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "勇奪第六屆《500盤 2026》13 盤殊榮，深獲跨界台灣評審推崇。"
+      }
+    ],
+    "sourceTypes": ["michelin_star", "500_dishes"]
+  },
+  {
+    "id": "tw-taipei-mume",
+    "name": "MUME",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "當代歐陸料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,500–5,000",
+    "signatureDish": "台灣在地時令海鮮與現代發酵料理",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（晉升）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年晉升米其林一星，巧妙融合台灣在地時令食材與現代烹調技巧。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-restaurant-12",
+    "name": "Restaurant 12",
+    "city": "台北市",
+    "district": "士林區",
+    "cuisine": "法式／西班牙料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,000–5,000",
+    "signatureDish": "陽明山林間時令法西風味套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（新進）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年新進米其林一星，藏身陽明山林間，融合法西技法與台灣食材。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-mountain-sea-house",
+    "name": "山海樓",
+    "city": "台北市",
+    "district": "中正區",
+    "cuisine": "精緻台菜",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,500–2,800",
+    "signatureDish": "手工台菜宴席、掛爐燒雞、山海豪華拼盤",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星＋綠星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "同時榮獲 2026 年米其林一星與米其林綠星，傳承精緻台菜與永續食材。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-golden-formosa",
+    "name": "金蓬萊遵古台菜",
+    "city": "台北市",
+    "district": "士林區",
+    "cuisine": "台菜",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,000–1,800",
+    "signatureDish": "蓬萊排骨酥、佛跳牆、白片放山雞",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "蟬聯米其林一星的北投酒家菜與經典台菜名店。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taipei-qingjiao",
+    "name": "青嬌",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "江浙菜／燉湯",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$450–800",
+    "signatureDish": "黃金雞燉湯、上海青香菜飯",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新入選必比登推介，招牌黃金雞燉湯以台灣母玉米雞慢火熬煮六小時。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-taipei-kaixi",
+    "name": "開囍",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "台式小吃／麵食",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$150–300",
+    "signatureDish": "川味滷肉乾麵、紅燒控肉、酥炸滷大排",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新入選必比登推介，細火慢燉台式滷肉與多樣涼菜深受評審好評。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-taipei-takeda-curry",
+    "name": "武田咖哩",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "日式咖哩",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$300–500",
+    "signatureDish": "日式高湯香料咖哩、和牛蘇格蘭蛋、炸雞",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新入選必比登推介，以日式高湯與蔬菜香料熬製鹹香濃郁咖哩。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-taipei-youyou-1969",
+    "name": "有有1969",
+    "city": "台北市",
+    "district": "大同區",
+    "cuisine": "台式熱炒／小吃",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$350–650",
+    "signatureDish": "百花油條、惹娘燒蛋、豬頸肉滷肉飯",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新入選必比登推介，第三代傳承奶奶滷肉飯與精緻台式熱炒。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-taipei-acheng-goose",
+    "name": "阿城鵝肉（吉林店）",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "台灣小吃／鵝肉",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$200–350",
+    "signatureDish": "煙燻鵝肉、鵝油拌飯、麻辣血",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林指南推薦",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "長年入選《臺灣米其林指南》，煙燻鵝肉鮮嫩多汁、高人氣台北在地名店。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-taipei-zaisui",
+    "name": "在水 ZaiSui",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "預約制燒鳥／炭火料理",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,500–2,500",
+    "signatureDish": "全預約制精緻炭火燒鳥套餐",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開美食收藏清單的全預約制高分燒鳥名店。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-liangsu",
+    "name": "良粟商號",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "炭烤吐司／早午餐",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–220",
+    "signatureDish": "炭燒肉蛋吐司、半熟蛋爆漿吐司、鮮奶茶",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "行天宮周邊超人氣炭烤吐司早午餐，收錄於葉穎儒精選美食地圖。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-zhuantang",
+    "name": "饌堂 黑金滷肉飯 雙連店",
+    "city": "台北市",
+    "district": "大同區",
+    "cuisine": "台式小吃／滷肉飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–200",
+    "signatureDish": "黑金滷肉飯、滷味拼盤、燉湯",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒精選清單的雙連人氣黑金滷肉飯。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-mansyakuya",
+    "name": "滿酌屋 mansyakuya",
+    "city": "台北市",
+    "district": "大同區",
+    "cuisine": "居酒屋／原始燒",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,000–1,800",
+    "signatureDish": "大同原始燒、日式炭火海鮮、割烹小料理",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒美食清單，主打復古氛圍的日式原始燒與新鮮魚獲。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-chunmei-ice",
+    "name": "春美冰菓室",
+    "city": "台北市",
+    "district": "松山區",
+    "cuisine": "冰品／甜點",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–200",
+    "signatureDish": "宇治金時冰、珍珠奶茶冰、杏仁豆腐",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開美食收藏清單的松山區質感台日冰菓室。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-xuzai-pork-knuckle",
+    "name": "許仔豬腳麵線",
+    "city": "台北市",
+    "district": "大同區",
+    "cuisine": "台灣小吃／麵線",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$120–220",
+    "signatureDish": "白湯清燉豬腳麵線、腿庫肉",
+    "sources": [
+      {
+        "sourceType": "500_bowls",
+        "recommender": "《500碗 2026》第四屆得獎名單",
+        "badge": "500碗（2026並列榜首）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/123497/9590648",
+        "reason": "大稻埕慈聖宮廟口經典小吃，榮登 2026 第四屆《500碗》並列榜首。"
+      }
+    ],
+    "sourceTypes": ["500_bowls"]
+  },
+  {
+    "id": "tw-taipei-dazhi-bawan",
+    "name": "大直肉圓",
+    "city": "台北市",
+    "district": "中山區",
+    "cuisine": "台灣小吃",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$60–150",
+    "signatureDish": "民國61年創立古早味肉圓、四神湯",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "在地超過半世紀的大直老字號肉圓，收錄於葉穎儒精選美食清單。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taipei-niche",
+    "name": "niche taipei",
+    "city": "台北市",
+    "district": "大安區",
+    "cuisine": "當代歐陸餐酒館",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$1,200–2,000",
+    "signatureDish": "當代歐陸料理與精選自然酒搭配",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開美食清單的台北當代歐陸餐酒館。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-newtaipei-bitan-goose",
+    "name": "碧潭橋頭鵝肉",
+    "city": "新北市",
+    "district": "新店區",
+    "cuisine": "台灣小吃／鵝肉",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$250–450",
+    "signatureDish": "煙燻鵝肉切盤、鵝油飯、各式黑白切",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新北市新入選必比登推介，招牌煙燻鵝肉可依喜好指定部位。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-newtaipei-beiya-duck",
+    "name": "北鴨鴨肉羹",
+    "city": "新北市",
+    "district": "新店區",
+    "cuisine": "台灣小吃／鴨肉羹",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$80–160",
+    "signatureDish": "鋼管鴨肉羹、鴨肉飯",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "在地經營逾二十年，2026 年新入選新北市必比登推介，土番鴨薄切現炒鮮甜。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-newtaipei-aba-hakka",
+    "name": "阿爸的客家菜",
+    "city": "新北市",
+    "district": "三峽區",
+    "cuisine": "客家菜",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$400–750",
+    "signatureDish": "鳳梨醬清蒸鮮魚、自家醃漬醬缸客家料理",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 新入選必比登推介，主廚以大樹土鳳梨醃漬醬料發揚客家醬缸文化。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-newtaipei-jinda",
+    "name": "今大魯肉飯",
+    "city": "新北市",
+    "district": "三重區",
+    "cuisine": "台灣小吃／滷肉飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$80–150",
+    "signatureDish": "滷肉飯、滷豆腐、苦瓜排骨湯",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "三重超人氣代表滷肉飯，名列《臺灣米其林指南 2026》新北市入選名單。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-newtaipei-zhulin-chicken",
+    "name": "竹林雞肉（永和）",
+    "city": "新北市",
+    "district": "永和區",
+    "cuisine": "台灣小吃／雞肉飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$120–220",
+    "signatureDish": "銷魂雞肉飯、白斬雞切盤、雞湯",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "名列《臺灣米其林指南 2026》新北市入選名單，永和人氣雞肉名店。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-newtaipei-aganyi",
+    "name": "阿柑姨芋圓",
+    "city": "新北市",
+    "district": "瑞芳區",
+    "cuisine": "傳統甜品／小吃",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$55–100",
+    "signatureDish": "九份手工綜合芋圓冰、熱甜湯",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "九份老街經典手工芋圓，入選《臺灣米其林指南 2026》新北市推薦。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-keelung-miaokou-22",
+    "name": "基隆廟口22號蝦仁羹 豬腳",
+    "city": "基隆市",
+    "district": "仁愛區",
+    "cuisine": "台灣小吃",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–220",
+    "signatureDish": "蝦仁羹、蹄膀豬腳、滷肉飯",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "基隆廟口夜市經典老攤，收錄於葉穎儒精選美食地圖。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taoyuan-tsai-pork-rib",
+    "name": "蔡家排骨（長庚店）",
+    "city": "桃園市",
+    "district": "龜山區",
+    "cuisine": "台式便當／炸排骨",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$120–180",
+    "signatureDish": "酥炸厚切排骨飯、香酥雞腿飯",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "林口長庚一帶排隊名店，收錄於葉穎儒公開美食收藏清單。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-taoyuan-liangjiaoya",
+    "name": "兩腳吖爆汁烤雞（大竹店）",
+    "city": "桃園市",
+    "district": "蘆竹區",
+    "cuisine": "台式烤雞",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$350–600",
+    "signatureDish": "現烤爆汁手扒雞",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開美食清單的桃園大竹人氣烤雞店。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-hsinchucounty-sushi-an",
+    "name": "鮨安",
+    "city": "新竹縣",
+    "district": "竹北市",
+    "cuisine": "日本料理／壽司",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$4,000+",
+    "signatureDish": "職人江戶前板前握壽司",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（新竹首星）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "新竹縣歷史性首間摘下米其林一星的餐廳，主廚許劉安同時榮獲年輕主廚大獎。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-hsinchucounty-monsoon",
+    "name": "季風",
+    "city": "新竹縣",
+    "district": "竹北市",
+    "cuisine": "客家蔬食料理",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$600–1,000",
+    "signatureDish": "檳榔心芋泥苦茶油九層塔、當代客家蔬食套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "移師新竹縣重新開幕後榮獲 2026 必比登推介，以蔬食重新闡述客家飲食文化。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-hsinchucounty-celebread",
+    "name": "Celebread 竹北店",
+    "city": "新竹縣",
+    "district": "竹北市",
+    "cuisine": "烘焙麵包",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$120–300",
+    "signatureDish": "職人酸種麵包、歐式烘焙點心",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒公開美食收藏清單的竹北人氣烘焙坊。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-hsinchucity-duck-rice",
+    "name": "廟口鴨香飯（中山路）",
+    "city": "新竹市",
+    "district": "北區",
+    "cuisine": "台灣小吃／鴨肉飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$90–180",
+    "signatureDish": "招牌鴨香飯加半熟荷包蛋、炒鴨血",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "新竹城隍廟周邊地標美食，入選《臺灣米其林指南 2026》新竹市推薦。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-taichung-jl-studio",
+    "name": "JL Studio",
+    "city": "台中市",
+    "district": "南屯區",
+    "cuisine": "現代新加坡料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$4,500–7,000",
+    "signatureDish": "以現代餐飲語彙演繹新加坡與東南亞經典風味",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林三星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "台中唯一、全台三家之一，2026 年持續蟬聯《臺灣米其林指南》三星榮譽。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taichung-oretachi",
+    "name": "俺達的肉屋",
+    "city": "台中市",
+    "district": "西區",
+    "cuisine": "日本和牛燒肉",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,000–5,000",
+    "signatureDish": "一頭買進日本 A5 和牛稀有部位燒肉、專人代烤",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "蟬聯《臺灣米其林指南 2026》一星肯定，台灣指標性頂級和牛燒肉。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taichung-sur",
+    "name": "澀 Sur-",
+    "city": "台中市",
+    "district": "北區",
+    "cuisine": "當代台灣料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,200–4,500",
+    "signatureDish": "以日常台灣味覺記憶創作的細膩當代套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星＋2026新綠星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "蟬聯米其林一星，並於 2026 年新獲頒米其林綠星永續餐飲肯定。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-taichung-dongmu",
+    "name": "東沐。食在",
+    "city": "台中市",
+    "district": "西區",
+    "cuisine": "台灣小吃／鴨肉麵",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–220",
+    "signatureDish": "紅油蒜味鴨肉乾拌麵、古早味油蔥鴨肉飯、鴨骨湯",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "2026 年台中新入選必比登推介，當日現做鮮嫩鴨肉與慢火鴨骨湯廣受好評。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-changhua-quan-braised-pork",
+    "name": "泉焢肉飯",
+    "city": "彰化縣",
+    "district": "彰化市",
+    "cuisine": "台灣小吃／焢肉飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$80–150",
+    "signatureDish": "招牌腿庫焢肉飯、蝦仁丸湯",
+    "sources": [
+      {
+        "sourceType": "500_bowls",
+        "recommender": "《500碗》台灣小吃評鑑",
+        "badge": "500碗經典名店（7碗紀錄）",
+        "year": "2023–2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/123497/7206408",
+        "reason": "彰化逾八十年老字號，曾創下《500碗》首屆 7 碗最高得票傳奇。"
+      }
+    ],
+    "sourceTypes": ["500_bowls"]
+  },
+  {
+    "id": "tw-tainan-yudao",
+    "name": "予島",
+    "city": "台南市",
+    "district": "安平區",
+    "cuisine": "當代台灣料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,000–4,500",
+    "signatureDish": "台南飯桌仔靈感炊飯與六款小菜、漁光島自有農場食材",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星＋綠星（台南首星）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "坐落安平漁光島，開幕半年即摘下台南史上首顆米其林一星、綠星與年度開業大獎！"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-tainan-mie-mutton",
+    "name": "咩灣裡羊肉店",
+    "city": "台南市",
+    "district": "南區",
+    "cuisine": "台灣小吃／羊肉鍋",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$250–500",
+    "signatureDish": "善化溫體羊湯、五小時慢熬山羊鍋",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "1962 年開業第三代接棒，2026 新入選必比登推介，溫體羊肉質軟嫩湯頭溫潤。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-tainan-zhuji-duck",
+    "name": "竹記冬菜鴨",
+    "city": "台南市",
+    "district": "中西區",
+    "cuisine": "台灣小吃／鴨肉",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$90–180",
+    "signatureDish": "冬菜鴨冬粉、煙燻鴨肉飯、原味溫體鴨切盤",
+    "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介（2026新入選）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "創立於 1942 年，2026 新入選必比登推介，採用屏東內埔溫體鴨。"
+      }
+    ],
+    "sourceTypes": ["michelin_bib"]
+  },
+  {
+    "id": "tw-tainan-aming-pork-heart",
+    "name": "阿明豬心冬粉（保安路）",
+    "city": "台南市",
+    "district": "中西區",
+    "cuisine": "台灣小吃",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$120–250",
+    "signatureDish": "豬心冬粉、蒜頭豬腳、鴨腳翅",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "保安路指標宵夜名店，入選《臺灣米其林指南 2026》台南名單。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-tainan-ayu-beef",
+    "name": "阿裕牛肉涮涮鍋（崑崙店）",
+    "city": "台南市",
+    "district": "仁德區",
+    "cuisine": "台南溫體牛肉鍋",
+    "priceTier": 2,
+    "estimatedPriceRange": "NT$500–850",
+    "signatureDish": "每日現宰溫體牛肉盤、蔬果牛骨湯底、滷肉飯",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "入選《臺灣米其林指南 2026》台南名單，以鮮甜溫體牛肉聞名全台。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-tainan-aming-eel",
+    "name": "台南阿明炒鱔魚店",
+    "city": "台南市",
+    "district": "中西區",
+    "cuisine": "台灣小吃／炒鱔魚",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$150–260",
+    "signatureDish": "乾炒鱔魚意麵、鱔魚羹",
+    "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
+        "badge": "葉穎儒清單",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "大火鑊氣十足的道地府城炒鱔魚，收錄於葉穎儒公開美食收藏清單。"
+      }
+    ],
+    "sourceTypes": ["curator_map"]
+  },
+  {
+    "id": "tw-kaohsiung-habu",
+    "name": "Hābu",
+    "city": "高雄市",
+    "district": "鼓山區",
+    "cuisine": "當代日系香料料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,200–4,800",
+    "signatureDish": "漢方藥材、跨地域香料與日式高湯技法的當代料理",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（2026新進）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "2026 年高雄新進米其林一星，以漢方藥材與草本香料打造層次淡雅的料理體驗。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-kaohsiung-nibbon",
+    "name": "NIBBON",
+    "city": "高雄市",
+    "district": "鼓山區",
+    "cuisine": "法式／日式當代料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,000–4,500",
+    "signatureDish": "法日融合無菜單精緻料理",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星（2026晉升）",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-stars-taiwan-2026",
+        "reason": "高雄一位難求名店，2026 年由入選名單正式晉升米其林一星！"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤》台灣美食評鑑",
+        "badge": "500盤入榜名店",
+        "year": "2025–2026",
+        "proofUrl": "https://500times.udn.com/search/tagging/8787/500%E7%9B%A4",
+        "reason": "深受台灣餐飲界與《500盤》評審青睞的高雄代表餐廳。"
+      }
+    ],
+    "sourceTypes": ["michelin_star", "500_dishes"]
+  },
+  {
+    "id": "tw-kaohsiung-haili",
+    "name": "HAILI",
+    "city": "高雄市",
+    "district": "前金區",
+    "cuisine": "亞洲當代料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "NT$3,500–5,000",
+    "signatureDish": "融合高雄港都海味與台日記憶的創意套餐",
+    "sources": [
+      {
+        "sourceType": "michelin_star",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林一星",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "蟬聯《臺灣米其林指南 2026》高雄一星餐廳。"
+      }
+    ],
+    "sourceTypes": ["michelin_star"]
+  },
+  {
+    "id": "tw-kaohsiung-bohong",
+    "name": "柏弘肉燥",
+    "city": "高雄市",
+    "district": "苓雅區",
+    "cuisine": "台灣小吃／肉燥飯",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$100–200",
+    "signatureDish": "招牌肉燥飯、腿庫飯、過魚湯",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "高雄超人氣老字號肉燥飯，入選《臺灣米其林指南 2026》高雄推薦。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-kaohsiung-laoxin",
+    "name": "老新台菜（九如二路）",
+    "city": "高雄市",
+    "district": "三民區",
+    "cuisine": "創意台菜",
+    "priceTier": 3,
+    "estimatedPriceRange": "NT$800–1,400",
+    "signatureDish": "無菜單台菜桌菜、芋頭西米露、蒜香脆皮雞",
+    "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "高雄極具代表性的復古無菜單台菜，入選《臺灣米其林指南 2026》。"
+      }
+    ],
+    "sourceTypes": ["michelin_selected"]
+  },
+  {
+    "id": "tw-pingtung-yejia-rouguo",
+    "name": "葉家肉粿",
+    "city": "屏東縣",
+    "district": "東港鎮",
+    "cuisine": "東港在地小吃",
+    "priceTier": 1,
+    "estimatedPriceRange": "NT$60–120",
+    "signatureDish": "東港古早味米漿肉粿、櫻花蝦香腸三層肉",
+    "sources": [
+      {
+        "sourceType": "500_bowls",
+        "recommender": "《500碗》台灣小吃評鑑",
+        "badge": "500碗高票名店（4碗）",
+        "year": "2023–2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/123497/7206408",
+        "reason": "東港最具代表性的古早味肉粿老店，獲《500碗》4 位評審共同推薦。"
+      }
+    ],
+    "sourceTypes": ["500_bowls"]
+  }
+]

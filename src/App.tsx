@@ -1,0 +1,1079 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import { onAuthStateChanged, type User } from 'firebase/auth';
+import {
+  addDoc,
+  collection,
+  deleteDoc,
+  doc,
+  onSnapshot,
+  query,
+  where,
+  type Unsubscribe,
+} from 'firebase/firestore';
+import {
+  AlertCircle,
+  Bookmark,
+  Compass,
+  ExternalLink,
+  LayoutGrid,
+  Loader2,
+  LogIn,
+  Map as MapIcon,
+  Plus,
+  Search,
+  Sparkles,
+} from 'lucide-react';
+import {
+  auth,
+  db,
+  getStandaloneBrowserUrl,
+  handleFirestoreError,
+  OperationType,
+  signInWithGoogle,
+  signOutUser,
+} from './firebase';
+import {
+  PRICE_TIERS,
+  TAIWAN_CITIES,
+  normalizeCityName,
+} from './data/taiwanRegions';
+import { discoverDistrictPlaces, enrichRestaurantPlace } from './services/placesClient';
+import type {
+  CuratedRestaurant,
+  LiveGooglePlaceData,
+  MergedRestaurant,
+  SortOption,
+  SourceType,
+  UserBookmark,
+} from './types';
+import { RestaurantCard } from './components/RestaurantCard';
+import { RestaurantDetailDrawer } from './components/RestaurantDetailDrawer';
+import { TaiwanFoodMap } from './components/TaiwanFoodMap';
+import { SubmitSourceModal } from './components/SubmitSourceModal';
+
+function normalizeNameForMatch(str: string): string {
+  return str
+    .toLowerCase()
+    .replace(/[\s\-_・·。.,()（）【】「」'"|]/g, '')
+    .replace(/台北|臺北|台中|臺中|台南|臺南|高雄|新北|新竹/g, '');
+}
+
+function extractCityDistrictFromAddress(
+  address: string,
+  fallbackCity: string,
+  fallbackDistrict: string
+): { city: string; district: string } {
+  const normalized = address.replace(/臺/g, '台');
+  for (const c of TAIWAN_CITIES) {
+    if (normalized.includes(c.name)) {
+      const matchedDist = c.districts.find((d) => normalized.includes(d));
+      return { city: c.name, district: matchedDist || fallbackDistrict };
+    }
+  }
+  return { city: fallbackCity || '台灣', district: fallbackDistrict };
+}
+
+export default function App() {
+  const [user, setUser] = useState<User | null>(null);
+  const [authBanner, setAuthBanner] = useState<{
+    message: string;
+    standaloneUrl?: string;
+  } | null>(null);
+
+  // Firestore data
+  const [curatedList, setCuratedList] = useState<CuratedRestaurant[]>([]);
+  const [curatedLoading, setCuratedLoading] = useState(true);
+  const [firestoreError, setFirestoreError] = useState<string | null>(null);
+  const [bookmarks, setBookmarks] = useState<UserBookmark[]>([]);
+
+  // Search & filters
+  const [selectedCity, setSelectedCity] = useState<string>('');
+  const [selectedDistrict, setSelectedDistrict] = useState<string>('');
+  const [selectedPrices, setSelectedPrices] = useState<Array<1 | 2 | 3 | 4>>([]);
+  const [selectedSource, setSelectedSource] = useState<string>('all');
+  const [keyword, setKeyword] = useState<string>('');
+  const [sortBy, setSortBy] = useState<SortOption>('rating_desc');
+  const [viewMode, setViewMode] = useState<'grid' | 'split'>('grid');
+  const [showBookmarksOnly, setShowBookmarksOnly] = useState(false);
+
+  // Live Google Places state (session-only in-memory enrichment + district discovery)
+  const [liveByCuratedId, setLiveByCuratedId] = useState<Record<string, LiveGooglePlaceData>>({});
+  const [liveDiscoveryPlaces, setLiveDiscoveryPlaces] = useState<LiveGooglePlaceData[]>([]);
+  const [discoverMeta, setDiscoverMeta] = useState<{ city: string; district: string } | null>(null);
+  const [discovering, setDiscovering] = useState(false);
+  const [placesError, setPlacesError] = useState<string | null>(null);
+  const [enrichingKeys, setEnrichingKeys] = useState<Record<string, boolean>>({});
+  const [batchEnriching, setBatchEnriching] = useState(false);
+
+  // Drawer & Modal
+  const [selectedDetailKey, setSelectedDetailKey] = useState<string | null>(null);
+  const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
+
+  // Subscribe to public curated_restaurants catalog in Firestore
+  useEffect(() => {
+    setCuratedLoading(true);
+    const colRef = collection(db, 'curated_restaurants');
+    const unsub = onSnapshot(
+      colRef,
+      (snap) => {
+        const docs: CuratedRestaurant[] = snap.docs.map((d) => {
+          const data = d.data();
+          return {
+            id: d.id,
+            name: String(data.name || ''),
+            city: normalizeCityName(String(data.city || '')),
+            district: String(data.district || ''),
+            cuisine: String(data.cuisine || '精選餐廳'),
+            priceTier: (Number(data.priceTier) || 2) as 1 | 2 | 3 | 4,
+            estimatedPriceRange: String(data.estimatedPriceRange || ''),
+            signatureDish: data.signatureDish ? String(data.signatureDish) : '',
+            googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
+            sources: Array.isArray(data.sources) ? data.sources : [],
+            sourceTypes: Array.isArray(data.sourceTypes) ? data.sourceTypes : [],
+            isSeeded: Boolean(data.isSeeded),
+            ownerId: String(data.ownerId || ''),
+            contributorName: data.contributorName ? String(data.contributorName) : '',
+            createdAt: String(data.createdAt || ''),
+          };
+        });
+        setCuratedList(docs);
+        setCuratedLoading(false);
+        setFirestoreError(null);
+      },
+      (err) => {
+        setCuratedLoading(false);
+        setFirestoreError('讀取精選餐廳資料庫時發生權限或連線錯誤。');
+        try {
+          handleFirestoreError(err, OperationType.LIST, 'curated_restaurants');
+        } catch {
+          // Structured error logged in handleFirestoreError
+        }
+      }
+    );
+    return () => unsub();
+  }, []);
+
+  // Auth listener + private bookmarks subscription ONLY when signed in
+  useEffect(() => {
+    let unsubBookmarks: Unsubscribe | null = null;
+    const unsubAuth = onAuthStateChanged(auth, (u) => {
+      setUser(u);
+      unsubBookmarks?.();
+      unsubBookmarks = null;
+
+      if (!u) {
+        setBookmarks([]);
+        return;
+      }
+
+      const bq = query(collection(db, 'bookmarks'), where('ownerId', '==', u.uid));
+      unsubBookmarks = onSnapshot(
+        bq,
+        (snap) => {
+          const list: UserBookmark[] = snap.docs.map((d) => {
+            const data = d.data();
+            return {
+              id: d.id,
+              ownerId: String(data.ownerId),
+              restaurantKey: String(data.restaurantKey),
+              restaurantName: String(data.restaurantName),
+              city: String(data.city || ''),
+              district: String(data.district || ''),
+              priceTier: (Number(data.priceTier) || 2) as 1 | 2 | 3 | 4,
+              primarySourceBadge: data.primarySourceBadge ? String(data.primarySourceBadge) : '',
+              primaryProofUrl: data.primaryProofUrl ? String(data.primaryProofUrl) : '',
+              googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
+              createdAt: String(data.createdAt || ''),
+            };
+          });
+          setBookmarks(list);
+        },
+        (err) => {
+          try {
+            handleFirestoreError(err, OperationType.LIST, 'bookmarks');
+          } catch {
+            // Structured error logged
+          }
+        }
+      );
+    });
+
+    return () => {
+      unsubBookmarks?.();
+      unsubAuth();
+    };
+  }, []);
+
+  const currentCityObj = useMemo(
+    () => TAIWAN_CITIES.find((c) => c.name === selectedCity) || null,
+    [selectedCity]
+  );
+
+  const handleCityChange = (nextCity: string) => {
+    setSelectedCity(nextCity);
+    setSelectedDistrict('');
+    setPlacesError(null);
+    if (!nextCity) {
+      setLiveDiscoveryPlaces([]);
+      setDiscoverMeta(null);
+    }
+  };
+
+  const togglePriceTier = (tier: 1 | 2 | 3 | 4) => {
+    setSelectedPrices((prev) =>
+      prev.includes(tier) ? prev.filter((t) => t !== tier) : [...prev, tier]
+    );
+  };
+
+  const handleGoogleSignIn = async (): Promise<boolean> => {
+    setAuthBanner(null);
+    const result = await signInWithGoogle();
+    if (!result.success && result.errorMessage) {
+      setAuthBanner({
+        message: result.errorMessage,
+        standaloneUrl: result.needsExternalBrowser
+          ? result.standaloneUrl || getStandaloneBrowserUrl()
+          : undefined,
+      });
+    }
+    return result.success;
+  };
+
+  const handleToggleBookmark = async (item: MergedRestaurant) => {
+    let activeUser = auth.currentUser;
+    if (!activeUser) {
+      const ok = await handleGoogleSignIn();
+      if (!ok) return;
+      activeUser = auth.currentUser;
+      if (!activeUser) return;
+    }
+
+    const existing = bookmarks.find((b) => b.restaurantKey === item.key);
+    try {
+      if (existing) {
+        await deleteDoc(doc(db, 'bookmarks', existing.id));
+      } else {
+        await addDoc(collection(db, 'bookmarks'), {
+          ownerId: activeUser.uid,
+          restaurantKey: item.key,
+          restaurantName: item.name,
+          city: item.city,
+          district: item.district,
+          priceTier: item.liveGoogle?.priceTier || item.priceTier,
+          primarySourceBadge: item.sources[0]?.badge || 'Google 即時探索',
+          primaryProofUrl:
+            item.sources[0]?.proofUrl || item.liveGoogle?.googleMapsUri || '',
+          googlePlaceId: item.liveGoogle?.placeId || '',
+          createdAt: new Date().toISOString(),
+        });
+      }
+    } catch (err) {
+      try {
+        handleFirestoreError(
+          err,
+          existing ? OperationType.DELETE : OperationType.CREATE,
+          'bookmarks'
+        );
+      } catch {
+        setFirestoreError('更新口袋名單時發生錯誤，請確認登入狀態。');
+      }
+    }
+  };
+
+  const handleSubmitNewSource = async (payload: {
+    name: string;
+    city: string;
+    district: string;
+    cuisine: string;
+    priceTier: 1 | 2 | 3 | 4;
+    estimatedPriceRange: string;
+    signatureDish: string;
+    sourceType: SourceType;
+    recommender: string;
+    badge: string;
+    proofUrl: string;
+    reason: string;
+  }) => {
+    let activeUser = auth.currentUser;
+    if (!activeUser) {
+      const ok = await handleGoogleSignIn();
+      if (!ok) {
+        throw new Error('請先完成 Google 登入再提交推薦出處。');
+      }
+      activeUser = auth.currentUser;
+      if (!activeUser) throw new Error('尚未取得登入狀態。');
+    }
+
+    try {
+      await addDoc(collection(db, 'curated_restaurants'), {
+        name: payload.name,
+        city: payload.city,
+        district: payload.district,
+        cuisine: payload.cuisine,
+        priceTier: payload.priceTier,
+        estimatedPriceRange: payload.estimatedPriceRange,
+        signatureDish: payload.signatureDish,
+        googlePlaceId: '',
+        sources: [
+          {
+            sourceType: payload.sourceType,
+            recommender: payload.recommender,
+            badge: payload.badge,
+            year: String(new Date().getFullYear()),
+            proofUrl: payload.proofUrl,
+            reason: payload.reason,
+          },
+        ],
+        sourceTypes: [payload.sourceType],
+        isSeeded: false,
+        ownerId: activeUser.uid,
+        contributorName: activeUser.displayName || '美食貢獻者',
+        createdAt: new Date().toISOString(),
+      });
+    } catch (err) {
+      handleFirestoreError(err, OperationType.CREATE, 'curated_restaurants');
+    }
+  };
+
+  const handleDeleteSubmission = async (curatedId: string) => {
+    try {
+      await deleteDoc(doc(db, 'curated_restaurants', curatedId));
+      setSelectedDetailKey(null);
+    } catch (err) {
+      try {
+        handleFirestoreError(err, OperationType.DELETE, `curated_restaurants/${curatedId}`);
+      } catch {
+        setFirestoreError('無法刪除此筆投稿紀錄。');
+      }
+    }
+  };
+
+  // Discover live Google Places for selected city + district + price levels
+  const handleDiscoverDistrict = async () => {
+    const targetCity = selectedCity || '台北市';
+    if (!selectedCity) setSelectedCity(targetCity);
+    setPlacesError(null);
+    setDiscovering(true);
+
+    try {
+      const priceLevels = selectedPrices
+        .map((tier) => PRICE_TIERS.find((p) => p.tier === tier)?.googleEnum)
+        .filter((v): v is string => Boolean(v));
+
+      const places = await discoverDistrictPlaces({
+        city: targetCity,
+        district: selectedDistrict,
+        keyword: keyword.trim(),
+        priceLevels,
+      });
+
+      setLiveDiscoveryPlaces(places);
+      setDiscoverMeta({ city: targetCity, district: selectedDistrict });
+
+      // Cross-match live places onto existing curated restaurants by normalized name
+      setLiveByCuratedId((prev) => {
+        const next = { ...prev };
+        for (const item of curatedList) {
+          if (item.city !== targetCity) continue;
+          const normCurated = normalizeNameForMatch(item.name);
+          const matched = places.find((p) => {
+            if (item.googlePlaceId && p.placeId === item.googlePlaceId) return true;
+            const normPlace = normalizeNameForMatch(p.displayName);
+            return (
+              normCurated.length >= 2 &&
+              (normPlace.includes(normCurated) || normCurated.includes(normPlace))
+            );
+          });
+          if (matched && !next[item.id]?.loadedDetails) {
+            next[item.id] = matched;
+          }
+        }
+        return next;
+      });
+    } catch (err) {
+      setPlacesError(err instanceof Error ? err.message : '查詢 Google 即時餐廳失敗。');
+    } finally {
+      setDiscovering(false);
+    }
+  };
+
+  const handleQuickEnrich = async (item: MergedRestaurant) => {
+    setPlacesError(null);
+    setEnrichingKeys((prev) => ({ ...prev, [item.key]: true }));
+    try {
+      const live = await enrichRestaurantPlace({
+        placeId: item.liveGoogle?.placeId,
+        name: item.name,
+        city: item.city,
+        district: item.district,
+      });
+      handleEnrichedUpdate(item.key, live);
+    } catch (err) {
+      setPlacesError(err instanceof Error ? err.message : '查詢即時星等失敗。');
+    } finally {
+      setEnrichingKeys((prev) => ({ ...prev, [item.key]: false }));
+    }
+  };
+
+  const handleEnrichedUpdate = (key: string, liveData: LiveGooglePlaceData) => {
+    if (key.startsWith('curated:')) {
+      const curatedId = key.slice('curated:'.length);
+      setLiveByCuratedId((prev) => ({ ...prev, [curatedId]: liveData }));
+    } else if (key.startsWith('live:')) {
+      const pid = key.slice('live:'.length);
+      setLiveDiscoveryPlaces((prev) =>
+        prev.map((p) => (p.placeId === pid ? { ...p, ...liveData } : p))
+      );
+    }
+  };
+
+  // Merge Firestore curated restaurants + Live Google Discovery results
+  const mergedRestaurants = useMemo<MergedRestaurant[]>(() => {
+    const matchedPlaceIds = new Set<string>();
+    const results: MergedRestaurant[] = [];
+
+    for (const c of curatedList) {
+      const live = liveByCuratedId[c.id];
+      if (live?.placeId) matchedPlaceIds.add(live.placeId);
+      results.push({
+        key: `curated:${c.id}`,
+        curatedId: c.id,
+        name: c.name,
+        city: c.city,
+        district: c.district,
+        cuisine: c.cuisine,
+        priceTier: c.priceTier,
+        estimatedPriceRange: c.estimatedPriceRange,
+        signatureDish: c.signatureDish,
+        sources: c.sources,
+        sourceTypes: c.sourceTypes,
+        isCommunitySubmission: !c.isSeeded,
+        contributorName: c.contributorName,
+        ownerId: c.ownerId,
+        liveGoogle: live,
+      });
+    }
+
+    for (const p of liveDiscoveryPlaces) {
+      if (matchedPlaceIds.has(p.placeId)) continue;
+      const inferred = extractCityDistrictFromAddress(
+        p.formattedAddress,
+        discoverMeta?.city || selectedCity,
+        discoverMeta?.district || selectedDistrict
+      );
+      const tier = p.priceTier || 2;
+      const tierMeta = PRICE_TIERS.find((t) => t.tier === tier)!;
+      results.push({
+        key: `live:${p.placeId}`,
+        name: p.displayName,
+        city: inferred.city,
+        district: inferred.district,
+        cuisine: p.primaryTypeDisplayName || '精選餐廳',
+        priceTier: tier,
+        estimatedPriceRange: p.priceRangeText || tierMeta.rangeText,
+        sources: [],
+        sourceTypes: [],
+        liveGoogle: p,
+        isLiveDiscoveryOnly: true,
+      });
+    }
+
+    return results;
+  }, [curatedList, liveByCuratedId, liveDiscoveryPlaces, discoverMeta, selectedCity, selectedDistrict]);
+
+  const bookmarkedKeys = useMemo(
+    () => new Set(bookmarks.map((b) => b.restaurantKey)),
+    [bookmarks]
+  );
+
+  // Filter & sort merged restaurants
+  const visibleRestaurants = useMemo(() => {
+    const kw = keyword.trim().toLowerCase();
+
+    const filtered = mergedRestaurants.filter((item) => {
+      if (showBookmarksOnly && !bookmarkedKeys.has(item.key)) return false;
+      if (selectedCity && item.city !== selectedCity) return false;
+      if (selectedDistrict && item.district && item.district !== selectedDistrict) return false;
+
+      if (selectedPrices.length > 0) {
+        const tier = item.liveGoogle?.priceTier || item.priceTier;
+        if (!selectedPrices.includes(tier)) return false;
+      }
+
+      if (selectedSource !== 'all') {
+        if (selectedSource === 'live_google') {
+          if (!item.liveGoogle) return false;
+        } else if (selectedSource === '500_awards') {
+          if (
+            !item.sourceTypes.includes('500_dishes') &&
+            !item.sourceTypes.includes('500_bowls')
+          ) {
+            return false;
+          }
+        } else if (!item.sourceTypes.includes(selectedSource as SourceType)) {
+          return false;
+        }
+      }
+
+      if (kw) {
+        const haystack = [
+          item.name,
+          item.city,
+          item.district,
+          item.cuisine,
+          item.signatureDish || '',
+          ...item.sources.map((s) => `${s.recommender} ${s.badge} ${s.reason}`),
+        ]
+          .join(' ')
+          .toLowerCase();
+        if (!haystack.includes(kw)) return false;
+      }
+
+      return true;
+    });
+
+    return [...filtered].sort((a, b) => {
+      if (sortBy === 'rating_desc') {
+        const ra = a.liveGoogle?.rating ?? -1;
+        const rb = b.liveGoogle?.rating ?? -1;
+        if (rb !== ra) return rb - ra;
+        const ca = a.liveGoogle?.userRatingCount ?? -1;
+        const cb = b.liveGoogle?.userRatingCount ?? -1;
+        if (cb !== ca) return cb - ca;
+        return b.sources.length - a.sources.length;
+      }
+      if (sortBy === 'reviews_desc') {
+        const ca = a.liveGoogle?.userRatingCount ?? -1;
+        const cb = b.liveGoogle?.userRatingCount ?? -1;
+        if (cb !== ca) return cb - ca;
+        const ra = a.liveGoogle?.rating ?? -1;
+        const rb = b.liveGoogle?.rating ?? -1;
+        if (rb !== ra) return rb - ra;
+        return b.sources.length - a.sources.length;
+      }
+      if (sortBy === 'price_asc') {
+        const pa = a.liveGoogle?.priceTier || a.priceTier;
+        const pb = b.liveGoogle?.priceTier || b.priceTier;
+        if (pa !== pb) return pa - pb;
+        return (b.liveGoogle?.rating ?? 0) - (a.liveGoogle?.rating ?? 0);
+      }
+      // authority_desc
+      const score = (x: MergedRestaurant) =>
+        (x.sourceTypes.includes('michelin_star') ? 10 : 0) +
+        (x.sourceTypes.includes('michelin_bib') ? 6 : 0) +
+        (x.sourceTypes.includes('curator_map') ? 5 : 0) +
+        (x.sourceTypes.includes('500_dishes') || x.sourceTypes.includes('500_bowls') ? 5 : 0) +
+        x.sources.length * 3;
+      const diff = score(b) - score(a);
+      if (diff !== 0) return diff;
+      return (b.liveGoogle?.rating ?? 0) - (a.liveGoogle?.rating ?? 0);
+    });
+  }, [
+    mergedRestaurants,
+    showBookmarksOnly,
+    bookmarkedKeys,
+    selectedCity,
+    selectedDistrict,
+    selectedPrices,
+    selectedSource,
+    keyword,
+    sortBy,
+  ]);
+
+  const unenrichedVisibleCount = useMemo(
+    () => visibleRestaurants.filter((r) => !r.liveGoogle?.rating).length,
+    [visibleRestaurants]
+  );
+
+  // Batch enrich up to 6 visible curated restaurants so users can immediately rank by live Google stars/reviews
+  const handleBatchEnrichVisible = async () => {
+    const targets = visibleRestaurants.filter((r) => !r.liveGoogle?.rating).slice(0, 6);
+    if (targets.length === 0) return;
+    setPlacesError(null);
+    setBatchEnriching(true);
+    try {
+      for (const item of targets) {
+        const live = await enrichRestaurantPlace({
+          placeId: item.liveGoogle?.placeId,
+          name: item.name,
+          city: item.city,
+          district: item.district,
+        });
+        handleEnrichedUpdate(item.key, live);
+      }
+    } catch (err) {
+      setPlacesError(err instanceof Error ? err.message : '批次載入 Google 星等時發生錯誤。');
+    } finally {
+      setBatchEnriching(false);
+    }
+  };
+
+  const selectedDetailRestaurant = useMemo(
+    () => mergedRestaurants.find((r) => r.key === selectedDetailKey) || null,
+    [mergedRestaurants, selectedDetailKey]
+  );
+
+  return (
+    <div className="app-root">
+      <header className="site-header">
+        <div className="header-inner">
+          <div className="brand-block">
+            <div className="brand-mark" aria-hidden="true">
+              味
+            </div>
+            <div>
+              <div className="brand-title">尋味台灣</div>
+              <div className="brand-sub">台灣縣市分區 × 公信力出處 × 即時 Google 星等檢索</div>
+            </div>
+          </div>
+
+          <div className="header-actions">
+            <button
+              type="button"
+              id="btn-toggle-bookmarks"
+              className={`header-btn ${showBookmarksOnly ? 'active' : ''}`}
+              onClick={() => setShowBookmarksOnly((prev) => !prev)}
+            >
+              <Bookmark size={15} />
+              口袋名單
+              {bookmarks.length > 0 && <span className="count-dot">{bookmarks.length}</span>}
+            </button>
+
+            <button
+              type="button"
+              id="btn-open-submit-modal"
+              className="header-btn header-btn-primary"
+              onClick={() => setIsSubmitModalOpen(true)}
+            >
+              <Plus size={15} />
+              投稿權威出處
+            </button>
+
+            {user ? (
+              <div className="user-pill">
+                {user.photoURL && (
+                  <img src={user.photoURL} alt={user.displayName || 'User'} className="user-avatar" />
+                )}
+                <span>{user.displayName || user.email}</span>
+                <button type="button" className="user-signout-btn" onClick={signOutUser}>
+                  登出
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                id="btn-google-signin"
+                className="header-btn"
+                onClick={handleGoogleSignIn}
+              >
+                <LogIn size={15} />
+                Google 登入
+              </button>
+            )}
+          </div>
+        </div>
+      </header>
+
+      <main className="main-container">
+        {/* Editorial Hero */}
+        <section className="hero-banner">
+          <h1 className="hero-title">有憑有據的台灣美食地圖</h1>
+          <p className="hero-desc">
+            選擇台灣 22 縣市與 368 鄉鎮市區，搭配 Google 價位標籤（<code>$</code>～<code>$$$$</code>）篩選。每間精選餐廳皆附上<strong>可點擊查證的公信力推薦出處</strong>，並即時串聯 Google 星等、總評論數與顧客評論。
+          </p>
+          <div className="hero-source-links">
+            <a
+              href="https://guide.michelin.com/tw/zh_TW"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-ref-link"
+            >
+              《臺灣米其林指南 2026》官網 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-ref-link"
+            >
+              葉穎儒 1,097 間 Google 美食清單 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://500times.udn.com/wtimes/story/122412/9754110"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-ref-link"
+            >
+              《500盤 2026》第六屆名單 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://500times.udn.com/wtimes/story/123497/9547367"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-ref-link"
+            >
+              《500碗 2026》第四屆名單 <ExternalLink size={12} />
+            </a>
+          </div>
+        </section>
+
+        {/* Auth / API / DB Alerts */}
+        {authBanner && (
+          <div className="inline-alert" role="alert">
+            <AlertCircle size={16} />
+            <div className="inline-alert-text">
+              <span>{authBanner.message}</span>
+              {authBanner.standaloneUrl && (
+                <a
+                  href={authBanner.standaloneUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="external-signin-link"
+                >
+                  Open in Browser to Sign In <ExternalLink size={13} />
+                </a>
+              )}
+            </div>
+          </div>
+        )}
+
+        {firestoreError && (
+          <div className="inline-alert" role="alert">
+            <AlertCircle size={16} />
+            <span>{firestoreError}</span>
+          </div>
+        )}
+
+        {placesError && (
+          <div className="inline-alert" role="alert">
+            <AlertCircle size={16} />
+            <span>{placesError}</span>
+          </div>
+        )}
+
+        {/* Search & Filter Panel */}
+        <section className="search-panel" aria-label="美食搜尋與篩選條件">
+          <div className="filter-primary-row">
+            <div className="control-group">
+              <label htmlFor="select-city">台灣縣市</label>
+              <select
+                id="select-city"
+                className="control-select"
+                value={selectedCity}
+                onChange={(e) => handleCityChange(e.target.value)}
+              >
+                <option value="">全台 22 縣市</option>
+                {TAIWAN_CITIES.map((c) => (
+                  <option key={c.name} value={c.name}>
+                    {c.name}（{c.regionGroup}）
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="control-group">
+              <label htmlFor="select-district">行政區／鄉鎮市</label>
+              <select
+                id="select-district"
+                className="control-select"
+                value={selectedDistrict}
+                disabled={!currentCityObj}
+                onChange={(e) => setSelectedDistrict(e.target.value)}
+              >
+                <option value="">
+                  {currentCityObj ? `全部${currentCityObj.name}行政區` : '請先選擇縣市'}
+                </option>
+                {currentCityObj?.districts.map((d) => (
+                  <option key={d} value={d}>
+                    {d}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="control-group">
+              <label htmlFor="input-keyword">餐廳名、菜系或推薦者關鍵字</label>
+              <input
+                id="input-keyword"
+                type="search"
+                className="control-input"
+                placeholder="例如：壽司、牛肉湯、滷肉飯、葉穎儒、必比登…"
+                value={keyword}
+                onChange={(e) => setKeyword(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && selectedCity) handleDiscoverDistrict();
+                }}
+              />
+            </div>
+
+            <button
+              type="button"
+              id="btn-discover-google"
+              className="discover-cta-btn"
+              disabled={discovering}
+              onClick={handleDiscoverDistrict}
+            >
+              {discovering ? (
+                <>
+                  <Loader2 size={16} className="spin" /> 即時探索中…
+                </>
+              ) : (
+                <>
+                  <Compass size={16} /> 即時探索該區 Google 美食
+                </>
+              )}
+            </button>
+          </div>
+
+          <div className="filter-secondary-row">
+            <div className="filter-strip">
+              <span className="strip-label">預估價位</span>
+              <div className="chip-group">
+                <button
+                  type="button"
+                  className={`price-pill ${selectedPrices.length === 0 ? 'active' : ''}`}
+                  onClick={() => setSelectedPrices([])}
+                >
+                  <strong>不限價位</strong>
+                </button>
+                {PRICE_TIERS.map((p) => {
+                  const active = selectedPrices.includes(p.tier);
+                  return (
+                    <button
+                      key={p.tier}
+                      type="button"
+                      className={`price-pill ${active ? 'active' : ''}`}
+                      onClick={() => togglePriceTier(p.tier)}
+                    >
+                      <strong>{p.symbol}</strong>
+                      <span>{p.rangeText}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="filter-strip">
+              <span className="strip-label">公信力出處</span>
+              <div className="chip-group">
+                {[
+                  { id: 'all', label: '全部來源' },
+                  { id: 'michelin_star', label: '米其林星級' },
+                  { id: 'michelin_bib', label: '必比登推介' },
+                  { id: 'michelin_selected', label: '米其林入選' },
+                  { id: 'curator_map', label: '葉穎儒清單' },
+                  { id: '500_awards', label: '500盤 / 500碗' },
+                  { id: 'community', label: '社群驗證投稿' },
+                  { id: 'live_google', label: '已載入 Google 評分' },
+                ].map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    className={`source-filter-pill ${selectedSource === opt.id ? 'active' : ''}`}
+                    onClick={() => setSelectedSource(opt.id)}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Results Toolbar */}
+        <section className="results-toolbar">
+          <div className="results-summary">
+            <span className="results-count">
+              {showBookmarksOnly ? '我的口袋名單：' : '符合條件共 '}
+              <strong>{visibleRestaurants.length}</strong> 間餐廳
+            </span>
+
+            {unenrichedVisibleCount > 0 && (
+              <button
+                type="button"
+                id="btn-batch-enrich"
+                className="batch-enrich-btn"
+                disabled={batchEnriching}
+                onClick={handleBatchEnrichVisible}
+              >
+                {batchEnriching ? (
+                  <>
+                    <Loader2 size={14} className="spin" /> 載入 Google 星等中…
+                  </>
+                ) : (
+                  <>
+                    <Sparkles size={14} /> 載入前 {Math.min(6, unenrichedVisibleCount)} 間即時 Google 星等排名
+                  </>
+                )}
+              </button>
+            )}
+          </div>
+
+          <div className="toolbar-right">
+            <select
+              id="select-sort"
+              aria-label="排序方式"
+              className="sort-select"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as SortOption)}
+            >
+              <option value="rating_desc">依 Google 星等（高 → 低）</option>
+              <option value="reviews_desc">依 Google 評論數（多 → 少）</option>
+              <option value="authority_desc">依公信力背書優先</option>
+              <option value="price_asc">依預估價位（低 → 高）</option>
+            </select>
+
+            <div className="view-toggle" role="group" aria-label="檢視模式">
+              <button
+                type="button"
+                className={viewMode === 'grid' ? 'active' : ''}
+                onClick={() => setViewMode('grid')}
+              >
+                <LayoutGrid size={14} /> 卡片
+              </button>
+              <button
+                type="button"
+                className={viewMode === 'split' ? 'active' : ''}
+                onClick={() => setViewMode('split')}
+              >
+                <MapIcon size={14} /> 地圖並排
+              </button>
+            </div>
+          </div>
+        </section>
+
+        {/* Main Content Grid / Split Map View */}
+        {curatedLoading ? (
+          <div className="empty-state">
+            <Loader2 size={28} className="spin" />
+            <p>正在載入台灣權威美食名錄…</p>
+          </div>
+        ) : (
+          <div className={`content-layout view-${viewMode}`}>
+            <div className="cards-column">
+              {visibleRestaurants.length === 0 ? (
+                <div className="empty-state">
+                  <h3>目前此篩選條件尚無已收錄的權威名單</h3>
+                  <p>
+                    你可以直接點擊下方按鈕，透過 Google 地圖即時探索
+                    {selectedCity ? `「${selectedCity}${selectedDistrict}」` : '該區域'}
+                    的高評分餐廳，或投稿你私藏的公信力美食出處！
+                  </p>
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    disabled={discovering}
+                    onClick={handleDiscoverDistrict}
+                  >
+                    <Search size={15} /> 即時探索該區 Google 高評分美食
+                  </button>
+                </div>
+              ) : (
+                <div className="cards-grid">
+                  {visibleRestaurants.map((item) => (
+                    <RestaurantCard
+                      key={item.key}
+                      item={item}
+                      isBookmarked={bookmarkedKeys.has(item.key)}
+                      isEnriching={Boolean(enrichingKeys[item.key])}
+                      onToggleBookmark={handleToggleBookmark}
+                      onOpenDetail={(r) => setSelectedDetailKey(r.key)}
+                      onQuickEnrich={handleQuickEnrich}
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {viewMode === 'split' && (
+              <div className="map-column">
+                <TaiwanFoodMap
+                  restaurants={visibleRestaurants}
+                  selectedCity={selectedCity}
+                  selectedKey={selectedDetailKey}
+                  onSelectRestaurant={(r) => setSelectedDetailKey(r.key)}
+                />
+              </div>
+            )}
+          </div>
+        )}
+      </main>
+
+      <footer className="site-footer">
+        <div className="footer-inner">
+          <div className="footer-refs">
+            <strong>主要公信力參考來源：</strong>
+            <a href="https://guide.michelin.com/tw/zh_TW" target="_blank" rel="noopener noreferrer">
+              《臺灣米其林指南 2026》 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              葉穎儒 Google 地圖收藏清單 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://500times.udn.com/wtimes/story/122412/9754110"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              《500盤 2026》 <ExternalLink size={12} />
+            </a>
+            <a
+              href="https://500times.udn.com/wtimes/story/123497/9547367"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              《500碗 2026》 <ExternalLink size={12} />
+            </a>
+          </div>
+          <div className="footer-legal">
+            本網站整合 Google 地圖與即時星等評論資訊，使用本服務即代表同意{' '}
+            <a
+              href="https://maps.google.com/help/terms_maps/?utm_campaign=gmp_git_agentskills_v1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google 地圖／Google 地球額外服務條款
+            </a>{' '}
+            及{' '}
+            <a
+              href="https://policies.google.com/privacy?utm_campaign=gmp_git_agentskills_v1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google 隱私權政策
+            </a>
+            。實際營業資訊與菜單價格以各店家與原始出處公告為準。
+          </div>
+        </div>
+      </footer>
+
+      <RestaurantDetailDrawer
+        restaurant={selectedDetailRestaurant}
+        isBookmarked={
+          selectedDetailRestaurant ? bookmarkedKeys.has(selectedDetailRestaurant.key) : false
+        }
+        canDelete={Boolean(
+          user &&
+            selectedDetailRestaurant?.isCommunitySubmission &&
+            selectedDetailRestaurant.ownerId === user.uid
+        )}
+        onClose={() => setSelectedDetailKey(null)}
+        onToggleBookmark={handleToggleBookmark}
+        onDeleteSubmission={handleDeleteSubmission}
+        onEnriched={handleEnrichedUpdate}
+      />
+
+      <SubmitSourceModal
+        isOpen={isSubmitModalOpen}
+        defaultCity={selectedCity || '台北市'}
+        defaultDistrict={selectedDistrict}
+        isSignedIn={Boolean(user)}
+        onClose={() => setIsSubmitModalOpen(false)}
+        onSubmit={handleSubmitNewSource}
+      />
+    </div>
+  );
+}

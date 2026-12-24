@@ -1,0 +1,195 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// Collection curated_restaurants (ID: slug or auto-ID) ->
+//   name: string (required, 1..120),
+//   city: string (required, 2..20),
+//   district: string (required, 0..30),
+//   cuisine: string (required, 1..40),
+//   priceTier: int (required, 1..4),
+//   estimatedPriceRange: string (required, 1..40),
+//   signatureDish: string (optional, <= 160),
+//   googlePlaceId: string (optional, <= 256),
+//   sources: list<map> (required, size 1..5; item 0 validated for sourceType, recommender, badge, proofUrl, reason),
+//   sourceTypes: list<string> (required, unique, size 1..5),
+//   isSeeded: bool (required, false on client create, immutable on update),
+//   ownerId: string (required, == request.auth.uid on client create, immutable on update, <= 128),
+//   contributorName: string (optional, <= 80),
+//   createdAt: string (required, ISO-8601, immutable on update, 10..40).
+//
+// Collection bookmarks (ID: auto-ID) ->
+//   ownerId: string (required, == request.auth.uid on create, immutable on update, <= 128),
+//   restaurantKey: string (required, immutable on update, 1..256),
+//   restaurantName: string (required, 1..120),
+//   city: string (required, 0..20),
+//   district: string (required, 0..30),
+//   priceTier: int (required, 1..4),
+//   primarySourceBadge: string (optional, <= 60),
+//   primaryProofUrl: string (optional, <= 500, http/https or empty),
+//   googlePlaceId: string (optional, <= 256),
+//   createdAt: string (required, ISO-8601, immutable on update, 10..40).
+//
+// Access Matrix:
+// Collection curated_restaurants ->
+//   get, list: public (public Taiwan restaurant directory, contains no user PII);
+//   create: authenticated user (ownerId == request.auth.uid, isSeeded == false, strict schema validation);
+//   update: owner of non-seeded submission (resource.data.isSeeded == false && resource.data.ownerId == request.auth.uid, immutable ownerId/isSeeded/createdAt);
+//   delete: owner of non-seeded submission (resource.data.isSeeded == false && resource.data.ownerId == request.auth.uid).
+// Collection bookmarks ->
+//   get, list: owner only (resource.data.ownerId == request.auth.uid);
+//   create: authenticated user (request.resource.data.ownerId == request.auth.uid, strict schema validation);
+//   update: owner only (resource.data.ownerId == request.auth.uid, immutable ownerId/restaurantKey/createdAt);
+//   delete: owner only (resource.data.ownerId == request.auth.uid).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidHttpUrl(url) {
+      return url is string
+        && url.size() >= 10
+        && url.size() <= 500
+        && (url.matches("^https://.*") || url.matches("^http://.*"));
+    }
+
+    function isValidOptionalUrl(data, field) {
+      return !(field in data)
+        || (data[field] is string
+          && (data[field].size() == 0 || isValidHttpUrl(data[field])));
+    }
+
+    function isValidSourceType(val) {
+      return val is string
+        && val in [
+          'michelin_star',
+          'michelin_bib',
+          'michelin_selected',
+          'curator_map',
+          '500_bowls',
+          '500_dishes',
+          'community'
+        ];
+    }
+
+    function isValidSourceEntry(entry) {
+      return entry is map
+        && entry.keys().hasAll(['sourceType', 'recommender', 'badge', 'proofUrl', 'reason'])
+        && entry.keys().hasOnly(['sourceType', 'recommender', 'badge', 'year', 'proofUrl', 'reason'])
+        && isValidSourceType(entry.sourceType)
+        && entry.recommender is string && entry.recommender.size() >= 1 && entry.recommender.size() <= 80
+        && entry.badge is string && entry.badge.size() >= 1 && entry.badge.size() <= 60
+        && (!('year' in entry) || (entry.year is string && entry.year.size() <= 20))
+        && isValidHttpUrl(entry.proofUrl)
+        && entry.reason is string && entry.reason.size() >= 1 && entry.reason.size() <= 260;
+    }
+
+    function isValidCuratedRestaurant(data) {
+      return hasRequiredFields(data, [
+          'name', 'city', 'district', 'cuisine', 'priceTier',
+          'estimatedPriceRange', 'sources', 'sourceTypes',
+          'isSeeded', 'ownerId', 'createdAt'
+        ])
+        && hasOnlyAllowedFields(data, [
+          'name', 'city', 'district', 'cuisine', 'priceTier',
+          'estimatedPriceRange', 'signatureDish', 'googlePlaceId',
+          'sources', 'sourceTypes', 'isSeeded', 'ownerId',
+          'contributorName', 'createdAt'
+        ])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && data.city is string && data.city.size() >= 2 && data.city.size() <= 20
+        && data.district is string && data.district.size() <= 30
+        && data.cuisine is string && data.cuisine.size() >= 1 && data.cuisine.size() <= 40
+        && data.priceTier is int && data.priceTier >= 1 && data.priceTier <= 4
+        && data.estimatedPriceRange is string && data.estimatedPriceRange.size() >= 1 && data.estimatedPriceRange.size() <= 40
+        && (!('signatureDish' in data) || (data.signatureDish is string && data.signatureDish.size() <= 160))
+        && (!('googlePlaceId' in data) || (data.googlePlaceId is string && data.googlePlaceId.size() <= 256))
+        && (!('contributorName' in data) || (data.contributorName is string && data.contributorName.size() <= 80))
+        && data.sources is list
+        && data.sources.size() >= 1
+        && data.sources.size() <= 5
+        && isValidSourceEntry(data.sources[0])
+        && (data.sources.size() < 2 || isValidSourceEntry(data.sources[1]))
+        && (data.sources.size() < 3 || isValidSourceEntry(data.sources[2]))
+        && (data.sources.size() < 4 || isValidSourceEntry(data.sources[3]))
+        && (data.sources.size() < 5 || isValidSourceEntry(data.sources[4]))
+        && data.sourceTypes is list
+        && data.sourceTypes.size() >= 1
+        && data.sourceTypes.size() <= 5
+        && data.sourceTypes.size() == data.sourceTypes.toSet().size()
+        && isValidSourceType(data.sourceTypes[0])
+        && (data.sourceTypes.size() < 2 || isValidSourceType(data.sourceTypes[1]))
+        && (data.sourceTypes.size() < 3 || isValidSourceType(data.sourceTypes[2]))
+        && (data.sourceTypes.size() < 4 || isValidSourceType(data.sourceTypes[3]))
+        && (data.sourceTypes.size() < 5 || isValidSourceType(data.sourceTypes[4]))
+        && data.isSeeded is bool
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.createdAt is string && data.createdAt.size() >= 10 && data.createdAt.size() <= 40;
+    }
+
+    function isValidBookmark(data) {
+      return hasRequiredFields(data, [
+          'ownerId', 'restaurantKey', 'restaurantName', 'city', 'district', 'priceTier', 'createdAt'
+        ])
+        && hasOnlyAllowedFields(data, [
+          'ownerId', 'restaurantKey', 'restaurantName', 'city', 'district', 'priceTier',
+          'primarySourceBadge', 'primaryProofUrl', 'googlePlaceId', 'createdAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.restaurantKey is string && data.restaurantKey.size() >= 1 && data.restaurantKey.size() <= 256
+        && data.restaurantName is string && data.restaurantName.size() >= 1 && data.restaurantName.size() <= 120
+        && data.city is string && data.city.size() <= 20
+        && data.district is string && data.district.size() <= 30
+        && data.priceTier is int && data.priceTier >= 1 && data.priceTier <= 4
+        && (!('primarySourceBadge' in data) || (data.primarySourceBadge is string && data.primarySourceBadge.size() <= 60))
+        && isValidOptionalUrl(data, 'primaryProofUrl')
+        && (!('googlePlaceId' in data) || (data.googlePlaceId is string && data.googlePlaceId.size() <= 256))
+        && data.createdAt is string && data.createdAt.size() >= 10 && data.createdAt.size() <= 40;
+    }
+
+    match /curated_restaurants/{restaurantId} {
+      allow get, list: if true;
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && request.resource.data.isSeeded == false
+        && isValidCuratedRestaurant(request.resource.data);
+      allow update: if isAuthenticated()
+        && resource.data.isSeeded == false
+        && resource.data.ownerId == request.auth.uid
+        && areImmutableFieldsUnchanged(['ownerId', 'isSeeded', 'createdAt'])
+        && isValidCuratedRestaurant(request.resource.data);
+      allow delete: if isAuthenticated()
+        && resource.data.isSeeded == false
+        && resource.data.ownerId == request.auth.uid;
+    }
+
+    match /bookmarks/{bookmarkId} {
+      allow get, list: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidBookmark(request.resource.data);
+      allow update: if isAuthenticated()
+        && resource.data.ownerId == request.auth.uid
+        && areImmutableFieldsUnchanged(['ownerId', 'restaurantKey', 'createdAt'])
+        && isValidBookmark(request.resource.data);
+      allow delete: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
