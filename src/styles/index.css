@@ -102,20 +102,26 @@ textarea {
 }
 
 .brand-mark {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   flex-shrink: 0;
-  border-radius: 8px;
-  background: var(--bg-dark);
-  color: var(--gold-light);
-  border: 1px solid rgba(215, 188, 132, 0.45);
-  box-shadow: inset 0 0 0 2px var(--bg-dark), inset 0 0 0 3px rgba(215, 188, 132, 0.28), 0 4px 12px rgba(24, 21, 19, 0.18);
-  display: grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: 18px;
-  letter-spacing: 0.04em;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 4px 10px rgba(24, 21, 19, 0.2));
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.brand-mark:hover {
+  transform: translateY(-1px);
+  filter: drop-shadow(0 6px 14px rgba(24, 21, 19, 0.26));
+}
+
+.brand-logo-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .brand-title {
@@ -2256,9 +2262,8 @@ a.recommender-tag:hover {
     gap: 8px;
   }
   .brand-mark {
-    width: 32px;
-    height: 32px;
-    font-size: 16px;
+    width: 36px;
+    height: 36px;
   }
   .brand-title {
     font-size: 16px;

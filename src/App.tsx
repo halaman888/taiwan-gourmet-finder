@@ -55,6 +55,7 @@ import { RestaurantCard } from './components/RestaurantCard';
 import { RestaurantDetailDrawer } from './components/RestaurantDetailDrawer';
 import { TaiwanFoodMap } from './components/TaiwanFoodMap';
 import { SubmitSourceModal } from './components/SubmitSourceModal';
+import { BrandLogo } from './components/BrandLogo';
 
 function normalizeNameForMatch(str: string): string {
   return str
@@ -779,8 +780,8 @@ export default function App() {
       <header className="site-header">
         <div className="header-inner">
           <div className="brand-block">
-            <div className="brand-mark" aria-hidden="true">
-              味
+            <div className="brand-mark">
+              <BrandLogo />
             </div>
             <div>
               <div className="brand-title">尋味台灣</div>
