@@ -55,7 +55,7 @@ export function RestaurantDetailDrawer({
     let cancelled = false;
     setLoading(true);
     enrichRestaurantPlace({
-      placeId: restaurant.liveGoogle?.placeId,
+      placeId: restaurant.liveGoogle?.placeId || restaurant.googlePlaceId,
       name: restaurant.name,
       city: restaurant.city,
       district: restaurant.district,
@@ -90,7 +90,7 @@ export function RestaurantDetailDrawer({
     setLoading(true);
     try {
       const fresh = await enrichRestaurantPlace({
-        placeId: live?.placeId,
+        placeId: live?.placeId || restaurant.googlePlaceId,
         name: restaurant.name,
         city: restaurant.city,
         district: restaurant.district,

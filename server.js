@@ -28,39 +28,74 @@ async function ensureSeededFirestore() {
 
     const db = getFirestore(adminApp, firebaseConfig.firestoreDatabaseId);
     const colRef = db.collection('curated_restaurants');
-    const existing = await colRef.limit(1).get();
-    if (!existing.empty) {
-      console.log('Firestore curated_restaurants already populated; skipping seed.');
+    const seedData = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
+    const seedIds = new Set(seedData.map((item) => item.id));
+
+    // Check existing seeded docs to upsert new/updated ones and remove permanently closed seeded IDs
+    const existingSeededSnap = await colRef.where('isSeeded', '==', true).get();
+    const existingMap = new Map();
+    for (const d of existingSeededSnap.docs) {
+      existingMap.set(d.id, d.data());
+    }
+
+    const now = new Date().toISOString();
+    const ops = [];
+
+    for (const item of seedData) {
+      const prev = existingMap.get(item.id);
+      const needsWrite =
+        !prev ||
+        prev.mapsVerifiedAt !== item.mapsVerifiedAt ||
+        prev.googlePlaceId !== (item.googlePlaceId || '') ||
+        (prev.sources?.length || 0) !== (item.sources?.length || 0) ||
+        prev.district !== item.district;
+
+      if (needsWrite) {
+        ops.push({
+          type: 'set',
+          ref: colRef.doc(item.id),
+          data: {
+            name: item.name,
+            city: item.city,
+            district: item.district,
+            cuisine: item.cuisine,
+            priceTier: item.priceTier,
+            estimatedPriceRange: item.estimatedPriceRange,
+            signatureDish: item.signatureDish || '',
+            googlePlaceId: item.googlePlaceId || '',
+            mapsVerifiedStatus: item.mapsVerifiedStatus || '',
+            mapsVerifiedAt: item.mapsVerifiedAt || '',
+            sources: item.sources,
+            sourceTypes: item.sourceTypes,
+            isSeeded: true,
+            ownerId: 'editorial_curator',
+            contributorName: '尋味台灣編輯部',
+            createdAt: prev?.createdAt || now,
+          },
+        });
+      }
+    }
+
+    for (const [docId] of existingMap) {
+      if (!seedIds.has(docId)) {
+        ops.push({ type: 'delete', ref: colRef.doc(docId) });
+      }
+    }
+
+    if (ops.length === 0) {
+      console.log(`Firestore curated_restaurants up to date (${seedData.length} seeded records).`);
       return;
     }
 
-    const seedData = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
-    const now = new Date().toISOString();
-    const batch = db.batch();
-    for (const item of seedData) {
-      batch.set(
-        colRef.doc(item.id),
-        {
-          name: item.name,
-          city: item.city,
-          district: item.district,
-          cuisine: item.cuisine,
-          priceTier: item.priceTier,
-          estimatedPriceRange: item.estimatedPriceRange,
-          signatureDish: item.signatureDish || '',
-          googlePlaceId: item.googlePlaceId || '',
-          sources: item.sources,
-          sourceTypes: item.sourceTypes,
-          isSeeded: true,
-          ownerId: 'editorial_curator',
-          contributorName: '尋味台灣編輯部',
-          createdAt: now,
-        },
-        { merge: true }
-      );
+    for (let i = 0; i < ops.length; i += 400) {
+      const batch = db.batch();
+      for (const op of ops.slice(i, i + 400)) {
+        if (op.type === 'set') batch.set(op.ref, op.data, { merge: true });
+        else batch.delete(op.ref);
+      }
+      await batch.commit();
     }
-    await batch.commit();
-    console.log(`Seeded ${seedData.length} authoritative restaurants into Firestore.`);
+    console.log(`Synced ${ops.length} Firestore catalog updates (${seedData.length} verified open entries).`);
   } catch (err) {
     console.warn('Firestore auto-seed skipped:', err instanceof Error ? err.message : String(err));
   }
@@ -238,6 +273,7 @@ app.post('/api/places/discover', async (req, res) => {
       'places.displayName',
       'places.formattedAddress',
       'places.location',
+      'places.businessStatus',
       'places.rating',
       'places.userRatingCount',
       'places.priceLevel',
@@ -255,6 +291,7 @@ app.post('/api/places/discover', async (req, res) => {
   }
 
   const places = (result.data?.places || [])
+    .filter((p) => p?.businessStatus !== 'CLOSED_PERMANENTLY')
     .map((p) => mapPlacePayload(p, false))
     .filter(Boolean);
 

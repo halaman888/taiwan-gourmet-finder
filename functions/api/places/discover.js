@@ -37,6 +37,7 @@ export async function onRequestPost({ request, env }) {
       'places.displayName',
       'places.formattedAddress',
       'places.location',
+      'places.businessStatus',
       'places.rating',
       'places.userRatingCount',
       'places.priceLevel',
@@ -60,6 +61,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   const places = (result.data?.places || [])
+    .filter((p) => p?.businessStatus !== 'CLOSED_PERMANENTLY')
     .map((p) => mapPlacePayload(p, false))
     .filter(Boolean);
 

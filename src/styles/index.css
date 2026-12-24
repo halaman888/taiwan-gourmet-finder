@@ -652,6 +652,30 @@ textarea {
   font-size: 11.5px;
 }
 
+.verified-open-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--forest-soft);
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.source-year-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  font-family: var(--font-num);
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .card-title {
   margin: 0;
   font-family: var(--font-serif);

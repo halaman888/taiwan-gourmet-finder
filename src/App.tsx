@@ -91,6 +91,7 @@ export default function App() {
   const [selectedDistrict, setSelectedDistrict] = useState<string>('');
   const [selectedPrices, setSelectedPrices] = useState<Array<1 | 2 | 3 | 4>>([]);
   const [selectedSource, setSelectedSource] = useState<string>('all');
+  const [selectedYear, setSelectedYear] = useState<string>('all');
   const [keyword, setKeyword] = useState<string>('');
   const [sortBy, setSortBy] = useState<SortOption>('rating_desc');
   const [viewMode, setViewMode] = useState<'grid' | 'split'>('grid');
@@ -128,6 +129,8 @@ export default function App() {
             estimatedPriceRange: String(data.estimatedPriceRange || ''),
             signatureDish: data.signatureDish ? String(data.signatureDish) : '',
             googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
+            mapsVerifiedStatus: data.mapsVerifiedStatus ? String(data.mapsVerifiedStatus) : '',
+            mapsVerifiedAt: data.mapsVerifiedAt ? String(data.mapsVerifiedAt) : '',
             sources: Array.isArray(data.sources) ? data.sources : [],
             sourceTypes: Array.isArray(data.sourceTypes) ? data.sourceTypes : [],
             isSeeded: Boolean(data.isSeeded),
@@ -402,7 +405,7 @@ export default function App() {
     setEnrichingKeys((prev) => ({ ...prev, [item.key]: true }));
     try {
       const live = await enrichRestaurantPlace({
-        placeId: item.liveGoogle?.placeId,
+        placeId: item.liveGoogle?.placeId || item.googlePlaceId,
         name: item.name,
         city: item.city,
         district: item.district,
@@ -435,6 +438,7 @@ export default function App() {
     for (const c of curatedList) {
       const live = liveByCuratedId[c.id];
       if (live?.placeId) matchedPlaceIds.add(live.placeId);
+      if (c.googlePlaceId) matchedPlaceIds.add(c.googlePlaceId);
       results.push({
         key: `curated:${c.id}`,
         curatedId: c.id,
@@ -445,6 +449,9 @@ export default function App() {
         priceTier: c.priceTier,
         estimatedPriceRange: c.estimatedPriceRange,
         signatureDish: c.signatureDish,
+        googlePlaceId: c.googlePlaceId,
+        mapsVerifiedStatus: c.mapsVerifiedStatus,
+        mapsVerifiedAt: c.mapsVerifiedAt,
         sources: c.sources,
         sourceTypes: c.sourceTypes,
         isCommunitySubmission: !c.isSeeded,
@@ -471,6 +478,8 @@ export default function App() {
         cuisine: p.primaryTypeDisplayName || '精選餐廳',
         priceTier: tier,
         estimatedPriceRange: p.priceRangeText || tierMeta.rangeText,
+        googlePlaceId: p.placeId,
+        mapsVerifiedStatus: 'OPERATIONAL',
         sources: [],
         sourceTypes: [],
         liveGoogle: p,
@@ -489,6 +498,20 @@ export default function App() {
   // Filter & sort merged restaurants
   const visibleRestaurants = useMemo(() => {
     const kw = keyword.trim().toLowerCase();
+
+    const matchesSelectedYear = (item: MergedRestaurant, targetYear: string) => {
+      if (targetYear === 'all') return true;
+      const yNum = Number(targetYear);
+      return item.sources.some((s) => {
+        const text = `${s.year || ''} ${s.recommender || ''} ${s.badge || ''}`;
+        if (text.includes(targetYear)) return true;
+        const rangeMatch = text.match(/(202\d)[–\-~](202\d)/);
+        if (rangeMatch) {
+          return yNum >= Number(rangeMatch[1]) && yNum <= Number(rangeMatch[2]);
+        }
+        return false;
+      });
+    };
 
     const filtered = mergedRestaurants.filter((item) => {
       if (showBookmarksOnly && !bookmarkedKeys.has(item.key)) return false;
@@ -515,6 +538,8 @@ export default function App() {
         }
       }
 
+      if (!matchesSelectedYear(item, selectedYear)) return false;
+
       if (kw) {
         const haystack = [
           item.name,
@@ -522,7 +547,7 @@ export default function App() {
           item.district,
           item.cuisine,
           item.signatureDish || '',
-          ...item.sources.map((s) => `${s.recommender} ${s.badge} ${s.reason}`),
+          ...item.sources.map((s) => `${s.recommender} ${s.badge} ${s.year || ''} ${s.reason}`),
         ]
           .join(' ')
           .toLowerCase();
@@ -576,6 +601,7 @@ export default function App() {
     selectedDistrict,
     selectedPrices,
     selectedSource,
+    selectedYear,
     keyword,
     sortBy,
   ]);
@@ -594,7 +620,7 @@ export default function App() {
     try {
       for (const item of targets) {
         const live = await enrichRestaurantPlace({
-          placeId: item.liveGoogle?.placeId,
+          placeId: item.liveGoogle?.placeId || item.googlePlaceId,
           name: item.name,
           city: item.city,
           district: item.district,
@@ -679,7 +705,7 @@ export default function App() {
         <section className="hero-banner">
           <h1 className="hero-title">有憑有據的台灣美食地圖</h1>
           <p className="hero-desc">
-            選擇台灣 22 縣市與 368 鄉鎮市區，搭配 Google 價位標籤（<code>$</code>～<code>$$$$</code>）篩選。每間精選餐廳皆附上<strong>可點擊查證的公信力推薦出處</strong>，並即時串聯 Google 星等、總評論數與顧客評論。
+            收錄 <strong>2022–2026 歷屆《臺灣米其林指南》</strong>、<strong>2023–2026《500碗》</strong>與<strong>葉穎儒 1,097 間美食清單</strong>，並全面透過 Google 地圖過濾永久歇業店家。支援台灣 22 縣市 × 368 行政區與 <code>$</code>～<code>$$$$</code> 價位篩選，即時串聯 Google 星等與顧客評論。
           </p>
           <div className="hero-source-links">
             <a
@@ -688,7 +714,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="hero-ref-link"
             >
-              《臺灣米其林指南 2026》官網 <ExternalLink size={12} />
+              《臺灣米其林指南 2022–2026》官網 <ExternalLink size={12} />
             </a>
             <a
               href="https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1"
@@ -712,7 +738,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="hero-ref-link"
             >
-              《500碗 2026》第四屆名單 <ExternalLink size={12} />
+              《500碗 2023–2026》歷屆名單 <ExternalLink size={12} />
             </a>
           </div>
         </section>
@@ -797,7 +823,7 @@ export default function App() {
                 id="input-keyword"
                 type="search"
                 className="control-input"
-                placeholder="例如：壽司、牛肉湯、滷肉飯、葉穎儒、必比登…"
+                placeholder="例如：壽司、牛肉湯、滷肉飯、三連霸、必比登…"
                 value={keyword}
                 onChange={(e) => setKeyword(e.target.value)}
                 onKeyDown={(e) => {
@@ -873,6 +899,29 @@ export default function App() {
                     onClick={() => setSelectedSource(opt.id)}
                   >
                     {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="filter-strip">
+              <span className="strip-label">入選年份</span>
+              <div className="chip-group">
+                {[
+                  { id: 'all', label: '2022–2026 全部年份' },
+                  { id: '2026', label: '2026' },
+                  { id: '2025', label: '2025' },
+                  { id: '2024', label: '2024' },
+                  { id: '2023', label: '2023' },
+                  { id: '2022', label: '2022' },
+                ].map((yr) => (
+                  <button
+                    key={yr.id}
+                    type="button"
+                    className={`source-filter-pill ${selectedYear === yr.id ? 'active' : ''}`}
+                    onClick={() => setSelectedYear(yr.id)}
+                  >
+                    {yr.label}
                   </button>
                 ))}
               </div>

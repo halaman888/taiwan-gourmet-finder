@@ -7,6 +7,7 @@ import {
   Loader2,
   MapPin,
   MessageSquareText,
+  ShieldCheck,
   Sparkles,
   Star,
 } from 'lucide-react';
@@ -50,6 +51,22 @@ export function RestaurantCard({
               <strong>{priceSymbol}</strong>
               <span className="price-range-sub">{priceDisplay}</span>
             </span>
+            {item.mapsVerifiedStatus === 'OPERATIONAL' && (
+              <span
+                className="verified-open-pill"
+                title={`已於 ${item.mapsVerifiedAt || '近期'} 透過 Google 地圖確認正常營業（非永久歇業）`}
+              >
+                <ShieldCheck size={12} /> 營業中已驗證
+              </span>
+            )}
+            {item.mapsVerifiedStatus === 'CLOSED_TEMPORARILY' && (
+              <span
+                className="open-pill closed"
+                title={`Google 地圖於 ${item.mapsVerifiedAt || '近期'} 標示為暫停營業（非永久歇業），前往前建議確認`}
+              >
+                Google 標示暫停營業
+              </span>
+            )}
           </div>
 
           <h3 className="card-title">
@@ -139,6 +156,7 @@ export function RestaurantCard({
                 <li key={`${src.sourceType}-${idx}`} className="proof-item">
                   <div className="proof-item-top">
                     <span className={`source-badge ${meta.colorClass}`}>{src.badge}</span>
+                    {src.year && <span className="source-year-chip">{src.year}</span>}
                     <span className="proof-recommender">推薦出處：{src.recommender}</span>
                   </div>
                   <p className="proof-reason">{src.reason}</p>

@@ -26,6 +26,8 @@ export interface CuratedRestaurant {
   estimatedPriceRange: string;
   signatureDish?: string;
   googlePlaceId?: string;
+  mapsVerifiedStatus?: string;
+  mapsVerifiedAt?: string;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isSeeded: boolean;
@@ -74,6 +76,9 @@ export interface MergedRestaurant {
   priceTier: 1 | 2 | 3 | 4;
   estimatedPriceRange: string;
   signatureDish?: string;
+  googlePlaceId?: string;
+  mapsVerifiedStatus?: string;
+  mapsVerifiedAt?: string;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isCommunitySubmission?: boolean;
