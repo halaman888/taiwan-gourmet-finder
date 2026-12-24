@@ -25,7 +25,6 @@ import {
   Plus,
   Search,
   SlidersHorizontal,
-  Sparkles,
 } from 'lucide-react';
 import {
   auth,
@@ -113,7 +112,6 @@ export default function App() {
   const [discovering, setDiscovering] = useState(false);
   const [placesError, setPlacesError] = useState<string | null>(null);
   const [enrichingKeys, setEnrichingKeys] = useState<Record<string, boolean>>({});
-  const [batchEnriching, setBatchEnriching] = useState(false);
 
   // Drawer & Modal
   const [selectedDetailKey, setSelectedDetailKey] = useState<string | null>(null);
@@ -739,34 +737,6 @@ export default function App() {
     showBookmarksOnly,
   ]);
 
-  const unenrichedVisibleCount = useMemo(
-    () => visibleRestaurants.filter((r) => !r.liveGoogle?.rating).length,
-    [visibleRestaurants]
-  );
-
-  // Batch enrich up to 6 visible curated restaurants so users can immediately rank by live Google stars/reviews
-  const handleBatchEnrichVisible = async () => {
-    const targets = visibleRestaurants.filter((r) => !r.liveGoogle?.rating).slice(0, 6);
-    if (targets.length === 0) return;
-    setPlacesError(null);
-    setBatchEnriching(true);
-    try {
-      for (const item of targets) {
-        const live = await enrichRestaurantPlace({
-          placeId: item.liveGoogle?.placeId || item.googlePlaceId,
-          name: item.name,
-          city: item.city,
-          district: item.district,
-        });
-        handleEnrichedUpdate(item.key, live);
-      }
-    } catch (err) {
-      setPlacesError(err instanceof Error ? err.message : '批次載入 Google 星等時發生錯誤。');
-    } finally {
-      setBatchEnriching(false);
-    }
-  };
-
   const selectedDetailRestaurant = useMemo(
     () => mergedRestaurants.find((r) => r.key === selectedDetailKey) || null,
     [mergedRestaurants, selectedDetailKey]
@@ -1061,26 +1031,6 @@ export default function App() {
               {showBookmarksOnly ? '我的口袋名單：' : '共 '}
               <strong>{visibleRestaurants.length}</strong> 間餐廳
             </span>
-
-            {unenrichedVisibleCount > 0 && (
-              <button
-                type="button"
-                id="btn-batch-enrich"
-                className="batch-enrich-btn"
-                disabled={batchEnriching}
-                onClick={handleBatchEnrichVisible}
-              >
-                {batchEnriching ? (
-                  <>
-                    <Loader2 size={14} className="spin" /> 載入星等中…
-                  </>
-                ) : (
-                  <>
-                    <Sparkles size={14} /> 載入前 {Math.min(6, unenrichedVisibleCount)} 間 Google 星等
-                  </>
-                )}
-              </button>
-            )}
           </div>
 
           <div className="toolbar-right">

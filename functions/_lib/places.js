@@ -91,7 +91,7 @@ export async function callPlacesApi({ apiKey, url, fieldMask, body }) {
     return {
       status: 500,
       error:
-        'Cloudflare Pages 尚未設定環境變數 GOOGLE_MAPS_API_KEY，暫時無法連線至 Google Places 即時評分服務。',
+        'Cloudflare Workers 尚未設定執行期密鑰 GOOGLE_MAPS_API_KEY，暫時無法連線至 Google Places 即時評分服務。',
     };
   }
   try {
@@ -107,7 +107,15 @@ export async function callPlacesApi({ apiKey, url, fieldMask, body }) {
     });
     const data = await resp.json().catch(() => ({}));
     if (!resp.ok) {
-      const msg = data?.error?.message || `Google Places API 錯誤 (${resp.status})`;
+      const rawMsg = data?.error?.message || '';
+      if (resp.status === 429 || /quota exceeded|rate limit/i.test(rawMsg)) {
+        return {
+          status: 429,
+          error:
+            '今日 Google Places 免費即時查詢額度已達上限（每日台灣時間 16:00 重置），你仍可直接點進餐廳開啟 Google 地圖查看最新星等與評論。',
+        };
+      }
+      const msg = rawMsg || `Google Places API 錯誤 (${resp.status})`;
       return { status: resp.status, error: msg };
     }
     return { status: 200, data };
