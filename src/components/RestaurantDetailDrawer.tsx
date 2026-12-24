@@ -3,11 +3,13 @@ import {
   AlertCircle,
   Award,
   Bookmark,
+  ChevronDown,
   Clock,
   ExternalLink,
   Globe,
   Loader2,
   MapPin,
+  MessageCircle,
   MessageSquareQuote,
   Phone,
   RefreshCw,
@@ -15,37 +17,59 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import type { LiveGooglePlaceData, MergedRestaurant } from '../types';
+import type {
+  LiveGooglePlaceData,
+  MergedRestaurant,
+  UserRestaurantReview,
+} from '../types';
 import { SOURCE_META } from '../data/taiwanRegions';
 import { enrichRestaurantPlace } from '../services/placesClient';
+import { CompactUserReviews } from './CompactUserReviews';
 
 interface RestaurantDetailDrawerProps {
   restaurant: MergedRestaurant | null;
   isBookmarked: boolean;
   canDelete: boolean;
+  userReviews: UserRestaurantReview[];
+  currentUserUid?: string;
   onClose: () => void;
   onToggleBookmark: (item: MergedRestaurant) => void;
   onDeleteSubmission: (curatedId: string) => void;
   onEnriched: (key: string, liveData: LiveGooglePlaceData) => void;
+  onRequestSignIn: () => Promise<boolean>;
+  onAddReview: (payload: {
+    restaurantKey: string;
+    restaurantName: string;
+    rating: number;
+    comment: string;
+  }) => Promise<void>;
+  onDeleteReview: (reviewId: string) => Promise<void>;
 }
 
 export function RestaurantDetailDrawer({
   restaurant,
   isBookmarked,
   canDelete,
+  userReviews,
+  currentUserUid,
   onClose,
   onToggleBookmark,
   onDeleteSubmission,
   onEnriched,
+  onRequestSignIn,
+  onAddReview,
+  onDeleteReview,
 }: RestaurantDetailDrawerProps) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showHours, setShowHours] = useState(false);
+  const [showUserReviews, setShowUserReviews] = useState(false);
 
   useEffect(() => {
     if (!restaurant) return;
     setError(null);
     setShowHours(false);
+    setShowUserReviews(false);
 
     if (restaurant.liveGoogle?.loadedDetails) {
       setLoading(false);
@@ -315,6 +339,39 @@ export function RestaurantDetailDrawer({
               <p className="muted-copy">
                 此餐廳由 Google 地圖即時探索取得。如果你有這間餐廳的媒體報導、米其林或美食家推薦出處連結，歡迎使用上方「投稿權威出處」將它納入驗證名錄！
               </p>
+            )}
+          </section>
+
+          {/* Compact Collapsible In-App Community Reviews */}
+          <section className="drawer-section drawer-user-reviews-section">
+            <button
+              type="button"
+              className="drawer-reviews-collapse-header"
+              aria-expanded={showUserReviews}
+              onClick={() => setShowUserReviews((prev) => !prev)}
+            >
+              <span className="drawer-section-title" style={{ margin: 0 }}>
+                <MessageCircle size={15} /> 站內食客評論
+                {userReviews.length > 0 ? ` (${userReviews.length})` : ''}
+              </span>
+              <span className="drawer-collapse-hint">
+                {showUserReviews ? '收合' : '展開 / 留言'}
+                <ChevronDown
+                  size={14}
+                  className={showUserReviews ? 'chevron-rotated' : ''}
+                />
+              </span>
+            </button>
+            {showUserReviews && (
+              <CompactUserReviews
+                restaurantKey={restaurant.key}
+                restaurantName={restaurant.name}
+                reviews={userReviews}
+                currentUserUid={currentUserUid}
+                onRequestSignIn={onRequestSignIn}
+                onAddReview={onAddReview}
+                onDeleteReview={onDeleteReview}
+              />
             )}
           </section>
 

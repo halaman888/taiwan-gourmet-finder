@@ -1,25 +1,42 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   Bookmark,
+  ChevronDown,
   ChevronRight,
   ExternalLink,
   Loader2,
   MapPin,
+  MessageCircle,
   MessageSquareText,
   ShieldCheck,
   Sparkles,
   Star,
 } from 'lucide-react';
-import type { MergedRestaurant, RecommendationSource } from '../types';
+import type {
+  MergedRestaurant,
+  RecommendationSource,
+  UserRestaurantReview,
+} from '../types';
 import { SOURCE_META } from '../data/taiwanRegions';
+import { CompactUserReviews } from './CompactUserReviews';
 
 interface RestaurantCardProps {
   item: MergedRestaurant;
   isBookmarked: boolean;
   isEnriching: boolean;
+  userReviews: UserRestaurantReview[];
+  currentUserUid?: string;
   onToggleBookmark: (item: MergedRestaurant) => void;
   onOpenDetail: (item: MergedRestaurant) => void;
   onQuickEnrich: (item: MergedRestaurant) => void;
+  onRequestSignIn: () => Promise<boolean>;
+  onAddReview: (payload: {
+    restaurantKey: string;
+    restaurantName: string;
+    rating: number;
+    comment: string;
+  }) => Promise<void>;
+  onDeleteReview: (reviewId: string) => Promise<void>;
 }
 
 function formatCompactTagLabel(src: RecommendationSource): string {
@@ -34,10 +51,16 @@ export function RestaurantCard({
   item,
   isBookmarked,
   isEnriching,
+  userReviews,
+  currentUserUid,
   onToggleBookmark,
   onOpenDetail,
   onQuickEnrich,
+  onRequestSignIn,
+  onAddReview,
+  onDeleteReview,
 }: RestaurantCardProps) {
+  const [showComments, setShowComments] = useState(false);
   const effectivePriceTier = item.liveGoogle?.priceTier || item.priceTier;
   const priceSymbol = '$'.repeat(effectivePriceTier);
   const priceDisplay = item.liveGoogle?.priceRangeText || item.estimatedPriceRange;
@@ -137,7 +160,7 @@ export function RestaurantCard({
         </p>
       )}
 
-      {/* Compact Footer: Live Google Rating + Detail Action */}
+      {/* Compact Footer: Live Google Rating + Collapsible User Comments + Detail Action */}
       <div className="card-compact-footer">
         <div className="compact-google-slot">
           {item.liveGoogle?.rating !== undefined ? (
@@ -176,15 +199,41 @@ export function RestaurantCard({
           )}
         </div>
 
-        <button
-          type="button"
-          className="detail-open-btn"
-          onClick={() => onOpenDetail(item)}
-        >
-          評論與詳情
-          <ChevronRight size={15} />
-        </button>
+        <div className="card-footer-actions">
+          <button
+            type="button"
+            className={`comment-toggle-btn ${showComments ? 'active' : ''}`}
+            aria-expanded={showComments}
+            onClick={() => setShowComments((prev) => !prev)}
+          >
+            <MessageCircle size={13} />
+            <span>評論{userReviews.length > 0 ? ` (${userReviews.length})` : ''}</span>
+            <ChevronDown size={12} className={showComments ? 'chevron-rotated' : ''} />
+          </button>
+
+          <button
+            type="button"
+            className="detail-open-btn"
+            onClick={() => onOpenDetail(item)}
+          >
+            詳情
+            <ChevronRight size={15} />
+          </button>
+        </div>
       </div>
+
+      {/* Collapsible Indented User Reviews */}
+      {showComments && (
+        <CompactUserReviews
+          restaurantKey={item.key}
+          restaurantName={item.name}
+          reviews={userReviews}
+          currentUserUid={currentUserUid}
+          onRequestSignIn={onRequestSignIn}
+          onAddReview={onAddReview}
+          onDeleteReview={onDeleteReview}
+        />
+      )}
     </article>
   );
 }

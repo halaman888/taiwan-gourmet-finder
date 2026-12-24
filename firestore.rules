@@ -29,6 +29,16 @@ rules_version = '2';
 //   googlePlaceId: string (optional, <= 256),
 //   createdAt: string (required, ISO-8601, immutable on update, 10..40).
 //
+// Collection restaurant_reviews (ID: auto-ID) ->
+//   restaurantKey: string (required, immutable on update, 1..256),
+//   restaurantName: string (required, 1..120),
+//   ownerId: string (required, == request.auth.uid on create, immutable on update, 1..128),
+//   authorName: string (required, public display name only, no email/PII, 1..60),
+//   authorPhotoUrl: string (optional, <= 500, http/https or empty),
+//   rating: int (required, 1..5),
+//   comment: string (required, 1..400),
+//   createdAt: string (required, ISO-8601, immutable on update, 10..40).
+//
 // Access Matrix:
 // Collection curated_restaurants ->
 //   get, list: public (public Taiwan restaurant directory, contains no user PII);
@@ -40,6 +50,11 @@ rules_version = '2';
 //   create: authenticated user (request.resource.data.ownerId == request.auth.uid, strict schema validation);
 //   update: owner only (resource.data.ownerId == request.auth.uid, immutable ownerId/restaurantKey/createdAt);
 //   delete: owner only (resource.data.ownerId == request.auth.uid).
+// Collection restaurant_reviews ->
+//   get, list: public (public user reviews on Taiwan restaurants; contains display name only, no email/PII);
+//   create: authenticated user (request.resource.data.ownerId == request.auth.uid, strict schema validation);
+//   update: author/owner only (resource.data.ownerId == request.auth.uid, immutable ownerId/restaurantKey/createdAt, strict schema validation);
+//   delete: author/owner only (resource.data.ownerId == request.auth.uid).
 
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -160,6 +175,24 @@ service cloud.firestore {
         && data.createdAt is string && data.createdAt.size() >= 10 && data.createdAt.size() <= 40;
     }
 
+    function isValidRestaurantReview(data) {
+      return hasRequiredFields(data, [
+          'restaurantKey', 'restaurantName', 'ownerId', 'authorName', 'rating', 'comment', 'createdAt'
+        ])
+        && hasOnlyAllowedFields(data, [
+          'restaurantKey', 'restaurantName', 'ownerId', 'authorName', 'authorPhotoUrl',
+          'rating', 'comment', 'createdAt'
+        ])
+        && data.restaurantKey is string && data.restaurantKey.size() >= 1 && data.restaurantKey.size() <= 256
+        && data.restaurantName is string && data.restaurantName.size() >= 1 && data.restaurantName.size() <= 120
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 60
+        && isValidOptionalUrl(data, 'authorPhotoUrl')
+        && data.rating is int && data.rating >= 1 && data.rating <= 5
+        && data.comment is string && data.comment.size() >= 1 && data.comment.size() <= 400
+        && data.createdAt is string && data.createdAt.size() >= 10 && data.createdAt.size() <= 40;
+    }
+
     match /curated_restaurants/{restaurantId} {
       allow get, list: if true;
       allow create: if isAuthenticated()
@@ -185,6 +218,18 @@ service cloud.firestore {
         && resource.data.ownerId == request.auth.uid
         && areImmutableFieldsUnchanged(['ownerId', 'restaurantKey', 'createdAt'])
         && isValidBookmark(request.resource.data);
+      allow delete: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    match /restaurant_reviews/{reviewId} {
+      allow get, list: if true;
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidRestaurantReview(request.resource.data);
+      allow update: if isAuthenticated()
+        && resource.data.ownerId == request.auth.uid
+        && areImmutableFieldsUnchanged(['ownerId', 'restaurantKey', 'createdAt'])
+        && isValidRestaurantReview(request.resource.data);
       allow delete: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
     }
 

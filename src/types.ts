@@ -103,4 +103,16 @@ export interface UserBookmark {
   createdAt: string;
 }
 
+export interface UserRestaurantReview {
+  id: string;
+  restaurantKey: string;
+  restaurantName: string;
+  ownerId: string;
+  authorName: string;
+  authorPhotoUrl?: string;
+  rating: number;
+  comment: string;
+  createdAt: string;
+}
+
 export type SortOption = 'rating_desc' | 'reviews_desc' | 'authority_desc' | 'price_asc';

@@ -6,6 +6,7 @@ import {
   deleteDoc,
   doc,
   getDocs,
+  limit,
   onSnapshot,
   query,
   where,
@@ -48,6 +49,7 @@ import type {
   SortOption,
   SourceType,
   UserBookmark,
+  UserRestaurantReview,
 } from './types';
 import { RestaurantCard } from './components/RestaurantCard';
 import { RestaurantDetailDrawer } from './components/RestaurantDetailDrawer';
@@ -88,6 +90,7 @@ export default function App() {
   const [curatedLoading, setCuratedLoading] = useState(true);
   const [firestoreError, setFirestoreError] = useState<string | null>(null);
   const [bookmarks, setBookmarks] = useState<UserBookmark[]>([]);
+  const [userReviews, setUserReviews] = useState<UserRestaurantReview[]>([]);
 
   // Search & filters
   const [selectedCity, setSelectedCity] = useState<string>('');
@@ -159,6 +162,36 @@ export default function App() {
           // Structured error logged in handleFirestoreError
         }
       });
+
+    getDocs(query(collection(db, 'restaurant_reviews'), limit(500)))
+      .then((snap) => {
+        if (cancelled) return;
+        const list: UserRestaurantReview[] = snap.docs.map((d) => {
+          const data = d.data();
+          return {
+            id: d.id,
+            restaurantKey: String(data.restaurantKey || ''),
+            restaurantName: String(data.restaurantName || ''),
+            ownerId: String(data.ownerId || ''),
+            authorName: String(data.authorName || '食客'),
+            authorPhotoUrl: data.authorPhotoUrl ? String(data.authorPhotoUrl) : undefined,
+            rating: Number(data.rating) || 5,
+            comment: String(data.comment || ''),
+            createdAt: String(data.createdAt || ''),
+          };
+        });
+        list.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+        setUserReviews(list);
+      })
+      .catch((err) => {
+        if (cancelled) return;
+        try {
+          handleFirestoreError(err, OperationType.LIST, 'restaurant_reviews');
+        } catch {
+          // Structured error logged
+        }
+      });
+
     return () => {
       cancelled = true;
     };
@@ -369,6 +402,73 @@ export default function App() {
       }
     }
   };
+
+  const handleAddReview = async (payload: {
+    restaurantKey: string;
+    restaurantName: string;
+    rating: number;
+    comment: string;
+  }) => {
+    let activeUser = auth.currentUser;
+    if (!activeUser) {
+      const ok = await handleGoogleSignIn();
+      if (!ok) throw new Error('請先完成 Google 登入再發表評論。');
+      activeUser = auth.currentUser;
+      if (!activeUser) throw new Error('尚未取得登入狀態。');
+    }
+
+    const trimmedComment = payload.comment.trim().slice(0, 400);
+    if (!trimmedComment) throw new Error('請輸入評論內容。');
+
+    const createdAt = new Date().toISOString();
+    const authorPhotoUrl =
+      activeUser.photoURL && /^https?:\/\//.test(activeUser.photoURL)
+        ? activeUser.photoURL.slice(0, 500)
+        : '';
+
+    const docPayload = {
+      restaurantKey: payload.restaurantKey.slice(0, 256),
+      restaurantName: payload.restaurantName.slice(0, 120),
+      ownerId: activeUser.uid,
+      authorName: (activeUser.displayName || 'Google 食客').trim().slice(0, 60) || 'Google 食客',
+      authorPhotoUrl,
+      rating: Math.min(5, Math.max(1, Math.round(payload.rating))),
+      comment: trimmedComment,
+      createdAt,
+    };
+
+    try {
+      const ref = await addDoc(collection(db, 'restaurant_reviews'), docPayload);
+      setUserReviews((prev) => [
+        {
+          id: ref.id,
+          ...docPayload,
+          authorPhotoUrl: authorPhotoUrl || undefined,
+        },
+        ...prev,
+      ]);
+    } catch (err) {
+      handleFirestoreError(err, OperationType.CREATE, 'restaurant_reviews');
+    }
+  };
+
+  const handleDeleteReview = async (reviewId: string) => {
+    try {
+      await deleteDoc(doc(db, 'restaurant_reviews', reviewId));
+      setUserReviews((prev) => prev.filter((r) => r.id !== reviewId));
+    } catch (err) {
+      handleFirestoreError(err, OperationType.DELETE, `restaurant_reviews/${reviewId}`);
+    }
+  };
+
+  const reviewsByRestaurantKey = useMemo(() => {
+    const map: Record<string, UserRestaurantReview[]> = {};
+    for (const r of userReviews) {
+      if (!map[r.restaurantKey]) map[r.restaurantKey] = [];
+      map[r.restaurantKey].push(r);
+    }
+    return map;
+  }, [userReviews]);
 
   // Discover live Google Places for selected city + district + price levels
   const handleDiscoverDistrict = async () => {
@@ -1050,9 +1150,14 @@ export default function App() {
                         item={item}
                         isBookmarked={bookmarkedKeys.has(item.key)}
                         isEnriching={Boolean(enrichingKeys[item.key])}
+                        userReviews={reviewsByRestaurantKey[item.key] || []}
+                        currentUserUid={user?.uid}
                         onToggleBookmark={handleToggleBookmark}
                         onOpenDetail={(r) => setSelectedDetailKey(r.key)}
                         onQuickEnrich={handleQuickEnrich}
+                        onRequestSignIn={handleGoogleSignIn}
+                        onAddReview={handleAddReview}
+                        onDeleteReview={handleDeleteReview}
                       />
                     ))}
                   </div>
@@ -1241,10 +1346,19 @@ export default function App() {
             selectedDetailRestaurant?.isCommunitySubmission &&
             selectedDetailRestaurant.ownerId === user.uid
         )}
+        userReviews={
+          selectedDetailRestaurant
+            ? reviewsByRestaurantKey[selectedDetailRestaurant.key] || []
+            : []
+        }
+        currentUserUid={user?.uid}
         onClose={() => setSelectedDetailKey(null)}
         onToggleBookmark={handleToggleBookmark}
         onDeleteSubmission={handleDeleteSubmission}
         onEnriched={handleEnrichedUpdate}
+        onRequestSignIn={handleGoogleSignIn}
+        onAddReview={handleAddReview}
+        onDeleteReview={handleDeleteReview}
       />
 
       <SubmitSourceModal
