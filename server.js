@@ -48,6 +48,7 @@ async function ensureSeededFirestore() {
         prev.mapsVerifiedAt !== item.mapsVerifiedAt ||
         prev.googlePlaceId !== (item.googlePlaceId || '') ||
         (prev.sources?.length || 0) !== (item.sources?.length || 0) ||
+        prev.city !== item.city ||
         prev.district !== item.district;
 
       if (needsWrite) {
