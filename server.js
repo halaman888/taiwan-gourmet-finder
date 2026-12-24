@@ -47,9 +47,9 @@ async function ensureSeededFirestore() {
         !prev ||
         prev.mapsVerifiedAt !== item.mapsVerifiedAt ||
         prev.googlePlaceId !== (item.googlePlaceId || '') ||
-        (prev.sources?.length || 0) !== (item.sources?.length || 0) ||
         prev.city !== item.city ||
-        prev.district !== item.district;
+        prev.district !== item.district ||
+        JSON.stringify(prev.sources || []) !== JSON.stringify(item.sources || []);
 
       if (needsWrite) {
         ops.push({
