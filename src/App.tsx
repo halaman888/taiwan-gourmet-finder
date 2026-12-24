@@ -99,6 +99,7 @@ export default function App() {
   // Search & filters
   const [selectedCity, setSelectedCity] = useState<string>('');
   const [selectedDistrict, setSelectedDistrict] = useState<string>('');
+  const [includeUnspecifiedDistrict, setIncludeUnspecifiedDistrict] = useState(false);
   const [selectedPrices, setSelectedPrices] = useState<Array<1 | 2 | 3 | 4>>([]);
   const [selectedSources, setSelectedSources] = useState<string[]>([]);
   const [showLiveDiscovery, setShowLiveDiscovery] = useState(true);
@@ -640,12 +641,16 @@ export default function App() {
       const live = liveByCuratedId[c.id];
       if (live?.placeId) matchedPlaceIds.add(live.placeId);
       if (c.googlePlaceId) matchedPlaceIds.add(c.googlePlaceId);
+      const inferredLive =
+        !c.district && live?.formattedAddress
+          ? extractCityDistrictFromAddress(live.formattedAddress, c.city, '')
+          : null;
       results.push({
         key: `curated:${c.id}`,
         curatedId: c.id,
         name: c.name,
-        city: c.city,
-        district: c.district,
+        city: inferredLive?.city || c.city,
+        district: c.district || inferredLive?.district || '',
         cuisine: c.cuisine,
         priceTier: c.priceTier,
         estimatedPriceRange: c.estimatedPriceRange,
@@ -717,7 +722,13 @@ export default function App() {
     const filtered = mergedRestaurants.filter((item) => {
       if (showBookmarksOnly && !bookmarkedKeys.has(item.key)) return false;
       if (selectedCity && item.city !== selectedCity) return false;
-      if (selectedDistrict && item.district && item.district !== selectedDistrict) return false;
+      if (selectedDistrict) {
+        if (item.district) {
+          if (item.district !== selectedDistrict) return false;
+        } else if (!includeUnspecifiedDistrict) {
+          return false;
+        }
+      }
 
       if (selectedPrices.length > 0) {
         const tier = item.liveGoogle?.priceTier || item.priceTier;
@@ -822,6 +833,7 @@ export default function App() {
     bookmarkedKeys,
     selectedCity,
     selectedDistrict,
+    includeUnspecifiedDistrict,
     selectedPrices,
     selectedSources,
     showLiveDiscovery,
@@ -835,6 +847,7 @@ export default function App() {
   }, [
     selectedCity,
     selectedDistrict,
+    includeUnspecifiedDistrict,
     selectedPrices,
     selectedSources,
     showLiveDiscovery,
@@ -843,6 +856,17 @@ export default function App() {
     sortBy,
     showBookmarksOnly,
   ]);
+
+  useEffect(() => {
+    setIncludeUnspecifiedDistrict(false);
+  }, [selectedCity, selectedDistrict]);
+
+  const unspecifiedDistrictCount = useMemo(() => {
+    if (!selectedCity || !selectedDistrict) return 0;
+    return mergedRestaurants.filter(
+      (item) => item.city === selectedCity && !item.district && !item.isLiveDiscoveryOnly
+    ).length;
+  }, [mergedRestaurants, selectedCity, selectedDistrict]);
 
   const selectedDetailRestaurant = useMemo(
     () => mergedRestaurants.find((r) => r.key === selectedDetailKey) || null,
@@ -1218,6 +1242,20 @@ export default function App() {
               {showBookmarksOnly ? '我的口袋名單：' : '共 '}
               <strong>{visibleRestaurants.length}</strong> 間餐廳
             </span>
+
+            {selectedCity && selectedDistrict && unspecifiedDistrictCount > 0 && (
+              <button
+                type="button"
+                className={`discovery-toggle-pill ${includeUnspecifiedDistrict ? '' : 'is-hidden'}`}
+                onClick={() => setIncludeUnspecifiedDistrict((prev) => !prev)}
+                title="部分原始榜單僅註明縣市、尚未細分行政區，可視需求展開一併瀏覽"
+              >
+                <span>
+                  {includeUnspecifiedDistrict ? '✓ 已含' : '＋ 含'}
+                  {selectedCity}尚未分區 ({unspecifiedDistrictCount})
+                </span>
+              </button>
+            )}
 
             {liveDiscoveryCount > 0 && (
               <button

@@ -148,12 +148,26 @@ function applyMatch(item, match) {
   else if (status === 'CLOSED_TEMPORARILY') tempClosed++;
 }
 
-// Phase 1: Fill missing googlePlaceId via SearchTextRequest (independent 100/day bucket)
+// Phase 1: Fill missing googlePlaceId & missing district via SearchTextRequest (independent 100/day bucket)
 if (MAX_SEARCH > 0) {
   const missingPlaceIdIndices = catalog
-    .map((item, idx) => ({ idx, hasId: Boolean(item.googlePlaceId), verifiedAt: item.mapsVerifiedAt || '' }))
+    .map((item, idx) => ({
+      idx,
+      hasId: Boolean(item.googlePlaceId),
+      missingDist: !item.district || item.city === '台灣' ? 0 : 1,
+      priority:
+        item.sourceTypes?.includes('michelin_bib') || item.sourceTypes?.includes('michelin_selected')
+          ? 0
+          : 1,
+      verifiedAt: item.mapsVerifiedAt || '',
+    }))
     .filter((x) => !x.hasId && (forceToday || x.verifiedAt !== today))
-    .sort((a, b) => a.verifiedAt.localeCompare(b.verifiedAt))
+    .sort(
+      (a, b) =>
+        a.missingDist - b.missingDist ||
+        a.priority - b.priority ||
+        a.verifiedAt.localeCompare(b.verifiedAt)
+    )
     .slice(0, MAX_SEARCH)
     .map((x) => x.idx);
 
