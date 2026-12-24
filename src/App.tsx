@@ -784,7 +784,7 @@ export default function App() {
             </div>
             <div>
               <div className="brand-title">尋味台灣</div>
-              <div className="brand-sub">台灣縣市分區 × 權威美食 × 即時 Google 星等</div>
+              <div className="brand-sub">TAIWAN GASTRONOMY GUIDE</div>
             </div>
           </div>
 
