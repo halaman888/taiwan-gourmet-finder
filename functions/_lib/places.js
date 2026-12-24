@@ -112,7 +112,7 @@ export async function callPlacesApi({ apiKey, url, fieldMask, body }) {
         return {
           status: 429,
           error:
-            '今日 Google Places 免費即時查詢額度已達上限（每日台灣時間 16:00 重置），你仍可直接點進餐廳開啟 Google 地圖查看最新星等與評論。',
+            '因為這是免費小工具，今天的 Google 即時星等查詢次數剛好用完了～每天下午 4 點就會自動恢復，現在也可以先點進 Google 地圖直接看最新星星和評論喔！',
         };
       }
       const msg = rawMsg || `Google Places API 錯誤 (${resp.status})`;

@@ -18,6 +18,7 @@ import {
   ChevronDown,
   Compass,
   ExternalLink,
+  Info,
   LayoutGrid,
   Loader2,
   LogIn,
@@ -25,6 +26,7 @@ import {
   Plus,
   Search,
   SlidersHorizontal,
+  X,
 } from 'lucide-react';
 import {
   auth,
@@ -812,8 +814,8 @@ export default function App() {
       <main className="main-container">
         {/* Auth / API / DB Alerts */}
         {authBanner && (
-          <div className="inline-alert" role="alert">
-            <AlertCircle size={16} />
+          <div className="inline-alert inline-alert-info" role="status">
+            <Info size={16} />
             <div className="inline-alert-text">
               <span>{authBanner.message}</span>
               {authBanner.standaloneUrl && (
@@ -827,20 +829,44 @@ export default function App() {
                 </a>
               )}
             </div>
+            <button
+              type="button"
+              className="inline-alert-dismiss"
+              onClick={() => setAuthBanner(null)}
+              aria-label="關閉提示"
+            >
+              <X size={15} />
+            </button>
           </div>
         )}
 
         {firestoreError && (
           <div className="inline-alert" role="alert">
             <AlertCircle size={16} />
-            <span>{firestoreError}</span>
+            <span className="inline-alert-text">{firestoreError}</span>
+            <button
+              type="button"
+              className="inline-alert-dismiss"
+              onClick={() => setFirestoreError(null)}
+              aria-label="關閉提示"
+            >
+              <X size={15} />
+            </button>
           </div>
         )}
 
         {placesError && (
-          <div className="inline-alert" role="alert">
-            <AlertCircle size={16} />
-            <span>{placesError}</span>
+          <div className="inline-alert inline-alert-info" role="status">
+            <Info size={16} />
+            <span className="inline-alert-text">{placesError}</span>
+            <button
+              type="button"
+              className="inline-alert-dismiss"
+              onClick={() => setPlacesError(null)}
+              aria-label="關閉提示"
+            >
+              <X size={15} />
+            </button>
           </div>
         )}
 

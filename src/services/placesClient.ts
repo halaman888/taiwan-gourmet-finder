@@ -5,6 +5,37 @@ const latchedErrors = new Map<string, string>();
 const clientCache = new Map<string, LiveGooglePlaceData>();
 const discoverCache = new Map<string, LiveGooglePlaceData[]>();
 
+export function formatQuotaFriendlyMessage(): string {
+  const now = new Date();
+  const nextReset = new Date(now);
+  // Daily Google Places quota resets at 08:00 UTC (16:00 Taiwan time)
+  nextReset.setUTCHours(8, 0, 0, 0);
+  if (nextReset.getTime() <= now.getTime()) {
+    nextReset.setUTCDate(nextReset.getUTCDate() + 1);
+  }
+  const diffMin = Math.max(1, Math.round((nextReset.getTime() - now.getTime()) / 60000));
+  const hours = Math.floor(diffMin / 60);
+  const mins = diffMin % 60;
+
+  let waitText = '';
+  if (hours >= 1 && mins >= 10) {
+    waitText = `大約再等 ${hours} 小時 ${mins} 分鐘`;
+  } else if (hours >= 1) {
+    waitText = `大約再等 ${hours} 小時`;
+  } else {
+    waitText = `大約再等 ${mins} 分鐘`;
+  }
+
+  return `因為這是免費小工具，今天的 Google 即時星等查詢次數剛好用完了～${waitText}（下午 4 點）就又可以用囉，現在也可以先點進 Google 地圖直接看最新星星和評論！`;
+}
+
+function normalizePlacesError(status: number, rawMessage?: string): string {
+  if (status === 429 || (rawMessage && /quota exceeded|rate limit|額度已達上限|免費小工具/i.test(rawMessage))) {
+    return formatQuotaFriendlyMessage();
+  }
+  return rawMessage || `暫時無法讀取 Google 即時資訊（狀態碼 ${status}），請稍後再試。`;
+}
+
 export function clearLatchedError(key?: string) {
   if (key) latchedErrors.delete(key);
   else latchedErrors.clear();
@@ -41,7 +72,7 @@ export async function discoverDistrictPlaces(params: {
 
   const data = await resp.json().catch(() => null);
   if (!resp.ok) {
-    const msg = data?.error || `無法取得 Google 餐廳資料（狀態碼 ${resp.status}）`;
+    const msg = normalizePlacesError(resp.status, data?.error);
     if (resp.status === 429 || resp.status === 403 || resp.status === 400) {
       latchedErrors.set(reqKey, msg);
     }
@@ -90,7 +121,7 @@ export async function enrichRestaurantPlace(params: {
 
   const data = await resp.json().catch(() => null);
   if (!resp.ok) {
-    const msg = data?.error || `無法讀取 Google 星等與評論（狀態碼 ${resp.status}）`;
+    const msg = normalizePlacesError(resp.status, data?.error);
     if (resp.status === 429 || resp.status === 403 || resp.status === 400) {
       latchedErrors.set(reqKey, msg);
     }

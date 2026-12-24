@@ -7,6 +7,7 @@ import {
   Clock,
   ExternalLink,
   Globe,
+  Info,
   Loader2,
   MapPin,
   MessageCircle,
@@ -164,16 +165,24 @@ export function RestaurantDetailDrawer({
         </div>
 
         <div className="drawer-body">
-          {/* Error Banner */}
+          {/* Soft Info / Error Banner */}
           {error && (
-            <div className="inline-alert" role="alert">
-              <AlertCircle size={16} />
+            <div className="inline-alert inline-alert-info" role="status">
+              <Info size={16} />
               <div className="inline-alert-text">
                 <span>{error}</span>
                 <button type="button" className="retry-link-btn" onClick={handleRetry}>
                   <RefreshCw size={13} /> 重試查詢
                 </button>
               </div>
+              <button
+                type="button"
+                className="inline-alert-dismiss"
+                onClick={() => setError(null)}
+                aria-label="關閉提示"
+              >
+                <X size={15} />
+              </button>
             </div>
           )}
 
@@ -275,16 +284,19 @@ export function RestaurantDetailDrawer({
             </div>
 
             <div className="drawer-external-actions">
-              {live?.googleMapsUri && (
-                <a
-                  href={live.googleMapsUri}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-primary-sm"
-                >
-                  在 Google 地圖開啟與導航 <ExternalLink size={14} />
-                </a>
-              )}
+              <a
+                href={
+                  live?.googleMapsUri ||
+                  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                    `${restaurant.name} ${restaurant.city}${restaurant.district}`
+                  )}`
+                }
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary-sm"
+              >
+                在 Google 地圖開啟與導航 <ExternalLink size={14} />
+              </a>
               {live?.websiteUri && (
                 <a
                   href={live.websiteUri}
