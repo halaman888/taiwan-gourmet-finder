@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  Award,
   Bookmark,
   ChevronRight,
   ExternalLink,
@@ -11,7 +10,7 @@ import {
   Sparkles,
   Star,
 } from 'lucide-react';
-import type { MergedRestaurant } from '../types';
+import type { MergedRestaurant, RecommendationSource } from '../types';
 import { SOURCE_META } from '../data/taiwanRegions';
 
 interface RestaurantCardProps {
@@ -21,6 +20,14 @@ interface RestaurantCardProps {
   onToggleBookmark: (item: MergedRestaurant) => void;
   onOpenDetail: (item: MergedRestaurant) => void;
   onQuickEnrich: (item: MergedRestaurant) => void;
+}
+
+function formatCompactTagLabel(src: RecommendationSource): string {
+  const base = src.badge || src.recommender;
+  if (src.year && !base.includes(src.year)) {
+    return `${base} · ${src.year}`;
+  }
+  return base;
 }
 
 export function RestaurantCard({
@@ -34,10 +41,9 @@ export function RestaurantCard({
   const effectivePriceTier = item.liveGoogle?.priceTier || item.priceTier;
   const priceSymbol = '$'.repeat(effectivePriceTier);
   const priceDisplay = item.liveGoogle?.priceRangeText || item.estimatedPriceRange;
-  const hasMultipleSources = item.sources.length >= 2;
 
   return (
-    <article className={`restaurant-card ${hasMultipleSources ? 'card-multi-endorsed' : ''}`}>
+    <article className="restaurant-card card-compact">
       <div className="card-header">
         <div className="card-title-group">
           <div className="card-location-line">
@@ -54,17 +60,17 @@ export function RestaurantCard({
             {item.mapsVerifiedStatus === 'OPERATIONAL' && (
               <span
                 className="verified-open-pill"
-                title={`已於 ${item.mapsVerifiedAt || '近期'} 透過 Google 地圖確認正常營業（非永久歇業）`}
+                title={`已於 ${item.mapsVerifiedAt || '近期'} 透過 Google 地圖確認正常營業`}
               >
-                <ShieldCheck size={12} /> 營業中已驗證
+                <ShieldCheck size={12} /> 營業中
               </span>
             )}
             {item.mapsVerifiedStatus === 'CLOSED_TEMPORARILY' && (
               <span
                 className="open-pill closed"
-                title={`Google 地圖於 ${item.mapsVerifiedAt || '近期'} 標示為暫停營業（非永久歇業），前往前建議確認`}
+                title={`Google 地圖於 ${item.mapsVerifiedAt || '近期'} 標示暫停營業`}
               >
-                Google 標示暫停營業
+                暫停營業
               </span>
             )}
           </div>
@@ -87,31 +93,70 @@ export function RestaurantCard({
           title={isBookmarked ? '已收藏於口袋名單' : '加入口袋名單'}
           onClick={() => onToggleBookmark(item)}
         >
-          <Bookmark size={18} fill={isBookmarked ? 'currentColor' : 'none'} />
+          <Bookmark size={17} fill={isBookmarked ? 'currentColor' : 'none'} />
         </button>
       </div>
 
-      {/* Live Google Rating & Review Count Row */}
-      <div className="card-google-bar">
-        {item.liveGoogle?.rating !== undefined ? (
-          <div className="google-metrics">
-            <span className="google-rating-pill">
-              <Star size={14} fill="#C58B2A" stroke="#C58B2A" />
-              <strong>{item.liveGoogle.rating.toFixed(1)}</strong>
-            </span>
-            <span className="google-reviews-count">
-              <MessageSquareText size={13} />
-              {(item.liveGoogle.userRatingCount ?? 0).toLocaleString()} 則 Google 評論
-            </span>
-            {typeof item.liveGoogle.openNow === 'boolean' && (
-              <span className={`open-pill ${item.liveGoogle.openNow ? 'open' : 'closed'}`}>
-                {item.liveGoogle.openNow ? '營業中' : '目前休息'}
+      {/* Compact Recommender Tag Pills */}
+      <div className="recommender-tags-row" aria-label="推薦來源標籤">
+        {item.sources.length > 0 ? (
+          item.sources.map((src, idx) => {
+            const meta = SOURCE_META[src.sourceType] || SOURCE_META.community;
+            const label = formatCompactTagLabel(src);
+            return src.proofUrl ? (
+              <a
+                key={`${src.sourceType}-${idx}`}
+                href={src.proofUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`recommender-tag ${meta.colorClass}`}
+                title={`${src.recommender}：${src.reason}（點擊查看原始出處）`}
+              >
+                <span>{label}</span>
+                <ExternalLink size={11} />
+              </a>
+            ) : (
+              <span
+                key={`${src.sourceType}-${idx}`}
+                className={`recommender-tag ${meta.colorClass}`}
+                title={`${src.recommender}：${src.reason}`}
+              >
+                {label}
               </span>
-            )}
-          </div>
+            );
+          })
         ) : (
-          <div className="google-metrics-empty">
-            <span className="google-unfetched-hint">尚未載入即時 Google 星等</span>
+          <span className="recommender-tag badge-slate">Google 地圖即時探索</span>
+        )}
+      </div>
+
+      {/* Compact Signature Dish Line */}
+      {item.signatureDish && (
+        <p className="card-signature-compact" title={item.signatureDish}>
+          {item.signatureDish}
+        </p>
+      )}
+
+      {/* Compact Footer: Live Google Rating + Detail Action */}
+      <div className="card-compact-footer">
+        <div className="compact-google-slot">
+          {item.liveGoogle?.rating !== undefined ? (
+            <div className="google-metrics">
+              <span className="google-rating-pill">
+                <Star size={14} fill="#C58B2A" stroke="#C58B2A" />
+                <strong>{item.liveGoogle.rating.toFixed(1)}</strong>
+              </span>
+              <span className="google-reviews-count">
+                <MessageSquareText size={13} />
+                {(item.liveGoogle.userRatingCount ?? 0).toLocaleString()}
+              </span>
+              {typeof item.liveGoogle.openNow === 'boolean' && (
+                <span className={`open-pill ${item.liveGoogle.openNow ? 'open' : 'closed'}`}>
+                  {item.liveGoogle.openNow ? '營業中' : '休息中'}
+                </span>
+              )}
+            </div>
+          ) : (
             <button
               type="button"
               className="quick-enrich-btn"
@@ -124,95 +169,19 @@ export function RestaurantCard({
                 </>
               ) : (
                 <>
-                  <Sparkles size={13} /> 即時查詢 Google 星等
+                  <Sparkles size={13} /> 查 Google 星等
                 </>
               )}
             </button>
-          </div>
-        )}
-      </div>
+          )}
+        </div>
 
-      {/* Signature Dish */}
-      {item.signatureDish && (
-        <p className="card-signature">
-          <span className="sig-label">代表特色</span>
-          {item.signatureDish}
-        </p>
-      )}
-
-      {/* Authoritative Proof Sources */}
-      <div className="proof-section">
-        {hasMultipleSources && (
-          <div className="multi-source-banner">
-            <Award size={14} /> 多重公信力來源共同推薦（{item.sources.length} 項背書）
-          </div>
-        )}
-
-        {item.sources.length > 0 ? (
-          <ul className="proof-list">
-            {item.sources.map((src, idx) => {
-              const meta = SOURCE_META[src.sourceType] || SOURCE_META.community;
-              return (
-                <li key={`${src.sourceType}-${idx}`} className="proof-item">
-                  <div className="proof-item-top">
-                    <span className={`source-badge ${meta.colorClass}`}>{src.badge}</span>
-                    {src.year && <span className="source-year-chip">{src.year}</span>}
-                    <span className="proof-recommender">推薦出處：{src.recommender}</span>
-                  </div>
-                  <p className="proof-reason">{src.reason}</p>
-                  {src.proofUrl && (
-                    <a
-                      href={src.proofUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="proof-link"
-                    >
-                      點選查看原始出處證明
-                      <ExternalLink size={13} />
-                    </a>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        ) : (
-          <div className="live-discovery-note">
-            <span>來源：Google 地圖即時高評分探索（尚未收錄於編輯部權威榜單）</span>
-            {item.liveGoogle?.googleMapsUri && (
-              <a
-                href={item.liveGoogle.googleMapsUri}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="proof-link"
-              >
-                在 Google 地圖查證
-                <ExternalLink size={13} />
-              </a>
-            )}
-          </div>
-        )}
-      </div>
-
-      {/* Card Footer */}
-      <div className="card-footer">
-        {item.liveGoogle?.googleMapsUri ? (
-          <a
-            href={item.liveGoogle.googleMapsUri}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="footer-maps-link"
-          >
-            Google 地圖 <ExternalLink size={13} />
-          </a>
-        ) : (
-          <span className="footer-hint">點擊右側展開即時評論與詳細資訊</span>
-        )}
         <button
           type="button"
           className="detail-open-btn"
           onClick={() => onOpenDetail(item)}
         >
-          查看 Google 評論與詳情
+          評論與詳情
           <ChevronRight size={15} />
         </button>
       </div>

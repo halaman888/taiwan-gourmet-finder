@@ -598,6 +598,60 @@ textarea {
   border-color: var(--border-strong);
 }
 
+.card-compact {
+  padding: 16px 18px;
+  gap: 10px;
+}
+
+.recommender-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.recommender-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: filter 0.15s ease, transform 0.12s ease;
+}
+
+a.recommender-tag:hover {
+  filter: brightness(0.94);
+  transform: translateY(-1px);
+}
+
+.card-signature-compact {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-compact-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.compact-google-slot {
+  display: flex;
+  align-items: center;
+}
+
 .card-multi-endorsed {
   background: linear-gradient(180deg, #fffdf9 0%, #ffffff 42%);
 }
