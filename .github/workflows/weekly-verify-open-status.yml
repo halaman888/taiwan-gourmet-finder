@@ -1,15 +1,19 @@
-name: Weekly Verify Restaurant Open Status
+name: Daily 03:00 Verify Restaurant Open Status & Place IDs
 
 on:
   schedule:
-    # Every Monday at 02:00 Asia/Taipei (UTC+8) = Sunday 18:00 UTC
-    - cron: '0 18 * * 0'
+    # Every day at 03:00 Asia/Taipei (UTC+8) = 19:00 UTC
+    - cron: '0 19 * * *'
   workflow_dispatch:
     inputs:
-      max_checks:
-        description: 'Maximum restaurants to verify in this run'
+      max_search:
+        description: 'Max new Place ID lookups (SearchTextRequest)'
         required: false
-        default: '85'
+        default: '70'
+      max_details:
+        description: 'Max existing Place ID re-checks (GetPlaceRequest)'
+        required: false
+        default: '70'
 
 permissions:
   contents: write
@@ -26,16 +30,17 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Verify Google Maps businessStatus (exclude CLOSED_PERMANENTLY)
+      - name: Verify Google Maps businessStatus & fill Place IDs (exclude CLOSED_PERMANENTLY)
         env:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
-          MAX_CHECKS: ${{ inputs.max_checks || '85' }}
+          MAX_SEARCH: ${{ inputs.max_search || '70' }}
+          MAX_DETAILS: ${{ inputs.max_details || '70' }}
         run: |
           if [ -z "${GOOGLE_MAPS_API_KEY}" ]; then
             echo "Skipping verification: GOOGLE_MAPS_API_KEY secret is not configured in GitHub Repository Secrets."
             exit 0
           fi
-          node scripts/verify-open-status.mjs --max="${MAX_CHECKS}"
+          node scripts/verify-open-status.mjs --max-search="${MAX_SEARCH}" --max-details="${MAX_DETAILS}"
 
       - name: Commit and push updated catalog if changed
         run: |
@@ -46,5 +51,5 @@ jobs:
             exit 0
           fi
           git add data/seedRestaurants.json
-          git commit -m "chore(data): weekly Monday 02:00 Google Maps open-status verification"
+          git commit -m "chore(data): daily 03:00 Google Maps open-status & Place ID verification"
           git push

@@ -19,7 +19,14 @@ if (!API_KEY) {
 
 const args = process.argv.slice(2);
 const maxArg = args.find((a) => a.startsWith('--max='));
-const MAX_CHECKS = maxArg ? Math.max(1, Number(maxArg.split('=')[1]) || 85) : 85;
+const maxSearchArg = args.find((a) => a.startsWith('--max-search='));
+const maxDetailsArg = args.find((a) => a.startsWith('--max-details='));
+const forceToday = args.includes('--force');
+const defaultCap = maxArg ? Math.max(0, Number(maxArg.split('=')[1]) || 70) : 70;
+const MAX_SEARCH = maxSearchArg ? Math.max(0, Number(maxSearchArg.split('=')[1]) || 0) : defaultCap;
+const MAX_DETAILS = maxDetailsArg
+  ? Math.max(0, Number(maxDetailsArg.split('=')[1]) || 0)
+  : defaultCap;
 const seedPath = path.join(rootDir, 'data', 'seedRestaurants.json');
 
 const TAIWAN_CITIES = [
@@ -58,37 +65,37 @@ function parseCityDistrict(address, fallbackCity, fallbackDistrict) {
   return { city: fallbackCity, district: fallbackDistrict };
 }
 
-async function verifyItem(item) {
-  if (item.googlePlaceId) {
-    const u = new URL(
-      `https://places.googleapis.com/v1/places/${encodeURIComponent(item.googlePlaceId)}`
-    );
-    u.searchParams.set('languageCode', 'zh-TW');
-    u.searchParams.set('regionCode', 'TW');
-    const resp = await fetch(u.toString(), {
-      method: 'GET',
-      headers: {
-        'X-Goog-Api-Key': API_KEY,
-        'X-Goog-FieldMask': 'id,displayName,businessStatus,formattedAddress',
-        'X-Goog-Maps-Solution-ID': 'gmp_git_agentskills_v1',
-      },
-    });
-    const data = await resp.json().catch(() => ({}));
-    if (!resp.ok) {
-      const err = new Error(data?.error?.message || `HTTP ${resp.status}`);
-      err.status = resp.status;
-      throw err;
-    }
-    return data?.id ? data : null;
+async function verifyByPlaceId(item) {
+  const u = new URL(
+    `https://places.googleapis.com/v1/places/${encodeURIComponent(item.googlePlaceId)}`
+  );
+  u.searchParams.set('languageCode', 'zh-TW');
+  u.searchParams.set('regionCode', 'TW');
+  const resp = await fetch(u.toString(), {
+    method: 'GET',
+    headers: {
+      'X-Goog-Api-Key': API_KEY,
+      'X-Goog-FieldMask': 'id,businessStatus,formattedAddress',
+      'X-Goog-Maps-Solution-ID': 'gmp_git_agentskills_v1',
+    },
+  });
+  const data = await resp.json().catch(() => ({}));
+  if (!resp.ok) {
+    const err = new Error(data?.error?.message || `HTTP ${resp.status}`);
+    err.status = resp.status;
+    throw err;
   }
+  return data?.id ? data : null;
+}
 
+async function verifyByTextSearch(item) {
   const query = `${item.name} ${item.city}${item.district || ''} 台灣`.trim();
   const resp = await fetch('https://places.googleapis.com/v1/places:searchText', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       'X-Goog-Api-Key': API_KEY,
-      'X-Goog-FieldMask': 'places.id,places.displayName,places.businessStatus,places.formattedAddress',
+      'X-Goog-FieldMask': 'places.id,places.businessStatus,places.formattedAddress',
       'X-Goog-Maps-Solution-ID': 'gmp_git_agentskills_v1',
     },
     body: JSON.stringify({
@@ -108,55 +115,86 @@ async function verifyItem(item) {
 }
 
 const catalog = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
-const today = new Date().toISOString().slice(0, 10);
-
-// Prioritize unverified entries first, then oldest-verified entries
-const indicesToCheck = catalog
-  .map((item, idx) => ({ idx, verifiedAt: item.mapsVerifiedAt || '' }))
-  .sort((a, b) => a.verifiedAt.localeCompare(b.verifiedAt))
-  .slice(0, MAX_CHECKS)
-  .map((x) => x.idx);
+const today = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 const removedIds = new Set();
-let checked = 0;
+let searchChecked = 0;
+let detailsChecked = 0;
 let operational = 0;
 let tempClosed = 0;
 let permClosed = 0;
+let placeIdsAdded = 0;
 
-for (const idx of indicesToCheck) {
-  const item = catalog[idx];
-  try {
-    const match = await verifyItem(item);
-    checked++;
-    if (!match) {
-      item.mapsVerifiedAt = today;
-      continue;
-    }
-    const status = match.businessStatus || 'UNKNOWN';
-    if (status === 'CLOSED_PERMANENTLY') {
-      removedIds.add(item.id);
-      permClosed++;
-      console.log(`[REMOVED CLOSED_PERMANENTLY] ${item.name} (${item.city})`);
-      continue;
-    }
-    const parsed = parseCityDistrict(match.formattedAddress, item.city, item.district);
-    item.city = parsed.city;
-    item.district = parsed.district || item.district;
-    item.googlePlaceId = match.id;
-    item.mapsVerifiedStatus = status;
+function applyMatch(item, match) {
+  if (!match) {
     item.mapsVerifiedAt = today;
-    if (status === 'OPERATIONAL') operational++;
-    else if (status === 'CLOSED_TEMPORARILY') tempClosed++;
-  } catch (err) {
-    console.error(`[HALT ${err.status || 'NET'}] ${item.name}: ${err.message}`);
-    if (err.status === 429 || err.status === 403 || err.status === 400) {
-      break;
+    return;
+  }
+  const status = match.businessStatus || 'UNKNOWN';
+  if (status === 'CLOSED_PERMANENTLY') {
+    removedIds.add(item.id);
+    permClosed++;
+    console.log(`[REMOVED CLOSED_PERMANENTLY] ${item.name} (${item.city})`);
+    return;
+  }
+  const parsed = parseCityDistrict(match.formattedAddress, item.city, item.district);
+  item.city = parsed.city;
+  item.district = parsed.district || item.district;
+  if (!item.googlePlaceId && match.id) placeIdsAdded++;
+  item.googlePlaceId = match.id;
+  item.mapsVerifiedStatus = status;
+  item.mapsVerifiedAt = today;
+  if (status === 'OPERATIONAL') operational++;
+  else if (status === 'CLOSED_TEMPORARILY') tempClosed++;
+}
+
+// Phase 1: Fill missing googlePlaceId via SearchTextRequest (independent 100/day bucket)
+if (MAX_SEARCH > 0) {
+  const missingPlaceIdIndices = catalog
+    .map((item, idx) => ({ idx, hasId: Boolean(item.googlePlaceId), verifiedAt: item.mapsVerifiedAt || '' }))
+    .filter((x) => !x.hasId && (forceToday || x.verifiedAt !== today))
+    .sort((a, b) => a.verifiedAt.localeCompare(b.verifiedAt))
+    .slice(0, MAX_SEARCH)
+    .map((x) => x.idx);
+
+  for (const idx of missingPlaceIdIndices) {
+    const item = catalog[idx];
+    try {
+      const match = await verifyByTextSearch(item);
+      searchChecked++;
+      applyMatch(item, match);
+    } catch (err) {
+      console.error(`[SEARCH HALT ${err.status || 'NET'}] ${item.name}: ${err.message}`);
+      if (err.status === 429 || err.status === 403 || err.status === 400) break;
+    }
+  }
+}
+
+// Phase 2: Re-verify oldest entries that already have googlePlaceId via GetPlaceRequest (independent 100/day bucket)
+if (MAX_DETAILS > 0) {
+  const existingPlaceIdIndices = catalog
+    .map((item, idx) => ({ idx, hasId: Boolean(item.googlePlaceId), verifiedAt: item.mapsVerifiedAt || '' }))
+    .filter((x) => x.hasId && (forceToday || x.verifiedAt !== today))
+    .sort((a, b) => a.verifiedAt.localeCompare(b.verifiedAt))
+    .slice(0, MAX_DETAILS)
+    .map((x) => x.idx);
+
+  for (const idx of existingPlaceIdIndices) {
+    const item = catalog[idx];
+    try {
+      const match = await verifyByPlaceId(item);
+      detailsChecked++;
+      applyMatch(item, match);
+    } catch (err) {
+      console.error(`[DETAILS HALT ${err.status || 'NET'}] ${item.name}: ${err.message}`);
+      if (err.status === 429 || err.status === 403 || err.status === 400) break;
     }
   }
 }
 
 const updated = catalog.filter((item) => !removedIds.has(item.id));
 fs.writeFileSync(seedPath, JSON.stringify(updated, null, 2) + '\n');
+const totalWithPlaceId = updated.filter((item) => Boolean(item.googlePlaceId)).length;
 console.log(
-  `Weekly verification finished: checked=${checked}, operational=${operational}, tempClosed=${tempClosed}, removedPermanentlyClosed=${permClosed}, remainingTotal=${updated.length}`
+  `Daily verification finished: searchChecked=${searchChecked}, detailsChecked=${detailsChecked}, placeIdsAdded=${placeIdsAdded}, operational=${operational}, tempClosed=${tempClosed}, removedPermanentlyClosed=${permClosed}, totalWithPlaceId=${totalWithPlaceId}/${updated.length}`
 );

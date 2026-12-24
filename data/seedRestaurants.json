@@ -3261,9 +3261,9 @@
     "priceTier": 4,
     "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJnaykAxWpQjQRnSZt6p0IkUU",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-24",
     "sources": [
       {
         "sourceType": "michelin_star",

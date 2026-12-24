@@ -65,43 +65,15 @@ export function RestaurantDetailDrawer({
   const [error, setError] = useState<string | null>(null);
   const [showHours, setShowHours] = useState(false);
   const [showUserReviews, setShowUserReviews] = useState(false);
+  const [fetchedTimeLabel, setFetchedTimeLabel] = useState<string | null>(null);
 
   useEffect(() => {
     if (!restaurant) return;
     setError(null);
+    setLoading(false);
     setShowHours(false);
     setShowUserReviews(false);
-
-    if (restaurant.liveGoogle?.loadedDetails) {
-      setLoading(false);
-      return;
-    }
-
-    let cancelled = false;
-    setLoading(true);
-    enrichRestaurantPlace({
-      placeId: restaurant.liveGoogle?.placeId || restaurant.googlePlaceId,
-      name: restaurant.name,
-      city: restaurant.city,
-      district: restaurant.district,
-    })
-      .then((live) => {
-        if (!cancelled) {
-          onEnriched(restaurant.key, live);
-        }
-      })
-      .catch((err) => {
-        if (!cancelled) {
-          setError(err instanceof Error ? err.message : '無法取得 Google 地圖即時資訊。');
-        }
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
+    setFetchedTimeLabel(null);
   }, [restaurant?.key]);
 
   if (!restaurant) return null;
@@ -110,7 +82,7 @@ export function RestaurantDetailDrawer({
   const effectiveTier = live?.priceTier || restaurant.priceTier;
   const priceDisplay = live?.priceRangeText || restaurant.estimatedPriceRange;
 
-  const handleRetry = async () => {
+  const handleFetchLiveDetails = async (forceRetry = false) => {
     setError(null);
     setLoading(true);
     try {
@@ -119,11 +91,15 @@ export function RestaurantDetailDrawer({
         name: restaurant.name,
         city: restaurant.city,
         district: restaurant.district,
-        forceRetry: true,
+        forceRetry,
       });
       onEnriched(restaurant.key, fresh);
+      const now = new Date();
+      setFetchedTimeLabel(
+        `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`
+      );
     } catch (err) {
-      setError(err instanceof Error ? err.message : '重新查詢失敗。');
+      setError(err instanceof Error ? err.message : '暫時無法查詢 Google 即時資訊。');
     } finally {
       setLoading(false);
     }
@@ -171,7 +147,11 @@ export function RestaurantDetailDrawer({
               <Info size={16} />
               <div className="inline-alert-text">
                 <span>{error}</span>
-                <button type="button" className="retry-link-btn" onClick={handleRetry}>
+                <button
+                  type="button"
+                  className="retry-link-btn"
+                  onClick={() => handleFetchLiveDetails(true)}
+                >
                   <RefreshCw size={13} /> 重試查詢
                 </button>
               </div>
@@ -190,7 +170,7 @@ export function RestaurantDetailDrawer({
             <div className="inline-alert" role="alert">
               <AlertCircle size={16} />
               <span>
-                Google 地圖目前顯示此店家為「永久歇業」，系統將於下次每週一例行查核自動移出名錄。
+                Google 地圖目前顯示此店家為「永久歇業」，系統將於下次凌晨 03:00 例行查核自動移出名錄。
               </span>
             </div>
           )}
@@ -206,11 +186,25 @@ export function RestaurantDetailDrawer({
           <section className="drawer-section google-summary-box">
             <div className="section-label-row">
               <h3 className="drawer-section-title">Google 地圖即時評分與資訊</h3>
-              {loading && (
+              {loading ? (
                 <span className="loading-inline">
-                  <Loader2 size={14} className="spin" /> 同步 Google 評論中…
+                  <Loader2 size={14} className="spin" /> 查詢即時資訊中…
                 </span>
-              )}
+              ) : live?.loadedDetails ? (
+                <button
+                  type="button"
+                  className="drawer-refresh-pill"
+                  onClick={() => handleFetchLiveDetails(true)}
+                  title="重新查詢最新 Google 即時星等與營業時間"
+                >
+                  <RefreshCw size={12} />
+                  {fetchedTimeLabel ? `已於 ${fetchedTimeLabel} 更新` : '重新整理'}
+                </button>
+              ) : restaurant.mapsVerifiedStatus === 'OPERATIONAL' && restaurant.mapsVerifiedAt ? (
+                <span className="drawer-verified-date">
+                  已於 {restaurant.mapsVerifiedAt} 確認營業
+                </span>
+              ) : null}
             </div>
 
             <div className="drawer-metrics-grid">
@@ -284,6 +278,24 @@ export function RestaurantDetailDrawer({
             </div>
 
             <div className="drawer-external-actions">
+              {!live?.loadedDetails && (
+                <button
+                  type="button"
+                  className="btn-secondary-sm drawer-fetch-live-btn"
+                  disabled={loading}
+                  onClick={() => handleFetchLiveDetails(false)}
+                >
+                  {loading ? (
+                    <>
+                      <Loader2 size={14} className="spin" /> 查詢中…
+                    </>
+                  ) : (
+                    <>
+                      <RefreshCw size={14} /> 查詢即時星等・電話・營業時間
+                    </>
+                  )}
+                </button>
+              )}
               <a
                 href={
                   live?.googleMapsUri ||
