@@ -643,10 +643,12 @@ export default function App() {
 
     const normalizeKey = (raw: string) =>
       raw
+        .normalize('NFKD')
+        .replace(/[\u0300-\u036f]/g, '')
         .toLowerCase()
         .replace(/臺/g, '台')
         .replace(/[\(（\[【].*?[\)）\]】]/g, '')
-        .replace(/[\s\-_・·。.,'"|｜\/\\&＆!！?？~～]/g, '')
+        .replace(/[\s\-_・·。.,'"’‘`|｜\/\\&＆!！?？~～]/g, '')
         .trim();
 
     // Process seeded curated restaurants first so community submissions merge cleanly onto them if duplicated
@@ -1475,7 +1477,7 @@ export default function App() {
           <div className="footer-sources-header">
             <h2 className="footer-sources-title">資料來源與權威出處</h2>
             <p className="footer-sources-note">
-              收錄 2022–2026 歷屆官方評鑑榜單與美食達人地圖清單，每週一凌晨 02:00 自動比對 Google 地圖營業狀態，點開任一餐廳亦可即時查看最新 Google 星等、評論與原始出處連結。
+              收錄 2022–2026 歷屆官方評鑑榜單與美食達人地圖清單，每天凌晨 03:00 自動比對 Google 地圖營業狀態，點開任一餐廳亦可即時查看最新 Google 星等、評論與原始出處連結。
             </p>
           </div>
 

@@ -50,10 +50,19 @@
         "year": "2023",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/michelin-guide-taiwan-starred-restaurant-2023",
         "reason": "於 2023 年正式晉升為全球首間台灣菜米其林三星餐廳，2024–2026 持續蟬聯。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2025–2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
       }
     ],
     "sourceTypes": [
-      "michelin_star"
+      "michelin_star",
+      "500_dishes"
     ],
     "googlePlaceId": "ChIJIduw3BKsQjQR3Gkz01ZqB8s",
     "mapsVerifiedStatus": "OPERATIONAL",
@@ -639,7 +648,8 @@
         "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
         "badge": "葉穎儒清單",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒美食清單，主打復古氛圍的日式原始燒與新鮮魚獲。"
+        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。",
+        "year": "2026"
       }
     ],
     "sourceTypes": [
@@ -3417,10 +3427,27 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "《臺灣米其林指南 2026》二星餐廳。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "michelin_star"
+      "michelin_star",
+      "500_dishes"
     ]
   },
   {
@@ -3443,10 +3470,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "《臺灣米其林指南 2026》二星餐廳。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "michelin_star"
+      "michelin_star",
+      "500_dishes"
     ]
   },
   {
@@ -4062,6 +4098,14 @@
         "year": "2026",
         "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
         "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（5盤）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（2盤）。"
       }
     ],
     "sourceTypes": [
@@ -4805,11 +4849,20 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "入選《臺灣米其林指南 2026》推薦餐廳名單。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
       }
     ],
     "sourceTypes": [
       "michelin_star",
-      "michelin_selected"
+      "michelin_selected",
+      "500_dishes"
     ]
   },
   {
@@ -6750,8 +6803,8 @@
     "city": "台北市",
     "district": "信義區",
     "cuisine": "米其林入選餐廳",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$300–800",
+    "priceTier": 3,
+    "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
     "googlePlaceId": "ChIJ1aJVJjurQjQRYjE5HALiq5o",
     "mapsVerifiedStatus": "OPERATIONAL",
@@ -6764,10 +6817,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "入選《臺灣米其林指南 2026》推薦餐廳名單。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
       }
     ],
     "sourceTypes": [
-      "michelin_selected"
+      "michelin_selected",
+      "500_dishes"
     ]
   },
   {
@@ -9992,18 +10054,34 @@
     ]
   },
   {
-    "id": "tw-piccola-enoteca-15uvgnz-228",
-    "name": "彼刻 Piccola Enoteca",
+    "id": "yeh-list-991-彼刻義式餐酒館-piccola-enoteca",
+    "name": "彼刻義式餐酒館 Piccola Enoteca",
     "city": "新竹縣",
     "district": "竹北市",
-    "cuisine": "米其林入選餐廳",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$300–800",
+    "cuisine": "餐酒館",
+    "priceTier": 3,
+    "estimatedPriceRange": "約 NT$800–1,800",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖收藏清單）",
+        "badge": "葉穎儒精選",
+        "year": "2026",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.2★）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2025–2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
+      },
       {
         "sourceType": "michelin_selected",
         "recommender": "《臺灣米其林指南 2026》",
@@ -10014,6 +10092,8 @@
       }
     ],
     "sourceTypes": [
+      "curator_map",
+      "500_dishes",
       "michelin_selected"
     ]
   },
@@ -23576,13 +23656,13 @@
     ]
   },
   {
-    "id": "tw-spot-x2ootw-717",
-    "name": "寶慶路口洪記魯肉飯",
+    "id": "yeh-list-67-寶慶路口-洪記魯肉飯",
+    "name": "寶慶路口—洪記魯肉飯",
     "city": "台北市",
     "district": "中正區",
-    "cuisine": "台灣小吃",
-    "priceTier": 1,
-    "estimatedPriceRange": "約 NT$300 以下",
+    "cuisine": "中式料理",
+    "priceTier": 2,
+    "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -23590,11 +23670,11 @@
     "sources": [
       {
         "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖 1,097 間美食清單）",
-        "badge": "葉穎儒清單",
-        "year": "2025–2026",
+        "recommender": "葉穎儒（Google 地圖收藏清單）",
+        "badge": "葉穎儒精選",
+        "year": "2025、2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒公開分享的 Google 地圖精選美食清單。"
+        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.4★）。"
       }
     ],
     "sourceTypes": [
@@ -23784,32 +23864,6 @@
     ]
   },
   {
-    "id": "yeh-list-41-滿酌屋-mansyakuya-大同原始燒",
-    "name": "滿酌屋 mansyakuya-大同原始燒",
-    "city": "台北市",
-    "district": "大同區",
-    "cuisine": "日式居酒屋",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–1,800",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖收藏清單）",
-        "badge": "葉穎儒精選",
-        "year": "2026",
-        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。"
-      }
-    ],
-    "sourceTypes": [
-      "curator_map"
-    ]
-  },
-  {
     "id": "yeh-list-49-chiahong",
     "name": "Chiahong",
     "city": "台北市",
@@ -23881,32 +23935,6 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。"
-      }
-    ],
-    "sourceTypes": [
-      "curator_map"
-    ]
-  },
-  {
-    "id": "yeh-list-67-寶慶路口-洪記魯肉飯",
-    "name": "寶慶路口—洪記魯肉飯",
-    "city": "台北市",
-    "district": "中正區",
-    "cuisine": "中式料理",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$300–750",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖收藏清單）",
-        "badge": "葉穎儒精選",
-        "year": "2026",
-        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.4★）。"
       }
     ],
     "sourceTypes": [
@@ -24506,7 +24534,7 @@
   {
     "id": "yeh-list-123-開囍滷肉專賣店-opensmile",
     "name": "開囍滷肉專賣店 opensmile",
-    "city": "台灣",
+    "city": "台北市",
     "district": "",
     "cuisine": "台灣料理",
     "priceTier": 1,
@@ -24523,10 +24551,19 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。"
+      },
+      {
+        "sourceType": "500_bowls",
+        "recommender": "《500碗 2026》得獎名單",
+        "badge": "500碗（2碗）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/123497/9547367",
+        "reason": "榮獲《500碗 2026》評審推薦肯定（2碗）。"
       }
     ],
     "sourceTypes": [
-      "curator_map"
+      "curator_map",
+      "500_bowls"
     ]
   },
   {
@@ -27352,10 +27389,19 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.2★）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "curator_map"
+      "curator_map",
+      "500_dishes"
     ]
   },
   {
@@ -28599,10 +28645,10 @@
     ]
   },
   {
-    "id": "yeh-list-383-shoraku-匠樂割烹壽司",
-    "name": "Shoraku 匠樂割烹壽司",
-    "city": "台灣",
-    "district": "",
+    "id": "dishes2025-887-匠樂割烹壽司",
+    "name": "匠樂割烹壽司",
+    "city": "台北市",
+    "district": "大安區",
     "cuisine": "日式料理",
     "priceTier": 4,
     "estimatedPriceRange": "約 NT$2,500–5,500",
@@ -28611,6 +28657,14 @@
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
+      },
       {
         "sourceType": "curator_map",
         "recommender": "葉穎儒（Google 地圖收藏清單）",
@@ -28621,6 +28675,7 @@
       }
     ],
     "sourceTypes": [
+      "500_dishes",
       "curator_map"
     ]
   },
@@ -33008,7 +33063,7 @@
   {
     "id": "yeh-list-656-食堂-平浪peacewave",
     "name": "食堂 平浪PEACEWAVE",
-    "city": "台灣",
+    "city": "台北市",
     "district": "",
     "cuisine": "餐酒館",
     "priceTier": 3,
@@ -33025,10 +33080,19 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "curator_map"
+      "curator_map",
+      "500_dishes"
     ]
   },
   {
@@ -38139,8 +38203,8 @@
     "city": "台北市",
     "district": "大安區",
     "cuisine": "早午餐／西式",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$300–750",
+    "priceTier": 3,
+    "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -38153,10 +38217,19 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.5★）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
       }
     ],
     "sourceTypes": [
-      "curator_map"
+      "curator_map",
+      "500_dishes"
     ]
   },
   {
@@ -38183,41 +38256,6 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
-  },
-  {
-    "id": "yeh-list-991-彼刻義式餐酒館-piccola-enoteca",
-    "name": "彼刻義式餐酒館 Piccola Enoteca",
-    "city": "新竹縣",
-    "district": "竹北市",
-    "cuisine": "餐酒館",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–1,800",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖收藏清單）",
-        "badge": "葉穎儒精選",
-        "year": "2026",
-        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.2★）。"
-      },
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2025–2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "curator_map",
-      "500_dishes"
     ]
   },
   {
@@ -38915,18 +38953,26 @@
     ]
   },
   {
-    "id": "yeh-list-1021-三禾小廚-私房菜",
-    "name": "三禾小廚‧私房菜",
-    "city": "台灣",
-    "district": "",
+    "id": "dishes2025-865-三禾小廚私房菜",
+    "name": "三禾小廚私房菜",
+    "city": "台北市",
+    "district": "中山區",
     "cuisine": "台灣料理",
-    "priceTier": 1,
-    "estimatedPriceRange": "約 NT$100–280",
+    "priceTier": 3,
+    "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
+      },
       {
         "sourceType": "curator_map",
         "recommender": "葉穎儒（Google 地圖收藏清單）",
@@ -38937,6 +38983,7 @@
       }
     ],
     "sourceTypes": [
+      "500_dishes",
       "curator_map"
     ]
   },
@@ -39090,10 +39137,19 @@
         "year": "2026",
         "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
         "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4★）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "curator_map"
+      "curator_map",
+      "500_dishes"
     ]
   },
   {
@@ -50091,32 +50147,6 @@
     ]
   },
   {
-    "id": "bowls2026-390-開囍滷肉專賣店",
-    "name": "開囍滷肉專賣店",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "台灣小吃",
-    "priceTier": 1,
-    "estimatedPriceRange": "約 NT$60–250",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_bowls",
-        "recommender": "《500碗 2026》得獎名單",
-        "badge": "500碗（2碗）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/123497/9547367",
-        "reason": "榮獲《500碗 2026》評審推薦肯定（2碗）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_bowls"
-    ]
-  },
-  {
     "id": "bowls2026-391-樂天羊肉",
     "name": "樂天羊肉",
     "city": "台北市",
@@ -50767,18 +50797,26 @@
     ]
   },
   {
-    "id": "bowls2026-417-foldie",
-    "name": "Foldie",
+    "id": "dishes2025-833-foldie-蔬食餐酒館",
+    "name": "foldie 蔬食餐酒館",
     "city": "台北市",
     "district": "信義區",
-    "cuisine": "台灣小吃",
-    "priceTier": 1,
-    "estimatedPriceRange": "約 NT$60–250",
+    "cuisine": "精緻料理／名店",
+    "priceTier": 3,
+    "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
+      },
       {
         "sourceType": "500_bowls",
         "recommender": "《500碗 2026》得獎名單",
@@ -50789,6 +50827,7 @@
       }
     ],
     "sourceTypes": [
+      "500_dishes",
       "500_bowls"
     ]
   },
@@ -60372,32 +60411,6 @@
     ]
   },
   {
-    "id": "dishes2025-792-la-vie-by-thomas-b-hner-睿麗",
-    "name": "La Vie by Thomas Bühner 睿麗餐廳",
-    "city": "台北市",
-    "district": "中山區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（2盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-793-onefifteen-初衣食午",
     "name": "onefifteen 初衣食午",
     "city": "台北市",
@@ -61342,58 +61355,6 @@
     ]
   },
   {
-    "id": "dishes2025-832-fa-burger",
-    "name": "Fa burger",
-    "city": "台北市",
-    "district": "大安區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2025-833-foldie-蔬食餐酒館",
-    "name": "foldie 蔬食餐酒館",
-    "city": "台北市",
-    "district": "信義區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-834-gustoso-italian-restaurant",
     "name": "Gustoso Italian Restaurant",
     "city": "台北市",
@@ -61550,32 +61511,6 @@
     ]
   },
   {
-    "id": "dishes2025-840-l-atelier-de-jo-l-robuchon",
-    "name": "L’Atelier de Joël Robuchon Taipei",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-841-lopfait-grill",
     "name": "LOPFAIT Grill",
     "city": "台北市",
@@ -61706,11 +61641,11 @@
     ]
   },
   {
-    "id": "dishes2025-846-pa-ng-taco-胖塔可",
-    "name": "PÀNG Taco 胖塔可",
+    "id": "bib2026-27-胖塔可",
+    "name": "胖塔可",
     "city": "台北市",
     "district": "",
-    "cuisine": "精緻料理／名店",
+    "cuisine": "墨西哥菜",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
@@ -61718,6 +61653,14 @@
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "michelin_bib",
+        "recommender": "《臺灣米其林指南 2026》必比登推介",
+        "badge": "必比登推介",
+        "year": "2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
+        "reason": "入選《臺灣米其林指南 2026》必比登推介（台北市・墨西哥菜）。"
+      },
       {
         "sourceType": "500_dishes",
         "recommender": "《500盤 2025》第五屆得獎名單",
@@ -61728,6 +61671,7 @@
       }
     ],
     "sourceTypes": [
+      "michelin_bib",
       "500_dishes"
     ]
   },
@@ -61992,32 +61936,6 @@
     ]
   },
   {
-    "id": "dishes2025-857-ta-rroir-態芮",
-    "name": "Taïrroir 態芮",
-    "city": "台北市",
-    "district": "中山區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2025–2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-858-tatami-私廚",
     "name": "Tatami 私廚",
     "city": "台北市",
@@ -62148,62 +62066,10 @@
     ]
   },
   {
-    "id": "dishes2025-863-zaaptaipei",
-    "name": "Zaaptaipei",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-864-三二行館",
     "name": "三二行館",
     "city": "台北市",
     "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2025-865-三禾小廚私房菜",
-    "name": "三禾小廚私房菜",
-    "city": "台北市",
-    "district": "中山區",
     "cuisine": "精緻料理／名店",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–2,200",
@@ -62724,32 +62590,6 @@
     "name": "先進海產店",
     "city": "台北市",
     "district": "松山區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（1盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2025-887-匠樂割烹壽司",
-    "name": "匠樂割烹壽司",
-    "city": "台北市",
-    "district": "大安區",
     "cuisine": "精緻料理／名店",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–2,200",
@@ -66516,32 +66356,6 @@
     ]
   },
   {
-    "id": "dishes2026-1036-thomas-chien-restaurant",
-    "name": "THOMAS CHIEN Restaurant",
-    "city": "高雄市",
-    "district": "前鎮區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$1,000–2,500",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2026-1037-yuu-肉割烹",
     "name": "yuu 肉割烹ゆう",
     "city": "台北市",
@@ -67296,32 +67110,6 @@
     ]
   },
   {
-    "id": "dishes2026-1066-l-atelier-de-joel-robuchon",
-    "name": "L'Atelier de Joel Robuchon Taipei 侯布雄法式餐廳",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2026-1067-la-piola-cucina-italiana",
     "name": "La Piola Cucina Italiana",
     "city": "台北市",
@@ -67376,32 +67164,6 @@
   {
     "id": "dishes2026-1069-miacucina-南西店",
     "name": "Miacucina（南西店）",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1070-molino-de-urd-niz-渥達尼斯磨坊",
-    "name": "Molino de Urdániz 渥達尼斯磨坊",
     "city": "台北市",
     "district": "",
     "cuisine": "精緻料理／名店",
@@ -67792,58 +67554,6 @@
   {
     "id": "dishes2026-1086-torikaze-taipei-台北鳥風",
     "name": "TORIKAZE TAIPEI 台北鳥風",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1087-ushigoro-s",
-    "name": "USHIGORO S.",
-    "city": "台北市",
-    "district": "信義區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1088-will-s-teppanyaki",
-    "name": "Will’s Teppanyaki",
     "city": "台北市",
     "district": "",
     "cuisine": "精緻料理／名店",
@@ -68616,32 +68326,6 @@
   {
     "id": "dishes2026-1119-柒號洋樓",
     "name": "柒號洋樓",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1120-食堂平浪",
-    "name": "食堂平浪",
     "city": "台北市",
     "district": "",
     "cuisine": "精緻料理／名店",
@@ -70861,32 +70545,6 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
         "reason": "入選《臺灣米其林指南 2026》必比登推介（台北市・臺灣菜）。"
-      }
-    ],
-    "sourceTypes": [
-      "michelin_bib"
-    ]
-  },
-  {
-    "id": "bib2026-27-胖塔可",
-    "name": "胖塔可",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "墨西哥菜",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$350–800",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "michelin_bib",
-        "recommender": "《臺灣米其林指南 2026》必比登推介",
-        "badge": "必比登推介",
-        "year": "2026",
-        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
-        "reason": "入選《臺灣米其林指南 2026》必比登推介（台北市・墨西哥菜）。"
       }
     ],
     "sourceTypes": [

@@ -36,15 +36,17 @@ interface SubmitSourceModalProps {
 
 function normalizeSubmitName(raw: string): string {
   return raw
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/臺/g, '台')
     .replace(/[\(（\[【].*?[\)）\]】]/g, '')
-    .replace(/[\s\-_・·。.,'"|｜\/\\&＆!！?？~～]/g, '')
+    .replace(/[\s\-_・·。.,'"’‘`|｜\/\\&＆!！?？~～]/g, '')
     .trim();
 }
 
 function normalizeSubmitZh(raw: string): string {
-  return normalizeSubmitName(raw).replace(/[a-z0-9]+/g, '');
+  return normalizeSubmitName(raw).replace(/[^\u4e00-\u9fff]/g, '');
 }
 
 const SOURCE_OPTIONS: Array<{ value: SourceType; label: string; defaultBadge: string }> = [
