@@ -64,10 +64,45 @@ export interface SignInResult {
   errorMessage?: string;
 }
 
-export function getStandaloneBrowserUrl(): string {
+export interface InAppBrowserInfo {
+  isInApp: boolean;
+  appName: string;
+  isLine: boolean;
+}
+
+export function detectInAppBrowser(): InAppBrowserInfo {
+  if (typeof navigator === 'undefined') {
+    return { isInApp: false, appName: '', isLine: false };
+  }
+  const ua = navigator.userAgent || '';
+  if (/\bLine\//i.test(ua)) {
+    return { isInApp: true, appName: 'LINE', isLine: true };
+  }
+  if (/FBAN|FBAV|FB_IAB|FBIOS|Messenger/i.test(ua)) {
+    return { isInApp: true, appName: 'Facebook', isLine: false };
+  }
+  if (/Instagram/i.test(ua)) {
+    return { isInApp: true, appName: 'Instagram', isLine: false };
+  }
+  if (/Barcelona|Threads/i.test(ua)) {
+    return { isInApp: true, appName: 'Threads', isLine: false };
+  }
+  if (/MicroMessenger/i.test(ua)) {
+    return { isInApp: true, appName: 'WeChat', isLine: false };
+  }
+  if (/; wv\)/i.test(ua)) {
+    return { isInApp: true, appName: 'App 內建瀏覽器', isLine: false };
+  }
+  return { isInApp: false, appName: '', isLine: false };
+}
+
+export function getStandaloneBrowserUrl(withLineExternalParam = false): string {
   const standaloneUrl = new URL(window.location.href);
   if (standaloneUrl.hostname === '127.0.0.1') {
     standaloneUrl.hostname = 'localhost';
+  }
+  if (withLineExternalParam) {
+    standaloneUrl.searchParams.set('openExternalBrowser', '1');
   }
   return standaloneUrl.toString();
 }
@@ -78,6 +113,23 @@ export async function signInWithGoogle(): Promise<SignInResult> {
     standaloneUrl.hostname = 'localhost';
     window.location.replace(standaloneUrl.toString());
     return { success: false };
+  }
+
+  const inApp = detectInAppBrowser();
+  if (inApp.isInApp) {
+    const externalUrl = getStandaloneBrowserUrl(inApp.isLine);
+    if (inApp.isLine && standaloneUrl.searchParams.get('openExternalBrowser') !== '1') {
+      // LINE recognizes openExternalBrowser=1 and hands off to Chrome/Safari automatically
+      window.location.href = externalUrl;
+    }
+    return {
+      success: false,
+      needsExternalBrowser: true,
+      standaloneUrl: externalUrl,
+      errorMessage: inApp.isLine
+        ? 'LINE 內建瀏覽器不支援 Google 登入喔！若沒有自動跳轉，請點畫面右下角「⋮」→「以預設瀏覽器開啟」（Chrome／Safari）即可順利登入。'
+        : `${inApp.appName} 內建瀏覽器不支援 Google 登入喔！請點選右上或右下角選單「以預設瀏覽器開啟」（Chrome／Safari），或點下方複製網址貼到瀏覽器開啟。`,
+    };
   }
 
   if (window.self !== window.top) {

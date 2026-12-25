@@ -88,6 +88,7 @@ export default function App() {
     message: string;
     standaloneUrl?: string;
   } | null>(null);
+  const [copiedAuthUrl, setCopiedAuthUrl] = useState(false);
 
   // Firestore data
   const [curatedList, setCuratedList] = useState<CuratedRestaurant[]>([]);
@@ -990,14 +991,32 @@ export default function App() {
             <div className="inline-alert-text">
               <span>{authBanner.message}</span>
               {authBanner.standaloneUrl && (
-                <a
-                  href={authBanner.standaloneUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="external-signin-link"
-                >
-                  Open in Browser to Sign In <ExternalLink size={13} />
-                </a>
+                <>
+                  <a
+                    href={authBanner.standaloneUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="external-signin-link"
+                  >
+                    在外部瀏覽器開啟 <ExternalLink size={13} />
+                  </a>
+                  <button
+                    type="button"
+                    className="retry-link-btn"
+                    onClick={() => {
+                      const cleanUrl = authBanner.standaloneUrl!.replace(
+                        /([?&])openExternalBrowser=1(&?)/,
+                        (_, p1, p2) => (p1 === '?' && p2 ? '?' : p2 ? p1 : '')
+                      );
+                      navigator.clipboard?.writeText(cleanUrl).then(() => {
+                        setCopiedAuthUrl(true);
+                        window.setTimeout(() => setCopiedAuthUrl(false), 2200);
+                      });
+                    }}
+                  >
+                    {copiedAuthUrl ? '已複製網址 ✓' : '複製網址'}
+                  </button>
+                </>
               )}
             </div>
             <button
