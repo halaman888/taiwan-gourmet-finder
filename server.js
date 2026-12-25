@@ -264,6 +264,18 @@ app.get('/api/health', async (req, res) => {
   res.json(payload);
 });
 
+app.get('/api/mood-context', async (req, res) => {
+  try {
+    const { buildMoodContext } = await import('./functions/_lib/moodContext.js');
+    const city = typeof req.query.city === 'string' ? req.query.city : '台北市';
+    const payload = await buildMoodContext(city);
+    res.set('Cache-Control', 'public, max-age=300');
+    res.json(payload);
+  } catch {
+    res.status(200).json({ ok: true, city: '台北市', weather: null, market: null, time: null });
+  }
+});
+
 // Discover live top restaurants in a Taiwan city + district (+ optional price levels & keyword)
 app.post('/api/places/discover', async (req, res) => {
   const city = typeof req.body?.city === 'string' ? req.body.city.trim() : '';

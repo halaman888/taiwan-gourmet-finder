@@ -1,4 +1,5 @@
 import { onRequestGet as handleHealth } from './functions/api/health.js';
+import { onRequestGet as handleMoodContext } from './functions/api/mood-context.js';
 import { onRequestPost as handleDiscover } from './functions/api/places/discover.js';
 import { onRequestPost as handleEnrich } from './functions/api/places/enrich.js';
 import { onRequestGet as handlePlaceDetails } from './functions/api/places/[placeId].js';
@@ -11,6 +12,9 @@ export default {
 
     if (pathname === '/api/health' && request.method === 'GET') {
       return handleHealth({ request, env });
+    }
+    if (pathname === '/api/mood-context' && request.method === 'GET') {
+      return handleMoodContext({ request, env });
     }
     if (pathname === '/api/places/discover' && request.method === 'POST') {
       return handleDiscover({ request, env });

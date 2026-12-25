@@ -28,6 +28,7 @@ import {
   Plus,
   Search,
   SlidersHorizontal,
+  Sparkles,
   X,
 } from 'lucide-react';
 import {
@@ -58,6 +59,7 @@ import { RestaurantCard } from './components/RestaurantCard';
 import { RestaurantDetailDrawer } from './components/RestaurantDetailDrawer';
 import { TaiwanFoodMap } from './components/TaiwanFoodMap';
 import { SubmitSourceModal } from './components/SubmitSourceModal';
+import { GourmetRouletteModal } from './components/GourmetRouletteModal';
 import { BrandLogo } from './components/BrandLogo';
 
 function normalizeNameForMatch(str: string): string {
@@ -123,6 +125,7 @@ export default function App() {
   // Drawer & Modal
   const [selectedDetailKey, setSelectedDetailKey] = useState<string | null>(null);
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
+  const [isRouletteOpen, setIsRouletteOpen] = useState(false);
 
   // Load 2,701 curated restaurants from Cloudflare static CDN JSON (0 Firestore reads),
   // then merge live community submissions (isSeeded == false) and user reviews from Firestore.
@@ -1235,22 +1238,34 @@ export default function App() {
                 </div>
               </div>
 
-              <button
-                type="button"
-                className={`advanced-filter-toggle ${showAdvancedFilters || activeAdvancedFilterCount > 0 ? 'active' : ''}`}
-                aria-expanded={showAdvancedFilters}
-                onClick={() => setShowAdvancedFilters((prev) => !prev)}
-              >
-                <SlidersHorizontal size={13} />
-                <span>來源・年份</span>
-                {activeAdvancedFilterCount > 0 && (
-                  <span className="count-dot">{activeAdvancedFilterCount}</span>
-                )}
-                <ChevronDown
-                  size={14}
-                  className={showAdvancedFilters ? 'chevron-rotated' : ''}
-                />
-              </button>
+              <div className="filter-bar-actions">
+                <button
+                  type="button"
+                  id="btn-open-roulette"
+                  className="roulette-trigger-btn"
+                  onClick={() => setIsRouletteOpen(true)}
+                >
+                  <Sparkles size={13} />
+                  <span>尋味轉盤</span>
+                </button>
+
+                <button
+                  type="button"
+                  className={`advanced-filter-toggle ${showAdvancedFilters || activeAdvancedFilterCount > 0 ? 'active' : ''}`}
+                  aria-expanded={showAdvancedFilters}
+                  onClick={() => setShowAdvancedFilters((prev) => !prev)}
+                >
+                  <SlidersHorizontal size={13} />
+                  <span>來源・年份</span>
+                  {activeAdvancedFilterCount > 0 && (
+                    <span className="count-dot">{activeAdvancedFilterCount}</span>
+                  )}
+                  <ChevronDown
+                    size={14}
+                    className={showAdvancedFilters ? 'chevron-rotated' : ''}
+                  />
+                </button>
+              </div>
             </div>
 
             {showAdvancedFilters && (
@@ -1651,6 +1666,16 @@ export default function App() {
         onOpenExisting={(key) => setSelectedDetailKey(key)}
         onClose={() => setIsSubmitModalOpen(false)}
         onSubmit={handleSubmitNewSource}
+      />
+
+      <GourmetRouletteModal
+        isOpen={isRouletteOpen}
+        allRestaurants={mergedRestaurants}
+        filteredRestaurants={visibleRestaurants}
+        activeCity={selectedCity}
+        activeDistrict={selectedDistrict}
+        onClose={() => setIsRouletteOpen(false)}
+        onSelectRestaurant={(item) => setSelectedDetailKey(item.key)}
       />
     </div>
   );
