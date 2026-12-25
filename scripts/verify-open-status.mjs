@@ -206,9 +206,57 @@ if (MAX_DETAILS > 0) {
   }
 }
 
-const updated = catalog.filter((item) => !removedIds.has(item.id));
+function mergeDuplicatePair(winner, loser) {
+  const combined = [...(winner.sources || []), ...(loser.sources || [])];
+  const mergedSources = [];
+  for (const s of combined) {
+    if (!s || !s.sourceType) continue;
+    const hit = mergedSources.find(
+      (d) =>
+        d.sourceType === s.sourceType &&
+        (d.proofUrl === s.proofUrl || (d.badge === s.badge && d.recommender === s.recommender))
+    );
+    if (!hit) {
+      mergedSources.push({ ...s });
+    } else if (s.year && (!hit.year || !String(hit.year).includes(String(s.year)))) {
+      const yrs = [...new Set(`${hit.year || ''}、${s.year}`.match(/202\d/g) || [])].sort();
+      if (yrs.length > 0) hit.year = yrs.join('、');
+    }
+  }
+  return {
+    ...winner,
+    city: winner.city !== '台灣' ? winner.city : loser.city,
+    district: winner.district || loser.district || '',
+    signatureDish:
+      (winner.signatureDish || '').length >= (loser.signatureDish || '').length
+        ? winner.signatureDish || ''
+        : loser.signatureDish || '',
+    sources: mergedSources,
+    sourceTypes: [...new Set(mergedSources.map((s) => s.sourceType).filter(Boolean))],
+  };
+}
+
+const activeItems = catalog.filter((item) => !removedIds.has(item.id));
+const byPlaceId = new Map();
+const updated = [];
+let mergedByPlaceId = 0;
+
+for (const item of activeItems) {
+  if (item.googlePlaceId && byPlaceId.has(item.googlePlaceId)) {
+    const existingIdx = byPlaceId.get(item.googlePlaceId);
+    updated[existingIdx] = mergeDuplicatePair(updated[existingIdx], item);
+    mergedByPlaceId++;
+    console.log(`[MERGED SAME PLACE_ID] ${item.name} -> ${updated[existingIdx].name}`);
+    continue;
+  }
+  if (item.googlePlaceId) {
+    byPlaceId.set(item.googlePlaceId, updated.length);
+  }
+  updated.push(item);
+}
+
 fs.writeFileSync(seedPath, JSON.stringify(updated, null, 2) + '\n');
 const totalWithPlaceId = updated.filter((item) => Boolean(item.googlePlaceId)).length;
 console.log(
-  `Daily verification finished: searchChecked=${searchChecked}, detailsChecked=${detailsChecked}, placeIdsAdded=${placeIdsAdded}, operational=${operational}, tempClosed=${tempClosed}, removedPermanentlyClosed=${permClosed}, totalWithPlaceId=${totalWithPlaceId}/${updated.length}`
+  `Daily verification finished: searchChecked=${searchChecked}, detailsChecked=${detailsChecked}, placeIdsAdded=${placeIdsAdded}, operational=${operational}, tempClosed=${tempClosed}, removedPermanentlyClosed=${permClosed}, mergedByPlaceId=${mergedByPlaceId}, totalWithPlaceId=${totalWithPlaceId}/${updated.length}`
 );

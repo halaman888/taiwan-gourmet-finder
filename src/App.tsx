@@ -633,25 +633,77 @@ export default function App() {
     }
   };
 
-  // Merge Firestore curated restaurants + Live Google Discovery results
+  // Merge static curated restaurants + Firestore community submissions + Live Google Discovery results
+  // with display-layer deduplication by googlePlaceId or (city + normalized name)
   const mergedRestaurants = useMemo<MergedRestaurant[]>(() => {
     const matchedPlaceIds = new Set<string>();
     const results: MergedRestaurant[] = [];
+    const indexByPlaceId = new Map<string, number>();
+    const indexByCityName = new Map<string, number>();
 
-    for (const c of curatedList) {
+    const normalizeKey = (raw: string) =>
+      raw
+        .toLowerCase()
+        .replace(/臺/g, '台')
+        .replace(/[\(（\[【].*?[\)）\]】]/g, '')
+        .replace(/[\s\-_・·。.,'"|｜\/\\&＆!！?？~～]/g, '')
+        .trim();
+
+    // Process seeded curated restaurants first so community submissions merge cleanly onto them if duplicated
+    const orderedCurated = [...curatedList].sort((a, b) => Number(b.isSeeded) - Number(a.isSeeded));
+
+    for (const c of orderedCurated) {
       const live = liveByCuratedId[c.id];
-      if (live?.placeId) matchedPlaceIds.add(live.placeId);
-      if (c.googlePlaceId) matchedPlaceIds.add(c.googlePlaceId);
+      const pid = live?.placeId || c.googlePlaceId || '';
+      if (pid) matchedPlaceIds.add(pid);
+
       const inferredLive =
         !c.district && live?.formattedAddress
           ? extractCityDistrictFromAddress(live.formattedAddress, c.city, '')
           : null;
+      const effectiveCity = inferredLive?.city || c.city;
+      const effectiveDistrict = c.district || inferredLive?.district || '';
+      const nameKey = `${effectiveCity}|${normalizeKey(c.name)}`;
+
+      const existingIdx =
+        (pid && indexByPlaceId.has(pid) ? indexByPlaceId.get(pid) : undefined) ??
+        (indexByCityName.has(nameKey) ? indexByCityName.get(nameKey) : undefined);
+
+      if (existingIdx !== undefined) {
+        const existing = results[existingIdx];
+        const districtsConflict =
+          Boolean(existing.district) &&
+          Boolean(effectiveDistrict) &&
+          existing.district !== effectiveDistrict;
+        if (!districtsConflict) {
+          const mergedSources = [...existing.sources];
+          for (const s of c.sources) {
+            const dup = mergedSources.some(
+              (es) => es.sourceType === s.sourceType && es.proofUrl === s.proofUrl && es.badge === s.badge
+            );
+            if (!dup) mergedSources.push(s);
+          }
+          existing.sources = mergedSources;
+          existing.sourceTypes = Array.from(
+            new Set([...existing.sourceTypes, ...c.sourceTypes])
+          );
+          if (!existing.district && effectiveDistrict) existing.district = effectiveDistrict;
+          if (!existing.googlePlaceId && pid) existing.googlePlaceId = pid;
+          if (!existing.liveGoogle && live) existing.liveGoogle = live;
+          continue;
+        }
+      }
+
+      const idx = results.length;
+      if (pid) indexByPlaceId.set(pid, idx);
+      if (normalizeKey(c.name).length >= 2) indexByCityName.set(nameKey, idx);
+
       results.push({
         key: `curated:${c.id}`,
         curatedId: c.id,
         name: c.name,
-        city: inferredLive?.city || c.city,
-        district: c.district || inferredLive?.district || '',
+        city: effectiveCity,
+        district: effectiveDistrict,
         cuisine: c.cuisine,
         priceTier: c.priceTier,
         estimatedPriceRange: c.estimatedPriceRange,
@@ -659,8 +711,8 @@ export default function App() {
         googlePlaceId: c.googlePlaceId,
         mapsVerifiedStatus: c.mapsVerifiedStatus,
         mapsVerifiedAt: c.mapsVerifiedAt,
-        sources: c.sources,
-        sourceTypes: c.sourceTypes,
+        sources: [...c.sources],
+        sourceTypes: [...c.sourceTypes],
         isCommunitySubmission: !c.isSeeded,
         contributorName: c.contributorName,
         ownerId: c.ownerId,
@@ -696,6 +748,19 @@ export default function App() {
 
     return results;
   }, [curatedList, liveByCuratedId, liveDiscoveryPlaces, discoverMeta, selectedCity, selectedDistrict]);
+
+  const existingRestaurantSummaries = useMemo(
+    () =>
+      mergedRestaurants
+        .filter((r) => !r.isLiveDiscoveryOnly)
+        .map((r) => ({
+          key: r.key,
+          name: r.name,
+          city: r.city,
+          district: r.district,
+        })),
+    [mergedRestaurants]
+  );
 
   const bookmarkedKeys = useMemo(
     () => new Set(bookmarks.map((b) => b.restaurantKey)),
@@ -1580,6 +1645,8 @@ export default function App() {
         defaultCity={selectedCity || '台北市'}
         defaultDistrict={selectedDistrict}
         isSignedIn={Boolean(user)}
+        existingRestaurants={existingRestaurantSummaries}
+        onOpenExisting={(key) => setSelectedDetailKey(key)}
         onClose={() => setIsSubmitModalOpen(false)}
         onSubmit={handleSubmitNewSource}
       />

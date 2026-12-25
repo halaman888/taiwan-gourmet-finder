@@ -1,13 +1,22 @@
-import React, { useState } from 'react';
-import { AlertCircle, CheckCircle2, Loader2, ShieldCheck, X } from 'lucide-react';
+import React, { useMemo, useState } from 'react';
+import { AlertCircle, CheckCircle2, Info, Loader2, ShieldCheck, X } from 'lucide-react';
 import { TAIWAN_CITIES, PRICE_TIERS } from '../data/taiwanRegions';
 import type { SourceType } from '../types';
+
+export interface ExistingRestaurantSummary {
+  key: string;
+  name: string;
+  city: string;
+  district: string;
+}
 
 interface SubmitSourceModalProps {
   isOpen: boolean;
   defaultCity?: string;
   defaultDistrict?: string;
   isSignedIn: boolean;
+  existingRestaurants: ExistingRestaurantSummary[];
+  onOpenExisting?: (key: string) => void;
   onClose: () => void;
   onSubmit: (payload: {
     name: string;
@@ -25,6 +34,19 @@ interface SubmitSourceModalProps {
   }) => Promise<void>;
 }
 
+function normalizeSubmitName(raw: string): string {
+  return raw
+    .toLowerCase()
+    .replace(/臺/g, '台')
+    .replace(/[\(（\[【].*?[\)）\]】]/g, '')
+    .replace(/[\s\-_・·。.,'"|｜\/\\&＆!！?？~～]/g, '')
+    .trim();
+}
+
+function normalizeSubmitZh(raw: string): string {
+  return normalizeSubmitName(raw).replace(/[a-z0-9]+/g, '');
+}
+
 const SOURCE_OPTIONS: Array<{ value: SourceType; label: string; defaultBadge: string }> = [
   { value: 'michelin_star', label: '米其林星級餐廳', defaultBadge: '米其林星級' },
   { value: 'michelin_bib', label: '米其林必比登推介', defaultBadge: '必比登推介' },
@@ -40,6 +62,8 @@ export function SubmitSourceModal({
   defaultCity,
   defaultDistrict,
   isSignedIn,
+  existingRestaurants,
+  onOpenExisting,
   onClose,
   onSubmit,
 }: SubmitSourceModalProps) {
@@ -60,8 +84,30 @@ export function SubmitSourceModal({
   const [recommender, setRecommender] = useState('');
   const [proofUrl, setProofUrl] = useState('');
   const [reason, setReason] = useState('');
+  const [confirmNotDuplicate, setConfirmNotDuplicate] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  const similarExisting = useMemo(() => {
+    const qFull = normalizeSubmitName(name);
+    const qZh = normalizeSubmitZh(name);
+    if (qFull.length < 2) return [];
+    const matches: ExistingRestaurantSummary[] = [];
+    for (const r of existingRestaurants) {
+      if (r.city !== city && r.city !== '台灣') continue;
+      const rFull = normalizeSubmitName(r.name);
+      const rZh = normalizeSubmitZh(r.name);
+      const isMatch =
+        (qFull.length >= 2 && rFull === qFull) ||
+        (qZh.length >= 2 && rZh === qZh) ||
+        (qZh.length >= 3 && rZh.length >= 3 && (rZh.includes(qZh) || qZh.includes(rZh)));
+      if (isMatch) {
+        matches.push(r);
+        if (matches.length >= 3) break;
+      }
+    }
+    return matches;
+  }, [name, city, existingRestaurants]);
 
   if (!isOpen) return null;
 
@@ -69,6 +115,7 @@ export function SubmitSourceModal({
 
   const handleCityChange = (nextCity: string) => {
     setCity(nextCity);
+    setConfirmNotDuplicate(false);
     const found = TAIWAN_CITIES.find((c) => c.name === nextCity);
     setDistrict(found?.districts[0] || '');
   };
@@ -84,6 +131,10 @@ export function SubmitSourceModal({
 
     if (!trimmedName || trimmedName.length > 120) {
       setError('請輸入餐廳名稱（最多 120 字）。');
+      return;
+    }
+    if (similarExisting.length > 0 && !confirmNotDuplicate) {
+      setError('站內似乎已收錄這間餐廳，請先確認下方相似名單，或勾選確認為不同分店後再送出。');
       return;
     }
     if (!trimmedRecommender || trimmedRecommender.length > 80) {
@@ -123,6 +174,7 @@ export function SubmitSourceModal({
       setRecommender('');
       setProofUrl('');
       setReason('');
+      setConfirmNotDuplicate(false);
       onClose();
     } catch (err) {
       setError(err instanceof Error ? err.message : '送出失敗，請稍後再試。');
@@ -171,7 +223,10 @@ export function SubmitSourceModal({
                 maxLength={120}
                 placeholder="例如：阜杭豆漿、鼎泰豐信義店"
                 value={name}
-                onChange={(e) => setName(e.target.value)}
+                onChange={(e) => {
+                  setName(e.target.value);
+                  setConfirmNotDuplicate(false);
+                }}
               />
             </label>
             <label className="form-field">
@@ -186,6 +241,39 @@ export function SubmitSourceModal({
               />
             </label>
           </div>
+
+          {similarExisting.length > 0 && (
+            <div className="inline-alert inline-alert-info" role="status" style={{ marginBottom: 4 }}>
+              <Info size={16} />
+              <div className="inline-alert-text" style={{ flexDirection: 'column', alignItems: 'flex-start', gap: 6 }}>
+                <span>站內已有相似名稱的餐廳，避免重複新增：</span>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                  {similarExisting.map((m) => (
+                    <button
+                      key={m.key}
+                      type="button"
+                      className="retry-link-btn"
+                      onClick={() => {
+                        onClose();
+                        onOpenExisting?.(m.key);
+                      }}
+                    >
+                      查看「{m.name}」（{m.city}
+                      {m.district ? `・${m.district}` : ''}）
+                    </button>
+                  ))}
+                </div>
+                <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 12.5, cursor: 'pointer' }}>
+                  <input
+                    type="checkbox"
+                    checked={confirmNotDuplicate}
+                    onChange={(e) => setConfirmNotDuplicate(e.target.checked)}
+                  />
+                  確認這是一間不同的分店或不同餐廳，仍要新增
+                </label>
+              </div>
+            </div>
+          )}
 
           <div className="form-grid-3">
             <label className="form-field">
