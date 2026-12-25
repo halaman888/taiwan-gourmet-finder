@@ -2512,6 +2512,36 @@ a.recommender-tag:hover {
   cursor: not-allowed;
 }
 
+.roulette-budget-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.roulette-budget-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.roulette-budget-pill:hover:not(:disabled) {
+  border-color: var(--gold);
+  color: var(--ink-primary);
+}
+
+.roulette-budget-pill.active {
+  background: var(--bg-dark);
+  border-color: var(--bg-dark);
+  color: var(--gold-light);
+}
+
 .roulette-mood-strip {
   display: flex;
   flex-wrap: wrap;

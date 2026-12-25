@@ -16,10 +16,13 @@ import { TAIWAN_CITIES } from '../data/taiwanRegions';
 import type { MergedRestaurant } from '../types';
 import {
   getFallbackTimeContext,
+  isUpscaleRestaurant,
   spinGourmetRoulette,
   type MoodContext,
   type RoulettePickResult,
 } from '../utils/rouletteMood';
+
+type BudgetMode = 'all' | 'casual' | 'fine';
 
 interface GourmetRouletteModalProps {
   isOpen: boolean;
@@ -65,6 +68,7 @@ export function GourmetRouletteModal({
 }: GourmetRouletteModalProps) {
   const [modalCity, setModalCity] = useState(activeCity);
   const [modalDistrict, setModalDistrict] = useState(activeDistrict);
+  const [budgetMode, setBudgetMode] = useState<BudgetMode>('all');
   const [useSearchFilters, setUseSearchFilters] = useState(true);
   const [moodContext, setMoodContext] = useState<MoodContext | null>(null);
   const [loadingMood, setLoadingMood] = useState(false);
@@ -82,6 +86,7 @@ export function GourmetRouletteModal({
     if (isOpen) {
       setModalCity(activeCity);
       setModalDistrict(activeDistrict);
+      setBudgetMode('all');
       setUseSearchFilters(true);
       setRevealed(false);
       setCurrentPick(null);
@@ -151,19 +156,24 @@ export function GourmetRouletteModal({
     [modalCity]
   );
 
-  // Determine candidate pool: if user kept the main page's region, respect filteredRestaurants;
-  // if user switched city/district inside the roulette modal, filter allRestaurants cleanly by that city/district!
+  // Determine candidate pool by region + optional budget mood
   const candidates = useMemo(() => {
     const matchesMainRegion = modalCity === activeCity && modalDistrict === activeDistrict;
-    if (useSearchFilters && matchesMainRegion) {
-      return filteredRestaurants;
+    const base =
+      useSearchFilters && matchesMainRegion
+        ? filteredRestaurants
+        : allRestaurants.filter((item) => {
+            if (item.isLiveDiscoveryOnly) return false;
+            if (modalCity && item.city !== modalCity) return false;
+            if (modalDistrict && item.district !== modalDistrict) return false;
+            return true;
+          });
+
+    if (budgetMode === 'all') return base;
+    if (budgetMode === 'fine') {
+      return base.filter((item) => isUpscaleRestaurant(item));
     }
-    return allRestaurants.filter((item) => {
-      if (item.isLiveDiscoveryOnly) return false;
-      if (modalCity && item.city !== modalCity) return false;
-      if (modalDistrict && item.district !== modalDistrict) return false;
-      return true;
-    });
+    return base.filter((item) => (item.liveGoogle?.priceTier || item.priceTier) <= 2);
   }, [
     allRestaurants,
     filteredRestaurants,
@@ -172,6 +182,7 @@ export function GourmetRouletteModal({
     activeCity,
     activeDistrict,
     useSearchFilters,
+    budgetMode,
   ]);
 
   // Preview slices before spinning
@@ -207,6 +218,13 @@ export function GourmetRouletteModal({
   const handleModalDistrictChange = (nextDistrict: string) => {
     setModalDistrict(nextDistrict);
     setUseSearchFilters(false);
+    setCurrentPick(null);
+    setRevealed(false);
+    recentKeysRef.current.clear();
+  };
+
+  const handleBudgetChange = (nextMode: BudgetMode) => {
+    setBudgetMode(nextMode);
     setCurrentPick(null);
     setRevealed(false);
     recentKeysRef.current.clear();
@@ -318,6 +336,25 @@ export function GourmetRouletteModal({
                 ))}
               </select>
             </label>
+          </div>
+
+          {/* Budget Mood Quick Selector */}
+          <div className="roulette-budget-bar" role="group" aria-label="預算心情">
+            {[
+              { id: 'all' as BudgetMode, label: '不限預算（自動依氣氛加權）' },
+              { id: 'fine' as BudgetMode, label: '🥂 儀式犒賞 ($$$–$$$$)' },
+              { id: 'casual' as BudgetMode, label: '🍜 平價療癒 ($–$$)' },
+            ].map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                disabled={spinning}
+                className={`roulette-budget-pill ${budgetMode === opt.id ? 'active' : ''}`}
+                onClick={() => handleBudgetChange(opt.id)}
+              >
+                {opt.label}
+              </button>
+            ))}
           </div>
 
           {/* Live Mood Strip */}
