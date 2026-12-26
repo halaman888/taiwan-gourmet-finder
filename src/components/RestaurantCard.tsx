@@ -62,6 +62,10 @@ export function RestaurantCard({
 }: RestaurantCardProps) {
   const [showComments, setShowComments] = useState(false);
   const effectivePriceTier = item.liveGoogle?.priceTier || item.priceTier;
+  const isUnverifiedPrice =
+    !item.liveGoogle?.priceTier &&
+    !item.liveGoogle?.priceRangeText &&
+    item.estimatedPriceRange === '均消依現場／Google 為準';
   const priceSymbol = '$'.repeat(effectivePriceTier);
   const priceDisplay = item.liveGoogle?.priceRangeText || item.estimatedPriceRange;
 
@@ -76,9 +80,22 @@ export function RestaurantCard({
               {item.district ? ` · ${item.district}` : ''}
             </span>
             <span className="cuisine-chip">{item.cuisine}</span>
-            <span className="price-chip" title={`預估消費：${priceDisplay}`}>
-              <strong>{priceSymbol}</strong>
-              <span className="price-range-sub">{priceDisplay}</span>
+            <span
+              className="price-chip"
+              title={
+                isUnverifiedPrice
+                  ? '尚未標定均消，點選「查 Google 星等」可同步 Google 即時價位'
+                  : `預估消費：${priceDisplay}`
+              }
+            >
+              {isUnverifiedPrice ? (
+                <span className="price-range-sub">均消依現場</span>
+              ) : (
+                <>
+                  <strong>{priceSymbol}</strong>
+                  <span className="price-range-sub">{priceDisplay}</span>
+                </>
+              )}
             </span>
             {item.mapsVerifiedStatus === 'OPERATIONAL' && (
               <span

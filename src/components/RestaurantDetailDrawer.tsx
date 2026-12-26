@@ -226,8 +226,16 @@ export function RestaurantDetailDrawer({
               <div className="metric-card">
                 <span className="metric-label">價位標籤 / 均消</span>
                 <div className="metric-value">
-                  {'$'.repeat(effectiveTier)}
-                  <span className="metric-sub">{priceDisplay}</span>
+                  {!live?.priceTier &&
+                  !live?.priceRangeText &&
+                  restaurant.estimatedPriceRange === '均消依現場／Google 為準' ? (
+                    <span className="metric-sub">{priceDisplay}</span>
+                  ) : (
+                    <>
+                      {'$'.repeat(effectiveTier)}
+                      <span className="metric-sub">{priceDisplay}</span>
+                    </>
+                  )}
                 </div>
               </div>
             </div>

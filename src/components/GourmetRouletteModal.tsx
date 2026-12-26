@@ -521,8 +521,11 @@ export function GourmetRouletteModal({
                   <div className="roulette-result-badge-row">
                     <span className="roulette-mood-pill">{currentPick.moodTag}</span>
                     <span className="roulette-price-pill">
-                      {'$'.repeat(currentPick.winner.liveGoogle?.priceTier || currentPick.winner.priceTier)}{' '}
-                      {currentPick.winner.estimatedPriceRange}
+                      {!currentPick.winner.liveGoogle?.priceTier &&
+                      !currentPick.winner.liveGoogle?.priceRangeText &&
+                      currentPick.winner.estimatedPriceRange === '均消依現場／Google 為準'
+                        ? currentPick.winner.estimatedPriceRange
+                        : `${'$'.repeat(currentPick.winner.liveGoogle?.priceTier || currentPick.winner.priceTier)} ${currentPick.winner.liveGoogle?.priceRangeText || currentPick.winner.estimatedPriceRange}`}
                     </span>
                   </div>
 
