@@ -26,6 +26,7 @@ import type {
 import { SOURCE_META } from '../data/taiwanRegions';
 import { enrichRestaurantPlace } from '../services/placesClient';
 import { CompactUserReviews } from './CompactUserReviews';
+import { RestaurantThumbnail } from './RestaurantThumbnail';
 
 interface RestaurantDetailDrawerProps {
   restaurant: MergedRestaurant | null;
@@ -115,14 +116,17 @@ export function RestaurantDetailDrawer({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="drawer-header">
-          <div>
-            <div className="drawer-eyebrow">
-              {restaurant.city}
-              {restaurant.district ? ` · ${restaurant.district}` : ''} · {restaurant.cuisine}
+          <div className="drawer-header-with-thumb">
+            <RestaurantThumbnail item={restaurant} size="drawer" />
+            <div>
+              <div className="drawer-eyebrow">
+                {restaurant.city}
+                {restaurant.district ? ` · ${restaurant.district}` : ''} · {restaurant.cuisine}
+              </div>
+              <h2 id="drawer-restaurant-title" className="drawer-title">
+                {restaurant.name}
+              </h2>
             </div>
-            <h2 id="drawer-restaurant-title" className="drawer-title">
-              {restaurant.name}
-            </h2>
           </div>
 
           <div className="drawer-header-actions">

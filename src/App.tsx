@@ -151,6 +151,7 @@ export default function App() {
       mapsVerifiedAt: data.mapsVerifiedAt ? String(data.mapsVerifiedAt) : '',
       osmLat: typeof data.osmLat === 'number' ? data.osmLat : undefined,
       osmLng: typeof data.osmLng === 'number' ? data.osmLng : undefined,
+      imageUrl: data.imageUrl ? String(data.imageUrl) : '',
       sources: Array.isArray(data.sources) ? (data.sources as CuratedRestaurant['sources']) : [],
       sourceTypes: Array.isArray(data.sourceTypes)
         ? (data.sourceTypes as CuratedRestaurant['sourceTypes'])
@@ -720,6 +721,7 @@ export default function App() {
         mapsVerifiedAt: c.mapsVerifiedAt,
         osmLat: c.osmLat,
         osmLng: c.osmLng,
+        imageUrl: c.imageUrl,
         sources: [...c.sources],
         sourceTypes: [...c.sourceTypes],
         isCommunitySubmission: !c.isSeeded,

@@ -1074,7 +1074,9 @@
     ],
     "googlePlaceId": "ChIJf8vex9A3aDQRPnsyGe3Mk94",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.81117,
+    "osmLng": 121.03406
   },
   {
     "id": "tw-hsinchucounty-monsoon",
@@ -1100,7 +1102,9 @@
     ],
     "googlePlaceId": "ChIJPbONgnqvQjQRPTHzgJV-BV4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.82079,
+    "osmLng": 121.02312
   },
   {
     "id": "tw-hsinchucounty-celebread",
@@ -1125,7 +1129,9 @@
     ],
     "googlePlaceId": "ChIJ25mGeQA3aDQR6ms7JBv34kc",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.83118,
+    "osmLng": 121.01166
   },
   {
     "id": "tw-hsinchucity-duck-rice",
@@ -1171,7 +1177,8 @@
     "mapsVerifiedStatus": "OPERATIONAL",
     "mapsVerifiedAt": "2026-12-26",
     "osmLat": 24.80407,
-    "osmLng": 120.96455
+    "osmLng": 120.96455,
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/126_廟口鴨香飯/01.jpg"
   },
   {
     "id": "tw-taichung-oretachi",
@@ -1301,7 +1308,10 @@
     ],
     "googlePlaceId": "ChIJW9I93pA4aTQR3qef2kWPv8Q",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023120114595285056.jpg",
+    "osmLat": 24.08025,
+    "osmLng": 120.5417
   },
   {
     "id": "tw-tainan-yudao",
@@ -2783,7 +2793,10 @@
     ],
     "googlePlaceId": "ChIJwRDeq-41aDQRePS7pt-VqNY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/066_竹蓮肉圓/01.jpg",
+    "osmLat": 24.79534,
+    "osmLng": 120.96949
   },
   {
     "id": "tw-hsinchucounty-anggu-noodle",
@@ -2818,7 +2831,9 @@
     ],
     "googlePlaceId": "ChIJ3yvfUck-aDQRhL-pSEyuPr8",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.79283,
+    "osmLng": 121.17743
   },
   {
     "id": "tw-miaoli-caiyun-noodle",
@@ -3153,7 +3168,8 @@
     "mapsVerifiedStatus": "OPERATIONAL",
     "mapsVerifiedAt": "2026-12-26",
     "osmLat": 24.08231,
-    "osmLng": 120.54118
+    "osmLng": 120.54118,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023120114404363457.jpg"
   },
   {
     "id": "tw-changhua-atian-clam-noodle",
@@ -3179,7 +3195,10 @@
     ],
     "googlePlaceId": "ChIJgxWYQQA5aTQRnUre9qa7o94",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012052217330268935.jpg",
+    "osmLat": 24.07622,
+    "osmLng": 120.5401
   },
   {
     "id": "tw-changhua-azhang-bawan",
@@ -3215,7 +3234,8 @@
     "mapsVerifiedStatus": "OPERATIONAL",
     "mapsVerifiedAt": "2026-12-26",
     "osmLat": 24.07958,
-    "osmLng": 120.53925
+    "osmLng": 120.53925,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012051817472548302.jpg"
   },
   {
     "id": "tw-changhua-beidou-zhan",
@@ -3269,7 +3289,9 @@
     ],
     "googlePlaceId": "ChIJsUCKim0waTQR-FI2MwT_zXw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 23.98034,
+    "osmLng": 120.68484
   },
   {
     "id": "tw-yunlin-xiluo-huang-kueh",
@@ -8587,7 +8609,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 23.18511,
+    "osmLng": 120.53338
   },
   {
     "id": "tw-spot-192vm7j-169",
@@ -9443,7 +9467,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.04862,
+    "osmLng": 121.9235
   },
   {
     "id": "tw-spot-jhxre8-198",
@@ -9971,7 +9997,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.82987,
+    "osmLng": 121.01838
   },
   {
     "id": "tw-firoo-gmdh8v-218",
@@ -10023,7 +10051,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.66735,
+    "osmLng": 121.0181
   },
   {
     "id": "tw-spot-1yyxi7h-220",
@@ -10205,7 +10235,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.7052,
+    "osmLng": 121.0547
   },
   {
     "id": "tw-spot-10nhor7-227",
@@ -10275,7 +10307,9 @@
       "curator_map",
       "500_dishes",
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.81948,
+    "osmLng": 121.02453
   },
   {
     "id": "tw-sabi-1cnqvth-229",
@@ -10301,7 +10335,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.81527,
+    "osmLng": 121.02226
   },
   {
     "id": "tw-spot-1x30qce-230",
@@ -10327,7 +10363,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.89893,
+    "osmLng": 120.9801
   },
   {
     "id": "tw-zena-1cnw4gu-231",
@@ -10353,7 +10391,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.80939,
+    "osmLng": 121.02419
   },
   {
     "id": "tw-spot-1pcc1tz-232",
@@ -10379,7 +10419,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.73811,
+    "osmLng": 121.09419
   },
   {
     "id": "tw-spot-1vxlcej-233",
@@ -10572,7 +10614,10 @@
     "sourceTypes": [
       "michelin_selected",
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/137_老店薑母雞/01.jpg",
+    "osmLat": 24.80642,
+    "osmLng": 120.95682
   },
   {
     "id": "tw-spot-5bs2sl-240",
@@ -10598,7 +10643,10 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/011_皿富器食_minfood/01.jpg",
+    "osmLat": 24.8098,
+    "osmLng": 120.96862
   },
   {
     "id": "tw-spot-g3cd9w-241",
@@ -11223,7 +11271,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.23866,
+    "osmLng": 120.10975
   },
   {
     "id": "tw-spot-w68y40-264",
@@ -11327,7 +11377,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.98994,
+    "osmLng": 120.19392
   },
   {
     "id": "tw-spot-1osqbwh-268",
@@ -11587,7 +11639,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99718,
+    "osmLng": 120.19957
   },
   {
     "id": "tw-spot-ord3fp-277",
@@ -17385,7 +17439,8 @@
       "500_bowls"
     ],
     "osmLat": 24.80508,
-    "osmLng": 120.96506
+    "osmLng": 120.96506,
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/135_鴨肉許/01.jpg"
   },
   {
     "id": "tw-spot-379etd-486",
@@ -17471,7 +17526,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/166_柳家肉燥飯/01.jpg",
+    "osmLat": 24.8045,
+    "osmLng": 120.96332
   },
   {
     "id": "tw-spot-13q8xpe-489",
@@ -17619,7 +17677,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/037_西市米粉湯/01.jpg",
+    "osmLat": 24.80407,
+    "osmLng": 120.96259
   },
   {
     "id": "tw-spot-nlelbx-494",
@@ -17716,7 +17777,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.82795,
+    "osmLng": 121.0733
   },
   {
     "id": "tw-spot-18w6ori-497",
@@ -17778,7 +17841,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.49607,
+    "osmLng": 120.7065
   },
   {
     "id": "tw-spot-tid0if-499",
@@ -18157,7 +18222,8 @@
       "500_bowls"
     ],
     "osmLat": 24.0828,
-    "osmLng": 120.54134
+    "osmLng": 120.54134,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012051817434115526.jpg"
   },
   {
     "id": "tw-spot-1cneuay-513",
@@ -18191,7 +18257,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023120114481451670.jpg",
+    "osmLat": 24.05857,
+    "osmLng": 120.43
   },
   {
     "id": "tw-spot-1c4lfjx-514",
@@ -18227,7 +18296,8 @@
       "500_bowls"
     ],
     "osmLat": 24.07711,
-    "osmLng": 120.54384
+    "osmLng": 120.54384,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2013040810344872759.jpg"
   },
   {
     "id": "tw-spot-18rpo2i-515",
@@ -18263,7 +18333,8 @@
       "500_bowls"
     ],
     "osmLat": 24.07443,
-    "osmLng": 120.54807
+    "osmLng": 120.54807,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2024041114253933072.jpg"
   },
   {
     "id": "tw-spot-m7ypwf-516",
@@ -18305,7 +18376,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012052215381164189.jpg",
+    "osmLat": 24.07693,
+    "osmLng": 120.5372
   },
   {
     "id": "tw-spot-13nb4zi-517",
@@ -18417,7 +18491,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012073110574714035.jpg",
+    "osmLat": 24.05382,
+    "osmLng": 120.4341
   },
   {
     "id": "tw-spot-5xio4b-521",
@@ -18451,7 +18528,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012041611072184331.jpg",
+    "osmLat": 24.05895,
+    "osmLng": 120.4311
   },
   {
     "id": "tw-spot-18o82yk-522",
@@ -18685,7 +18765,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012051818090687464.jpg",
+    "osmLat": 24.07899,
+    "osmLng": 120.5384
   },
   {
     "id": "tw-spot-m782ut-531",
@@ -18711,7 +18794,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2013040817503525519.jpg",
+    "osmLat": 24.08245,
+    "osmLng": 120.5454
   },
   {
     "id": "tw-spot-886dbn-532",
@@ -18773,7 +18859,8 @@
       "500_bowls"
     ],
     "osmLat": 23.90034,
-    "osmLng": 120.36785
+    "osmLng": 120.36785,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023120114291639700.jpg"
   },
   {
     "id": "tw-spot-1a0vawt-534",
@@ -19300,7 +19387,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98913,
+    "osmLng": 120.20479
   },
   {
     "id": "tw-spot-15dt7pq-554",
@@ -19563,7 +19652,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.989,
+    "osmLng": 120.21072
   },
   {
     "id": "tw-spot-1ku3kmk-563",
@@ -19641,7 +19732,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99915,
+    "osmLng": 120.20427
   },
   {
     "id": "tw-spot-sb9kxm-566",
@@ -19675,7 +19768,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98997,
+    "osmLng": 120.20673
   },
   {
     "id": "tw-spot-vux33k-567",
@@ -19709,7 +19804,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.00276,
+    "osmLng": 120.19254
   },
   {
     "id": "tw-spot-1f2hq7o-568",
@@ -20013,7 +20110,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.9905,
+    "osmLng": 120.19587
   },
   {
     "id": "tw-spot-1busmm5-579",
@@ -20103,7 +20202,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98833,
+    "osmLng": 120.20851
   },
   {
     "id": "tw-spot-1hy6xrg-582",
@@ -20129,7 +20230,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.32083,
+    "osmLng": 120.26803
   },
   {
     "id": "tw-spot-bpe6ef-583",
@@ -20155,7 +20258,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.31989,
+    "osmLng": 120.2676
   },
   {
     "id": "tw-spot-1bhuu3h-584",
@@ -20189,7 +20294,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99733,
+    "osmLng": 120.20149
   },
   {
     "id": "tw-spot-1eaz243-585",
@@ -20335,7 +20442,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99737,
+    "osmLng": 120.20133
   },
   {
     "id": "tw-spot-1ezmg9p-590",
@@ -20437,7 +20546,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99022,
+    "osmLng": 120.2116
   },
   {
     "id": "tw-spot-1h0d7yx-593",
@@ -23126,7 +23237,8 @@
       "500_bowls"
     ],
     "osmLat": 23.56847,
-    "osmLng": 119.56715
+    "osmLng": 119.56715,
+    "imageUrl": "https://www.penghu-nsa.gov.tw/FileDownload/TravelInformation/NotSet/20140910171531024.JPG"
   },
   {
     "id": "tw-spot-r2agkw-686",
@@ -23230,7 +23342,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://www.matsu-nsa.gov.tw/api/uploads/others/2dc162785a6d49e4bc70e3ac51edf0cc.jpg",
+    "osmLat": 26.15452,
+    "osmLng": 119.95526
   },
   {
     "id": "tw-spot-klk0z0-690",
@@ -23378,7 +23493,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.79206,
+    "osmLng": 121.17665
   },
   {
     "id": "tw-spot-13421w1-695",
@@ -23514,7 +23631,8 @@
       "500_bowls"
     ],
     "osmLat": 24.80461,
-    "osmLng": 120.96724
+    "osmLng": 120.96724,
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/090_原夜市鴨肉麵_-中央店/01.jpg"
   },
   {
     "id": "tw-spot-xz8drq-700",
@@ -26995,7 +27113,8 @@
       "curator_map"
     ],
     "osmLat": 25.12884,
-    "osmLng": 121.74201
+    "osmLng": 121.74201,
+    "imageUrl": "https://klctb-ws.klcg.gov.tw/001/Upload/tour/445/12550/988/pic/9fb9406c-eed8-4c59-819d-9fc7ebd33dfd.jpg"
   },
   {
     "id": "yeh-list-256-秋香理髮廳-獅球珈琲部",
@@ -28486,7 +28605,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.82777,
+    "osmLng": 121.06925
   },
   {
     "id": "yeh-list-341-森苑酒咖",
@@ -30357,7 +30478,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04058,
+    "osmLng": 121.27675
   },
   {
     "id": "yeh-list-450-忠將蔥蔬餅",
@@ -34676,7 +34799,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.82902,
+    "osmLng": 121.1235
   },
   {
     "id": "yeh-list-727-新竹-日勝飲食店",
@@ -34702,7 +34827,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.82708,
+    "osmLng": 121.0783
   },
   {
     "id": "yeh-list-728-旅人關東煮串燒酒場",
@@ -35889,7 +36016,8 @@
       "curator_map"
     ],
     "osmLat": 23.87318,
-    "osmLng": 120.52392
+    "osmLng": 120.52392,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2014120910375293334.jpg"
   },
   {
     "id": "yeh-list-798-禾豐自助餐",
@@ -36366,7 +36494,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.91158,
+    "osmLng": 121.1469
   },
   {
     "id": "yeh-list-841-大楊梅鵝莊-楊梅創始店",
@@ -36392,7 +36522,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.9111,
+    "osmLng": 121.1467
   },
   {
     "id": "yeh-list-843-嗨嗨鶏蛋糕-人生嗨嗨-提早售完即閉店",
@@ -38677,7 +38809,8 @@
       "curator_map"
     ],
     "osmLat": 23.90088,
-    "osmLng": 120.36768
+    "osmLng": 120.36768,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2024032514280729964.jpg"
   },
   {
     "id": "yeh-list-985-rufous-coffee",
@@ -39200,7 +39333,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.99764,
+    "osmLng": 120.19907
   },
   {
     "id": "yeh-list-1006-古早味新街龍湯圓",
@@ -39423,7 +39558,8 @@
       "500_bowls"
     ],
     "osmLat": 24.08537,
-    "osmLng": 120.54308
+    "osmLng": 120.54308,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012052215092366486.jpg"
   },
   {
     "id": "yeh-list-1015-幸胡餐車-粉漿蛋餅-古早味油飯",
@@ -40546,7 +40682,8 @@
       "curator_map"
     ],
     "osmLat": 24.07934,
-    "osmLng": 120.53943
+    "osmLng": 120.53943,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023030113583813942.png"
   },
   {
     "id": "yeh-list-1086-小舍河粉-竹北",
@@ -40760,7 +40897,8 @@
       "500_bowls"
     ],
     "osmLat": 23.87169,
-    "osmLng": 120.52199
+    "osmLng": 120.52199,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2014120910375293334.jpg"
   },
   {
     "id": "bowls2025-2-邱家小卷米粉",
@@ -45502,7 +45640,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.56193,
+    "osmLng": 120.708
   },
   {
     "id": "bowls2025-183-阿梅姐日常手作-味自慢糧倉",
@@ -46976,7 +47116,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012052516320238397.jpg",
+    "osmLat": 23.96235,
+    "osmLng": 120.5717
   },
   {
     "id": "bowls2025-237-禾家鄉",
@@ -47240,7 +47383,8 @@
       "500_bowls"
     ],
     "osmLat": 23.95933,
-    "osmLng": 120.47847
+    "osmLng": 120.47847,
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012052518064879673.jpg"
   },
   {
     "id": "bowls2025-247-宮後街臭豆腐",
@@ -47322,7 +47466,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2012041611041655143.jpg",
+    "osmLat": 24.05004,
+    "osmLng": 120.4364
   },
   {
     "id": "bowls2025-250-煲魚鋪-鮮魚湯專賣店",
@@ -47566,7 +47713,8 @@
       "500_bowls"
     ],
     "osmLat": 23.70946,
-    "osmLng": 120.54468
+    "osmLng": 120.54468,
+    "imageUrl": "https://k241.noon360.com/public/upload/StoreCover/230210030118361979FHT2U.jpg"
   },
   {
     "id": "bowls2025-259-阿豐油飯麵線糊",
@@ -47592,7 +47740,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://k241.noon360.com/public/upload/StoreCover/2302100246449281209D2JW.jpg",
+    "osmLat": 23.56902,
+    "osmLng": 120.30156
   },
   {
     "id": "bowls2025-260-永豐春捲冰果室",
@@ -47964,7 +48115,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.95863,
+    "osmLng": 120.22337
   },
   {
     "id": "bowls2025-274-十平",
@@ -49013,7 +49166,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99674,
+    "osmLng": 120.19831
   },
   {
     "id": "bowls2025-315-錕羊肉",
@@ -49331,7 +49486,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.89661,
+    "osmLng": 120.519
   },
   {
     "id": "bowls2025-327-阿貴活海產",
@@ -51419,7 +51576,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13281,
+    "osmLng": 121.7452
   },
   {
     "id": "bowls2026-407-好食陳",
@@ -54716,7 +54875,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.929,
+    "osmLng": 121.25384
   },
   {
     "id": "bowls2026-533-御柒香-饗饗滷味",
@@ -54848,7 +55009,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/101_北門炸粿/01.jpg",
+    "osmLat": 24.80905,
+    "osmLng": 120.96208
   },
   {
     "id": "bowls2026-538-竹樂食堂",
@@ -54876,7 +55040,8 @@
       "500_bowls"
     ],
     "osmLat": 24.80883,
-    "osmLng": 120.9605
+    "osmLng": 120.9605,
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/075_竹樂食堂/01.jpg"
   },
   {
     "id": "bowls2026-539-老陳家中央市場糯米水餃",
@@ -54954,7 +55119,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.77442,
+    "osmLng": 121.07985
   },
   {
     "id": "bowls2026-542-籽田野菜屋",
@@ -54982,7 +55149,8 @@
       "500_bowls"
     ],
     "osmLat": 24.80897,
-    "osmLng": 120.9698
+    "osmLng": 120.9698,
+    "imageUrl": "https://hsinchuemap.tw/XmlImages/餐飲/043_籽田野菜屋/01.jpg"
   },
   {
     "id": "bowls2026-543-唐辰小籠包",
@@ -57518,7 +57686,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.00343,
+    "osmLng": 120.2597
   },
   {
     "id": "bowls2026-639-山美鄭記碗粿魚羹",
@@ -60881,7 +61051,10 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "imageUrl": "https://www.matsu-nsa.gov.tw/api/uploads/others/d949d1ecc114452e9f55eba055fda330.jpg",
+    "osmLat": 26.15452,
+    "osmLng": 119.95526
   },
   {
     "id": "dishes2025-765-台北喜來登大飯店-請客樓",
@@ -62127,7 +62300,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.14103,
+    "osmLng": 121.7954
   },
   {
     "id": "dishes2025-820-1117-一起cafe",
@@ -66881,7 +67056,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.80826,
+    "osmLng": 121.0499
   },
   {
     "id": "dishes2025-1011-半野生活",
@@ -67011,7 +67188,10 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "imageUrl": "https://www.penghu-nsa.gov.tw/FileDownload/TravelInformation/NotSet/20171123120042948043303.JPG",
+    "osmLat": 23.57008,
+    "osmLng": 119.56941
   },
   {
     "id": "dishes2025-1016-阿華漁村海鮮料理",
@@ -67063,7 +67243,10 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "imageUrl": "https://www.penghu-nsa.gov.tw/FileDownload/TravelInformation/NotSet/20250909093209603428.png",
+    "osmLat": 23.56477,
+    "osmLng": 119.58655
   },
   {
     "id": "dishes2026-1020-yms-by-onefifteen-restaura",
@@ -70423,7 +70606,9 @@
     "sourceTypes": [
       "500_dishes",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.69861,
+    "osmLng": 121.05828
   },
   {
     "id": "dishes2026-1156-犀牛西式小館",
@@ -70949,7 +71134,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 23.03821,
+    "osmLng": 120.31866
   },
   {
     "id": "dishes2026-1178-福來小棧沙茶爐",
@@ -71549,7 +71736,10 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "imageUrl": "https://www.penghu-nsa.gov.tw/FileDownload/TravelInformation/NotSet/20140912171450199.JPG",
+    "osmLat": 23.5643,
+    "osmLng": 119.67313
   },
   {
     "id": "bib2026-4-無名推車燒餅",
@@ -72265,7 +72455,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.71667,
+    "osmLng": 121.1404
   },
   {
     "id": "bib2026-65-善菓堂",
@@ -72291,7 +72483,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.81554,
+    "osmLng": 121.01934
   },
   {
     "id": "bib2026-67-唐草園",
@@ -72317,7 +72511,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.82042,
+    "osmLng": 121.00943
   },
   {
     "id": "bib2026-69-鄒記菜包-中正路",
@@ -72369,7 +72565,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.82018,
+    "osmLng": 121.02329
   },
   {
     "id": "bib2026-72-鴻金食堂",
@@ -72395,7 +72593,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.75997,
+    "osmLng": 121.0362
   },
   {
     "id": "bib2026-73-曙光居",
@@ -72663,7 +72863,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.00276,
+    "osmLng": 120.19254
   },
   {
     "id": "bib2026-106-好農家米糕",

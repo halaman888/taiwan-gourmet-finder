@@ -19,6 +19,7 @@ import type {
 } from '../types';
 import { SOURCE_META } from '../data/taiwanRegions';
 import { CompactUserReviews } from './CompactUserReviews';
+import { RestaurantThumbnail } from './RestaurantThumbnail';
 
 interface RestaurantCardProps {
   item: MergedRestaurant;
@@ -71,7 +72,12 @@ export function RestaurantCard({
 
   return (
     <article className="restaurant-card card-compact">
-      <div className="card-header">
+      <div className="card-header card-header-with-thumb">
+        <RestaurantThumbnail
+          item={item}
+          size="card"
+          onClick={() => onOpenDetail(item)}
+        />
         <div className="card-title-group">
           <div className="card-location-line">
             <span className="loc-chip">
