@@ -27,6 +27,21 @@ export function jsonResponse(payload, status = 200, cacheSeconds = 0) {
   return new Response(JSON.stringify(payload), { status, headers });
 }
 
+export function inferTierFromPriceRange(priceRange) {
+  if (!priceRange) return undefined;
+  const currency =
+    priceRange.startPrice?.currencyCode || priceRange.endPrice?.currencyCode || 'TWD';
+  if (currency !== 'TWD') return undefined;
+  const start = Number(priceRange.startPrice?.units || 0);
+  const end = Number(priceRange.endPrice?.units || 0);
+  const mid = start && end ? (start + end) / 2 : start || end;
+  if (!mid || Number.isNaN(mid)) return undefined;
+  if (mid <= 300) return 1;
+  if (mid <= 800) return 2;
+  if (mid <= 2000) return 3;
+  return 4;
+}
+
 export function formatPriceRange(priceRange) {
   if (!priceRange) return undefined;
   const start = priceRange.startPrice?.units;
@@ -66,7 +81,9 @@ export function mapPlacePayload(p, includeDetails = false) {
     rating: typeof p.rating === 'number' ? p.rating : undefined,
     userRatingCount: typeof p.userRatingCount === 'number' ? p.userRatingCount : undefined,
     priceLevel: p.priceLevel || undefined,
-    priceTier: p.priceLevel ? PRICE_LEVEL_TO_TIER[p.priceLevel] : undefined,
+    priceTier:
+      (p.priceLevel ? PRICE_LEVEL_TO_TIER[p.priceLevel] : undefined) ||
+      inferTierFromPriceRange(p.priceRange),
     priceRangeText: formatPriceRange(p.priceRange),
     googleMapsUri: p.googleMapsUri || undefined,
     websiteUri: p.websiteUri || undefined,
