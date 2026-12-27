@@ -66,7 +66,9 @@
     ],
     "googlePlaceId": "ChIJIduw3BKsQjQR3Gkz01ZqB8s",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.08278,
+    "osmLng": 121.55925
   },
   {
     "id": "tw-taipei-nobuo",
@@ -223,7 +225,9 @@
     ],
     "googlePlaceId": "ChIJ2TmPOEWpQjQRw0ct3OBrQNw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.06613,
+    "osmLng": 121.52487
   },
   {
     "id": "tw-taipei-silks-house",
@@ -302,7 +306,9 @@
     ],
     "googlePlaceId": "ChIJp6GC5NGrQjQRDuHabyIYADA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.0363,
+    "osmLng": 121.54804
   },
   {
     "id": "tw-taipei-restaurant-12",
@@ -363,7 +369,9 @@
     ],
     "googlePlaceId": "ChIJRy7kxmipQjQRACw5aOpSyLI",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.038,
+    "osmLng": 121.53137
   },
   {
     "id": "tw-taipei-golden-formosa",
@@ -717,7 +725,9 @@
     ],
     "googlePlaceId": "ChIJjcZR1z-pQjQR1827D4G7NDo",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.06025,
+    "osmLng": 121.51196
   },
   {
     "id": "tw-taipei-dazhi-bawan",
@@ -742,7 +752,9 @@
     ],
     "googlePlaceId": "ChIJC691CAWsQjQRYMw2TP5s0mo",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.08115,
+    "osmLng": 121.54627
   },
   {
     "id": "tw-taipei-niche",
@@ -819,7 +831,9 @@
     ],
     "googlePlaceId": "ChIJ4VD4gokBaDQRxF6JPiIOa5w",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.96257,
+    "osmLng": 121.53969
   },
   {
     "id": "tw-newtaipei-aba-hakka",
@@ -845,7 +859,9 @@
     ],
     "googlePlaceId": "ChIJ6xviC_AbaDQRKYlkjGLZyF0",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.936,
+    "osmLng": 121.3657
   },
   {
     "id": "tw-newtaipei-jinda",
@@ -906,7 +922,9 @@
     ],
     "googlePlaceId": "ChIJ9b45QOupQjQRRokt23BLGwE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.01464,
+    "osmLng": 121.51846
   },
   {
     "id": "tw-newtaipei-aganyi",
@@ -941,7 +959,9 @@
     ],
     "googlePlaceId": "ChIJYVuwzn1FXTQRecRlXVIRuA4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.10774,
+    "osmLng": 121.84365
   },
   {
     "id": "tw-keelung-miaokou-22",
@@ -1001,7 +1021,9 @@
     ],
     "googlePlaceId": "ChIJx2UtcjmnQjQRCrsa0jE46RI",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.05524,
+    "osmLng": 121.36895
   },
   {
     "id": "tw-taoyuan-liangjiaoya",
@@ -1147,7 +1169,9 @@
     ],
     "googlePlaceId": "ChIJDXIE_781aDQRqmf_04ObosU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.80407,
+    "osmLng": 120.96455
   },
   {
     "id": "tw-taichung-oretachi",
@@ -1338,7 +1362,9 @@
     ],
     "googlePlaceId": "ChIJncdagRR1bjQRvO-Cu5_dgiw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 22.92436,
+    "osmLng": 120.18426
   },
   {
     "id": "tw-tainan-zhuji-duck",
@@ -1417,7 +1443,9 @@
     ],
     "googlePlaceId": "ChIJTUDx43p2bjQR7Sms7Ecs97U",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 22.99046,
+    "osmLng": 120.19619
   },
   {
     "id": "tw-tainan-ayu-beef",
@@ -1660,7 +1688,9 @@
     ],
     "googlePlaceId": "ChIJk6uoPfIEbjQRJUV7tWQEflM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 22.64069,
+    "osmLng": 120.30748
   },
   {
     "id": "tw-pingtung-yejia-rouguo",
@@ -1728,7 +1758,9 @@
     ],
     "googlePlaceId": "ChIJ5zRYGEOpQjQRVbzt4SRfUY4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.06071,
+    "osmLng": 121.52274
   },
   {
     "id": "tw-taipei-little-tree-food",
@@ -1772,7 +1804,9 @@
     ],
     "googlePlaceId": "ChIJHZH-7dCrQjQRw6QdtI-grOE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.0399,
+    "osmLng": 121.54473
   },
   {
     "id": "tw-taipei-chi-chia-chuang",
@@ -1816,7 +1850,9 @@
     ],
     "googlePlaceId": "ChIJ0aRZ3GepQjQRc_WIUd_mZiY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.05501,
+    "osmLng": 121.52617
   },
   {
     "id": "tw-taipei-huangji-luroufan",
@@ -1912,7 +1948,9 @@
     ],
     "googlePlaceId": "ChIJg5CffQqpQjQRGC-w8J-69mg",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.06431,
+    "osmLng": 121.53404
   },
   {
     "id": "tw-taipei-sinchao",
@@ -2083,7 +2121,9 @@
     ],
     "googlePlaceId": "ChIJ93f2Fz6pQjQRm_xbWngyakM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.06099,
+    "osmLng": 121.50981
   },
   {
     "id": "tw-taipei-fuhang-soymilk",
@@ -2118,7 +2158,9 @@
     ],
     "googlePlaceId": "ChIJff6pZXCpQjQRHi3vcbjQip8",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.04421,
+    "osmLng": 121.52477
   },
   {
     "id": "tw-taipei-nangang-laozhang",
@@ -2186,7 +2228,9 @@
     ],
     "googlePlaceId": "ChIJKzMAgKKpQjQRdiK9f4G0EQU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.03023,
+    "osmLng": 121.51411
   },
   {
     "id": "tw-taipei-dasanyuan-soymilk",
@@ -2220,7 +2264,9 @@
     ],
     "googlePlaceId": "ChIJychLQ7ypQjQRo_0d6cmouac",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.02756,
+    "osmLng": 121.51345
   },
   {
     "id": "tw-taipei-sanyuanhao",
@@ -2315,7 +2361,9 @@
     ],
     "googlePlaceId": "ChIJGaiHCqmpQjQReQD8Dmqjdvk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.03929,
+    "osmLng": 121.4986
   },
   {
     "id": "tw-taipei-shijia-sesame",
@@ -2358,7 +2406,9 @@
     ],
     "googlePlaceId": "ChIJiyprvqarQjQRTfcexsZn-6w",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-27",
+    "osmLat": 25.03775,
+    "osmLng": 121.57794
   },
   {
     "id": "tw-taipei-golden-vermicelli",
@@ -2401,7 +2451,9 @@
     ],
     "googlePlaceId": "ChIJ62CYaOWrQjQRgDwg4C5xxyA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.06068,
+    "osmLng": 121.54775
   },
   {
     "id": "tw-taipei-wenzhou-radish-cake",
@@ -2470,7 +2522,9 @@
     ],
     "googlePlaceId": "ChIJDR0YiCGpQjQR5K_rwgoxorY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.06418,
+    "osmLng": 121.49752
   },
   {
     "id": "tw-newtaipei-tsai-beef-noodle",
@@ -2513,7 +2567,9 @@
     ],
     "googlePlaceId": "ChIJ6VWF3wcCaDQRg1JIwfKAxTE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.99157,
+    "osmLng": 121.52554
   },
   {
     "id": "tw-newtaipei-gaoji-squid",
@@ -2574,7 +2630,9 @@
     ],
     "googlePlaceId": "ChIJVYWMej9OXTQR_AzpuAcFE40",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.13121,
+    "osmLng": 121.74576
   },
   {
     "id": "tw-keelung-jijia-pork-knuckle",
@@ -2600,7 +2658,9 @@
     ],
     "googlePlaceId": "ChIJbWnF6bVPXTQRZRgRsFPUeaw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 25.12871,
+    "osmLng": 121.74377
   },
   {
     "id": "tw-taoyuan-chen-qiugang-ice",
@@ -2678,7 +2738,9 @@
     ],
     "googlePlaceId": "ChIJAQAAAKw1aDQRk6C9Vwdf47U",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.80854,
+    "osmLng": 120.93377
   },
   {
     "id": "tw-hsinchucity-zhulian-bawan",
@@ -2817,7 +2879,9 @@
     ],
     "googlePlaceId": "ChIJwf0giWM9aTQRyfEVFDVAbho",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.15168,
+    "osmLng": 120.66232
   },
   {
     "id": "tw-taichung-atelier-par-yao",
@@ -3059,7 +3123,9 @@
     ],
     "googlePlaceId": "ChIJfxM7Xg8aaTQR4oR_Fi2PKqk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.2512,
+    "osmLng": 120.71923
   },
   {
     "id": "tw-changhua-beimenkou-bawan",
@@ -3085,7 +3151,9 @@
     ],
     "googlePlaceId": "ChIJqSpFN5c4aTQRGqOqGvaKPgw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.08231,
+    "osmLng": 120.54118
   },
   {
     "id": "tw-changhua-atian-clam-noodle",
@@ -3145,7 +3213,9 @@
     ],
     "googlePlaceId": "ChIJt--jf5o4aTQR2_brMnYD--s",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 24.07958,
+    "osmLng": 120.53925
   },
   {
     "id": "tw-changhua-beidou-zhan",
@@ -3171,7 +3241,9 @@
     ],
     "googlePlaceId": "ChIJSXELp6ZKaTQRaBWOiKXWjBw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 23.87169,
+    "osmLng": 120.52199
   },
   {
     "id": "tw-nantou-banyan-oyster",
@@ -3249,7 +3321,9 @@
     ],
     "googlePlaceId": "ChIJec9IdTGUbjQR3flv4mZlLV0",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 23.47881,
+    "osmLng": 120.45178
   },
   {
     "id": "tw-chiayi-wangjia-beef",
@@ -3326,7 +3400,9 @@
     ],
     "googlePlaceId": "ChIJ9Vj5dzGUbjQRhikgtDJskbU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 23.47462,
+    "osmLng": 120.45181
   },
   {
     "id": "tw-chiayi-axi-turkey",
@@ -3352,7 +3428,9 @@
     ],
     "googlePlaceId": "ChIJjQ90PiSUbjQRjCMx3C3Pjx0",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26"
+    "mapsVerifiedAt": "2026-12-26",
+    "osmLat": 23.47243,
+    "osmLng": 120.44269
   },
   {
     "id": "tw-tainan-kangle-beef",
@@ -3867,7 +3945,9 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05649,
+    "osmLng": 121.55274
   },
   {
     "id": "tw-hosu-ad67wr-15",
@@ -3998,7 +4078,9 @@
     ],
     "sourceTypes": [
       "michelin_star"
-    ]
+    ],
+    "osmLat": 25.03459,
+    "osmLng": 121.55287
   },
   {
     "id": "tw-kiku-1sfshdn-19",
@@ -4068,7 +4150,9 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04429,
+    "osmLng": 121.55079
   },
   {
     "id": "tw-la-vie-by-thomas-b-hner-1ogbxtm-21",
@@ -4181,7 +4265,9 @@
     ],
     "sourceTypes": [
       "michelin_star"
-    ]
+    ],
+    "osmLat": 25.0805,
+    "osmLng": 121.55394
   },
   {
     "id": "tw-motoichi-10py9fg-24",
@@ -4347,7 +4433,9 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05585,
+    "osmLng": 121.52728
   },
   {
     "id": "tw-sushiyoshi-18vslmb-29",
@@ -4399,7 +4487,9 @@
     ],
     "sourceTypes": [
       "michelin_star"
-    ]
+    ],
+    "osmLat": 25.05483,
+    "osmLng": 121.55071
   },
   {
     "id": "tw-spot-etyxrx-31",
@@ -4434,7 +4524,9 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04466,
+    "osmLng": 121.52162
   },
   {
     "id": "tw-spot-emzrk4-32",
@@ -4635,7 +4727,9 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.17443,
+    "osmLng": 120.62361
   },
   {
     "id": "tw-gen-qucnlj-38",
@@ -4757,7 +4851,9 @@
     "sourceTypes": [
       "michelin_star",
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.03589,
+    "osmLng": 121.55009
   },
   {
     "id": "tw-spot-1hsmc89-42",
@@ -5167,7 +5263,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.13775,
+    "osmLng": 121.51498
   },
   {
     "id": "tw-spot-eniapf-55",
@@ -5263,7 +5361,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.08257,
+    "osmLng": 121.55294
   },
   {
     "id": "tw-spot-1x7x21y-58",
@@ -5350,7 +5450,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.0251,
+    "osmLng": 121.55041
   },
   {
     "id": "tw-fon-c-lvbk5p-61",
@@ -5481,7 +5583,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.08912,
+    "osmLng": 121.52556
   },
   {
     "id": "tw-spot-5tlhy0-65",
@@ -5655,7 +5759,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.05574,
+    "osmLng": 121.51081
   },
   {
     "id": "tw-kur-e98iqx-71",
@@ -5785,7 +5891,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.03408,
+    "osmLng": 121.55003
   },
   {
     "id": "tw-spot-109rf5c-76",
@@ -5872,7 +5980,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.08446,
+    "osmLng": 121.55894
   },
   {
     "id": "tw-spot-evwxh7-79",
@@ -5976,7 +6086,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.03919,
+    "osmLng": 121.54337
   },
   {
     "id": "tw-robin-s-lbmfi7-83",
@@ -6002,7 +6114,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.98986,
+    "osmLng": 121.54119
   },
   {
     "id": "tw-spot-1x7oxnz-84",
@@ -6098,7 +6212,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02413,
+    "osmLng": 121.54835
   },
   {
     "id": "tw-spot-1x7sa7i-87",
@@ -6264,7 +6380,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.06653,
+    "osmLng": 121.52419
   },
   {
     "id": "tw-spot-11ua02h-92",
@@ -6507,7 +6625,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.0448,
+    "osmLng": 121.52218
   },
   {
     "id": "tw-spot-eopv4m-101",
@@ -6577,7 +6697,9 @@
       "michelin_selected",
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.06632,
+    "osmLng": 121.52539
   },
   {
     "id": "tw-spot-1x7xevr-103",
@@ -6603,7 +6725,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.04996,
+    "osmLng": 121.52396
   },
   {
     "id": "tw-spot-ep33n1-104",
@@ -6629,7 +6753,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.04018,
+    "osmLng": 121.54934
   },
   {
     "id": "tw-spot-168g5ak-105",
@@ -6698,7 +6824,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03278,
+    "osmLng": 121.51496
   },
   {
     "id": "tw-spot-dq1lmr-107",
@@ -6742,7 +6870,9 @@
       "michelin_selected",
       "michelin_bib",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06305,
+    "osmLng": 121.52889
   },
   {
     "id": "tw-spot-6fbpoh-108",
@@ -6777,7 +6907,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05636,
+    "osmLng": 121.51528
   },
   {
     "id": "tw-yuu-e98tx6-109",
@@ -6890,7 +7022,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.13231,
+    "osmLng": 120.6443
   },
   {
     "id": "tw-spot-woqllk-113",
@@ -7099,7 +7233,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.20903,
+    "osmLng": 120.78522
   },
   {
     "id": "tw-spot-1mfz7bq-121",
@@ -7316,7 +7452,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.13504,
+    "osmLng": 120.66323
   },
   {
     "id": "tw-munchi-1i1xddf-129",
@@ -7646,7 +7784,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.14829,
+    "osmLng": 120.67514
   },
   {
     "id": "tw-z-i-1lwlipa-141",
@@ -7749,7 +7889,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.97533,
+    "osmLng": 120.21112
   },
   {
     "id": "tw-spot-1g83bc6-145",
@@ -7775,7 +7917,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 23.08279,
+    "osmLng": 120.06289
   },
   {
     "id": "tw-spot-169u366-146",
@@ -7966,7 +8110,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.9825,
+    "osmLng": 120.2045
   },
   {
     "id": "tw-hara-peko-3r20pe-153",
@@ -8027,7 +8173,9 @@
     "sourceTypes": [
       "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.99214,
+    "osmLng": 120.22878
   },
   {
     "id": "tw-spot-iq3x0a-551",
@@ -8287,7 +8435,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 22.93777,
+    "osmLng": 120.24779
   },
   {
     "id": "tw-spot-tbei9m-164",
@@ -8374,7 +8524,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 23.00605,
+    "osmLng": 120.38883
   },
   {
     "id": "tw-spot-1a57d3s-167",
@@ -8618,7 +8770,9 @@
       "michelin_selected",
       "michelin_bib",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.66465,
+    "osmLng": 120.30959
   },
   {
     "id": "tw-spot-grwni3-175",
@@ -8792,7 +8946,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 22.6238,
+    "osmLng": 120.28521
   },
   {
     "id": "tw-spot-6k9v0t-181",
@@ -9010,7 +9166,9 @@
     "sourceTypes": [
       "michelin_selected",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.08145,
+    "osmLng": 120.58797
   },
   {
     "id": "tw-spot-15kbt0y-188",
@@ -9062,7 +9220,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 22.62489,
+    "osmLng": 120.28219
   },
   {
     "id": "tw-spot-1tdr26b-190",
@@ -9114,7 +9274,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 22.63958,
+    "osmLng": 120.35532
   },
   {
     "id": "tw-spot-r6mbae-192",
@@ -9227,7 +9389,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.98201,
+    "osmLng": 121.54214
   },
   {
     "id": "tw-spot-ipv37u-196",
@@ -9331,7 +9495,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.16921,
+    "osmLng": 121.44329
   },
   {
     "id": "tw-spot-1lgdvfg-200",
@@ -9357,7 +9523,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.00969,
+    "osmLng": 121.46713
   },
   {
     "id": "tw-spot-p8u3hp-201",
@@ -9565,7 +9733,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.0333,
+    "osmLng": 121.63877
   },
   {
     "id": "tw-spot-g60wbs-209",
@@ -9617,7 +9787,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 25.12775,
+    "osmLng": 121.6255
   },
   {
     "id": "tw-spot-iq663c-211",
@@ -10285,7 +10457,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.82051,
+    "osmLng": 120.96574
   },
   {
     "id": "tw-spot-g6aa5h-236",
@@ -10658,7 +10832,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.80726,
+    "osmLng": 120.97802
   },
   {
     "id": "tw-yummy-1m4zxev-250",
@@ -10684,7 +10860,9 @@
     ],
     "sourceTypes": [
       "michelin_selected"
-    ]
+    ],
+    "osmLat": 24.80726,
+    "osmLng": 120.97802
   },
   {
     "id": "tw-spot-ky6kn1-251",
@@ -10719,7 +10897,9 @@
     "sourceTypes": [
       "michelin_bib",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06023,
+    "osmLng": 121.52121
   },
   {
     "id": "tw-spot-qc4k8s-253",
@@ -10780,7 +10960,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.17911,
+    "osmLng": 120.73946
   },
   {
     "id": "tw-spot-1uafp6k-255",
@@ -10884,7 +11066,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.263,
+    "osmLng": 120.82463
   },
   {
     "id": "tw-spot-1f359rf-259",
@@ -10910,7 +11094,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.00003,
+    "osmLng": 120.19231
   },
   {
     "id": "tw-spot-og9mc5-260",
@@ -10936,7 +11122,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.00658,
+    "osmLng": 120.19348
   },
   {
     "id": "tw-spot-1f6u9w6-261",
@@ -10962,7 +11150,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99507,
+    "osmLng": 120.20316
   },
   {
     "id": "tw-spot-sk0h9i-262",
@@ -11005,7 +11195,9 @@
     "sourceTypes": [
       "michelin_bib",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.9903,
+    "osmLng": 120.19724
   },
   {
     "id": "tw-spot-1d9aj59-263",
@@ -11187,7 +11379,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 23.00817,
+    "osmLng": 120.22142
   },
   {
     "id": "tw-spot-1csmhhw-270",
@@ -11213,7 +11407,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99598,
+    "osmLng": 120.20467
   },
   {
     "id": "tw-spot-9yabmg-271",
@@ -11239,7 +11435,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.98623,
+    "osmLng": 120.2204
   },
   {
     "id": "tw-spot-fk5l8l-272",
@@ -11361,7 +11559,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.97627,
+    "osmLng": 120.18982
   },
   {
     "id": "tw-spot-17v69of-276",
@@ -11413,7 +11613,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.98809,
+    "osmLng": 120.17483
   },
   {
     "id": "tw-spot-1aqfd3r-278",
@@ -11448,7 +11650,9 @@
     "sourceTypes": [
       "michelin_bib",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.9988,
+    "osmLng": 120.16895
   },
   {
     "id": "tw-spot-1nczzje-279",
@@ -11474,7 +11678,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99108,
+    "osmLng": 120.19699
   },
   {
     "id": "tw-spot-k56647-280",
@@ -11508,7 +11714,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99759,
+    "osmLng": 120.19889
   },
   {
     "id": "tw-spot-1fsxep5-281",
@@ -11543,7 +11751,9 @@
     "sourceTypes": [
       "michelin_bib",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.23141,
+    "osmLng": 120.18049
   },
   {
     "id": "tw-spot-hsegc0-282",
@@ -11569,7 +11779,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.62105,
+    "osmLng": 120.29673
   },
   {
     "id": "tw-spot-1tqyex8-283",
@@ -11673,7 +11885,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.75472,
+    "osmLng": 120.31217
   },
   {
     "id": "tw-spot-15ravu0-286",
@@ -11717,7 +11931,9 @@
       "michelin_bib",
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.62601,
+    "osmLng": 120.28079
   },
   {
     "id": "tw-spot-o8c4vv-287",
@@ -11761,7 +11977,9 @@
       "michelin_bib",
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.87778,
+    "osmLng": 120.25201
   },
   {
     "id": "tw-spot-zc3vtz-288",
@@ -11787,7 +12005,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.66462,
+    "osmLng": 120.30447
   },
   {
     "id": "tw-spot-oue358-289",
@@ -11813,7 +12033,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.79857,
+    "osmLng": 120.28399
   },
   {
     "id": "tw-spot-1dgoynp-290",
@@ -11865,7 +12087,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.67982,
+    "osmLng": 120.34981
   },
   {
     "id": "tw-spot-1qbeyd1-292",
@@ -11943,7 +12167,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.62931,
+    "osmLng": 120.30187
   },
   {
     "id": "tw-spot-owy1i7-295",
@@ -11969,7 +12195,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.72675,
+    "osmLng": 120.30689
   },
   {
     "id": "tw-spot-1x7y9ro-298",
@@ -12064,7 +12292,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99701,
+    "osmLng": 120.20051
   },
   {
     "id": "tw-spot-1oeqr38-305",
@@ -12316,7 +12546,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.75673,
+    "osmLng": 121.09448
   },
   {
     "id": "tw-spot-hlhgzt-315",
@@ -12377,7 +12609,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.1278,
+    "osmLng": 121.74318
   },
   {
     "id": "tw-spot-z1jk67-318",
@@ -12403,7 +12637,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12832,
+    "osmLng": 121.74322
   },
   {
     "id": "tw-spot-u51mpk-319",
@@ -12429,7 +12665,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12829,
+    "osmLng": 121.74322
   },
   {
     "id": "tw-spot-idcv7a-320",
@@ -12455,7 +12693,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.1376,
+    "osmLng": 121.75135
   },
   {
     "id": "tw-spot-1m22p7b-321",
@@ -12593,7 +12833,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12982,
+    "osmLng": 121.73932
   },
   {
     "id": "tw-spot-1lgudee-326",
@@ -12680,7 +12922,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06077,
+    "osmLng": 121.51495
   },
   {
     "id": "tw-spot-1jz4q2-330",
@@ -12732,7 +12976,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08124,
+    "osmLng": 121.57358
   },
   {
     "id": "tw-spot-mxnen5-332",
@@ -12793,7 +13039,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05808,
+    "osmLng": 121.51166
   },
   {
     "id": "tw-spot-xz8rl1-334",
@@ -12819,7 +13067,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05926,
+    "osmLng": 121.51065
   },
   {
     "id": "tw-spot-ex0wq7-335",
@@ -12863,7 +13113,9 @@
       "500_bowls",
       "500_dishes",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.03347,
+    "osmLng": 121.56452
   },
   {
     "id": "tw-spot-1nper13-336",
@@ -12905,7 +13157,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05066,
+    "osmLng": 121.51328
   },
   {
     "id": "yeh-list-951-阿角紅燒肉-a-jiao-roasted-pork",
@@ -12940,7 +13194,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06221,
+    "osmLng": 121.51148
   },
   {
     "id": "tw-spot-ew86x9-338",
@@ -12975,7 +13231,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05788,
+    "osmLng": 121.52051
   },
   {
     "id": "tw-spot-30vkt3-339",
@@ -13001,7 +13259,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03744,
+    "osmLng": 121.50819
   },
   {
     "id": "tw-spot-t890sb-340",
@@ -13036,7 +13296,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04712,
+    "osmLng": 121.55806
   },
   {
     "id": "tw-spot-bgk108-341",
@@ -13088,7 +13350,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02555,
+    "osmLng": 121.51728
   },
   {
     "id": "tw-spot-j1w5z6-343",
@@ -13166,7 +13430,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06354,
+    "osmLng": 121.51106
   },
   {
     "id": "tw-spot-wszw14-346",
@@ -13295,7 +13561,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04114,
+    "osmLng": 121.5404
   },
   {
     "id": "tw-spot-7hby7k-350",
@@ -13321,7 +13589,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06515,
+    "osmLng": 121.51101
   },
   {
     "id": "tw-spot-1xhuzkt-351",
@@ -13373,7 +13643,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03307,
+    "osmLng": 121.53046
   },
   {
     "id": "tw-spot-rpsueh-353",
@@ -13399,7 +13671,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06026,
+    "osmLng": 121.5304
   },
   {
     "id": "tw-spot-vmqwqc-354",
@@ -13451,7 +13725,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01939,
+    "osmLng": 121.53187
   },
   {
     "id": "tw-spot-1rjj380-356",
@@ -13529,7 +13805,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12811,
+    "osmLng": 121.50097
   },
   {
     "id": "tw-spot-1d36csa-359",
@@ -13607,7 +13885,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03025,
+    "osmLng": 121.55439
   },
   {
     "id": "tw-spot-1252oav-362",
@@ -13633,7 +13913,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04471,
+    "osmLng": 121.50721
   },
   {
     "id": "tw-spot-efy5yk-363",
@@ -13840,7 +14122,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02872,
+    "osmLng": 121.52095
   },
   {
     "id": "tw-spot-uy26us-371",
@@ -13875,7 +14159,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02681,
+    "osmLng": 121.51701
   },
   {
     "id": "tw-spot-1gs4fp8-372",
@@ -13910,7 +14196,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.07369,
+    "osmLng": 121.51406
   },
   {
     "id": "tw-spot-wz95zw-373",
@@ -13936,7 +14224,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07386,
+    "osmLng": 121.51402
   },
   {
     "id": "tw-spot-1opquum-374",
@@ -13988,7 +14278,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06827,
+    "osmLng": 121.5107
   },
   {
     "id": "tw-spot-tdqxoq-376",
@@ -14014,7 +14306,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07229,
+    "osmLng": 121.51725
   },
   {
     "id": "tw-spot-23yi08-377",
@@ -14040,7 +14334,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05602,
+    "osmLng": 121.53867
   },
   {
     "id": "tw-spot-thjd44-378",
@@ -14264,7 +14560,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05798,
+    "osmLng": 121.54464
   },
   {
     "id": "tw-spot-t2w1od-386",
@@ -14333,7 +14631,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08047,
+    "osmLng": 121.52025
   },
   {
     "id": "tw-spot-8gjmih-388",
@@ -14359,7 +14659,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05408,
+    "osmLng": 121.51367
   },
   {
     "id": "tw-spot-rhhxur-389",
@@ -14463,7 +14765,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05434,
+    "osmLng": 121.51034
   },
   {
     "id": "tw-spot-1j134bj-393",
@@ -14531,7 +14835,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03789,
+    "osmLng": 121.50803
   },
   {
     "id": "tw-spot-jhwe79-395",
@@ -14609,7 +14915,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03631,
+    "osmLng": 121.49753
   },
   {
     "id": "tw-spot-tmjlu3-398",
@@ -14635,7 +14943,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02174,
+    "osmLng": 121.55113
   },
   {
     "id": "tw-spot-4oewpj-399",
@@ -14687,7 +14997,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03292,
+    "osmLng": 121.52808
   },
   {
     "id": "tw-spot-wrakeu-401",
@@ -14765,7 +15077,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03618,
+    "osmLng": 121.52739
   },
   {
     "id": "tw-spot-qkydgj-405",
@@ -14826,7 +15140,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02922,
+    "osmLng": 121.50599
   },
   {
     "id": "tw-spot-lnjvdi-407",
@@ -14913,7 +15229,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05991,
+    "osmLng": 121.52194
   },
   {
     "id": "tw-spot-z2v8hj-410",
@@ -14939,7 +15257,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06497,
+    "osmLng": 121.52871
   },
   {
     "id": "tw-spot-i4745k-411",
@@ -14982,7 +15302,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.11099,
+    "osmLng": 121.51669
   },
   {
     "id": "tw-spot-1dfp6y6-412",
@@ -15016,7 +15338,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05785,
+    "osmLng": 121.52957
   },
   {
     "id": "yeh-list-542-黑點雞肉",
@@ -15059,7 +15383,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05363,
+    "osmLng": 121.51308
   },
   {
     "id": "tw-spot-espe6c-414",
@@ -15094,7 +15420,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.07037,
+    "osmLng": 121.51179
   },
   {
     "id": "tw-spot-1eb43lt-415",
@@ -15120,7 +15448,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05011,
+    "osmLng": 121.51556
   },
   {
     "id": "tw-spot-adlh2j-416",
@@ -15146,7 +15476,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.99161,
+    "osmLng": 121.54145
   },
   {
     "id": "tw-spot-q3wy56-417",
@@ -15181,7 +15513,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05622,
+    "osmLng": 121.543
   },
   {
     "id": "tw-spot-1abrrny-418",
@@ -15207,7 +15541,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.98991,
+    "osmLng": 121.54134
   },
   {
     "id": "tw-spot-15f4vv7-419",
@@ -15250,7 +15586,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0347,
+    "osmLng": 121.52695
   },
   {
     "id": "tw-spot-1c26tph-420",
@@ -15284,7 +15622,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05743,
+    "osmLng": 121.51787
   },
   {
     "id": "tw-spot-1i9w3ak-421",
@@ -15310,7 +15650,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03645,
+    "osmLng": 121.50221
   },
   {
     "id": "tw-spot-twa0h5-422",
@@ -15397,7 +15739,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06093,
+    "osmLng": 121.56122
   },
   {
     "id": "tw-spot-wgy6w4-425",
@@ -15431,7 +15775,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06088,
+    "osmLng": 121.56488
   },
   {
     "id": "tw-spot-8q7aq6-426",
@@ -15466,7 +15812,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05063,
+    "osmLng": 121.53046
   },
   {
     "id": "tw-spot-7slj9p-427",
@@ -15492,7 +15840,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.09256,
+    "osmLng": 121.52537
   },
   {
     "id": "tw-spot-9isc5d-428",
@@ -15570,7 +15920,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05145,
+    "osmLng": 121.56988
   },
   {
     "id": "tw-spot-y14vwh-431",
@@ -15596,7 +15948,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03366,
+    "osmLng": 121.53909
   },
   {
     "id": "tw-spot-1yhx2q-432",
@@ -15648,7 +16002,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06279,
+    "osmLng": 121.51489
   },
   {
     "id": "tw-spot-z5ozwk-434",
@@ -15700,7 +16056,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04182,
+    "osmLng": 121.50453
   },
   {
     "id": "tw-spot-1lyldaz-437",
@@ -15761,7 +16119,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.03919,
+    "osmLng": 121.49856
   },
   {
     "id": "tw-spot-1is4hgq-439",
@@ -15787,7 +16147,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05586,
+    "osmLng": 121.54062
   },
   {
     "id": "tw-spot-ygkxub-440",
@@ -15813,7 +16175,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.00088,
+    "osmLng": 121.54958
   },
   {
     "id": "tw-spot-1ecgdhk-441",
@@ -15839,7 +16203,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05015,
+    "osmLng": 121.57237
   },
   {
     "id": "tw-spot-rcdrnq-442",
@@ -15865,7 +16231,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.051,
+    "osmLng": 121.57747
   },
   {
     "id": "tw-spot-1agssdp-443",
@@ -15943,7 +16311,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04799,
+    "osmLng": 121.55472
   },
   {
     "id": "tw-spot-ex2m8r-446",
@@ -15978,7 +16348,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.08267,
+    "osmLng": 121.56517
   },
   {
     "id": "tw-spot-1p3oblv-447",
@@ -16030,7 +16402,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05601,
+    "osmLng": 121.54109
   },
   {
     "id": "tw-spot-lqswt1-449",
@@ -16056,7 +16430,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01603,
+    "osmLng": 121.53107
   },
   {
     "id": "tw-spot-wznkhn-450",
@@ -16090,7 +16466,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01569,
+    "osmLng": 121.53257
   },
   {
     "id": "tw-spot-qhuibx-451",
@@ -16228,7 +16606,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04158,
+    "osmLng": 121.5553
   },
   {
     "id": "tw-spot-14cscwm-457",
@@ -16348,7 +16728,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13352,
+    "osmLng": 121.80664
   },
   {
     "id": "tw-spot-vv359y-461",
@@ -16408,7 +16790,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01632,
+    "osmLng": 121.46622
   },
   {
     "id": "tw-spot-126eidk-463",
@@ -16573,7 +16957,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05972,
+    "osmLng": 121.49731
   },
   {
     "id": "tw-spot-1f6tq06-469",
@@ -16729,7 +17115,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02524,
+    "osmLng": 121.41748
   },
   {
     "id": "tw-spot-1wuiyqd-475",
@@ -16755,7 +17143,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02212,
+    "osmLng": 121.42271
   },
   {
     "id": "tw-spot-552yfi-476",
@@ -16807,7 +17197,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.95443,
+    "osmLng": 121.35222
   },
   {
     "id": "tw-spot-1n8h31e-478",
@@ -16963,7 +17355,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.80427,
+    "osmLng": 120.96987
   },
   {
     "id": "tw-spot-gdelsf-485",
@@ -16989,7 +17383,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.80508,
+    "osmLng": 120.96506
   },
   {
     "id": "tw-spot-379etd-486",
@@ -17101,7 +17497,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.73742,
+    "osmLng": 121.09095
   },
   {
     "id": "tw-spot-fv5tbt-490",
@@ -17247,7 +17645,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.73913,
+    "osmLng": 121.08847
   },
   {
     "id": "tw-spot-6ksd8z-495",
@@ -17350,7 +17750,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.71648,
+    "osmLng": 121.09735
   },
   {
     "id": "tw-spot-1avy1ms-498",
@@ -17462,7 +17864,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.10799,
+    "osmLng": 120.67657
   },
   {
     "id": "tw-spot-tjlq7z-503",
@@ -17514,7 +17918,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.15034,
+    "osmLng": 120.66006
   },
   {
     "id": "tw-spot-1jqlaox-505",
@@ -17713,7 +18119,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.14624,
+    "osmLng": 120.68331
   },
   {
     "id": "tw-spot-19z73ig-512",
@@ -17747,7 +18155,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.0828,
+    "osmLng": 120.54134
   },
   {
     "id": "tw-spot-1cneuay-513",
@@ -17815,7 +18225,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.07711,
+    "osmLng": 120.54384
   },
   {
     "id": "tw-spot-18rpo2i-515",
@@ -17849,7 +18261,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.07443,
+    "osmLng": 120.54807
   },
   {
     "id": "tw-spot-m7ypwf-516",
@@ -18357,7 +18771,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.90034,
+    "osmLng": 120.36785
   },
   {
     "id": "tw-spot-1a0vawt-534",
@@ -18383,7 +18799,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.90077,
+    "osmLng": 120.36908
   },
   {
     "id": "tw-spot-1sq7mvt-535",
@@ -18409,7 +18827,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.75603,
+    "osmLng": 120.6851
   },
   {
     "id": "tw-spot-276jjy-536",
@@ -18547,7 +18967,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47706,
+    "osmLng": 120.46732
   },
   {
     "id": "tw-spot-cdsxuj-541",
@@ -18677,7 +19099,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.48881,
+    "osmLng": 120.45356
   },
   {
     "id": "tw-spot-7oepbg-546",
@@ -18738,7 +19162,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.47616,
+    "osmLng": 120.45601
   },
   {
     "id": "tw-spot-1cqr2ig-548",
@@ -18764,7 +19190,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47681,
+    "osmLng": 120.44907
   },
   {
     "id": "tw-spot-gq4u9a-549",
@@ -18816,7 +19244,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99759,
+    "osmLng": 120.19891
   },
   {
     "id": "tw-spot-1blie9v-552",
@@ -18842,7 +19272,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99178,
+    "osmLng": 120.20654
   },
   {
     "id": "tw-spot-16dwvhc-553",
@@ -18963,7 +19395,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.98902,
+    "osmLng": 120.21072
   },
   {
     "id": "tw-spot-1c14e4m-557",
@@ -19015,7 +19449,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99248,
+    "osmLng": 120.19644
   },
   {
     "id": "tw-spot-qvlil4-559",
@@ -19299,7 +19735,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.00157,
+    "osmLng": 120.20637
   },
   {
     "id": "tw-spot-ptkpuv-569",
@@ -19325,7 +19763,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99042,
+    "osmLng": 120.1965
   },
   {
     "id": "tw-spot-l74zwh-570",
@@ -19351,7 +19791,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99152,
+    "osmLng": 120.19341
   },
   {
     "id": "tw-spot-1gjsbeg-571",
@@ -19377,7 +19819,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98956,
+    "osmLng": 120.19535
   },
   {
     "id": "bowls2025-310-福昇小食鱔魚意麵",
@@ -19541,7 +19985,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99426,
+    "osmLng": 120.2003
   },
   {
     "id": "tw-spot-ig7qyt-578",
@@ -19601,7 +20047,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99747,
+    "osmLng": 120.199
   },
   {
     "id": "tw-spot-190hb63-580",
@@ -19627,7 +20075,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99384,
+    "osmLng": 120.19773
   },
   {
     "id": "tw-spot-1f8yack-581",
@@ -20013,7 +20463,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.97627,
+    "osmLng": 120.18982
   },
   {
     "id": "tw-spot-161g4gb-594",
@@ -20142,7 +20594,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.61402,
+    "osmLng": 120.2992
   },
   {
     "id": "tw-spot-1720rjv-598",
@@ -20176,7 +20630,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62953,
+    "osmLng": 120.28351
   },
   {
     "id": "tw-spot-lkk4tc-599",
@@ -20202,7 +20658,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62074,
+    "osmLng": 120.2875
   },
   {
     "id": "tw-spot-1psnn1l-600",
@@ -20244,7 +20702,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62584,
+    "osmLng": 120.28114
   },
   {
     "id": "tw-spot-60ylak-601",
@@ -20296,7 +20756,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.91806,
+    "osmLng": 120.45446
   },
   {
     "id": "tw-spot-18j41y6-603",
@@ -20348,7 +20810,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.6292,
+    "osmLng": 120.30573
   },
   {
     "id": "tw-spot-75lh8l-605",
@@ -20510,7 +20974,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.67982,
+    "osmLng": 120.34981
   },
   {
     "id": "tw-spot-1dj2qci-610",
@@ -20588,7 +21054,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.07907,
+    "osmLng": 120.5835
   },
   {
     "id": "tw-spot-1ezkq1t-613",
@@ -20623,7 +21091,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.62111,
+    "osmLng": 120.28221
   },
   {
     "id": "tw-spot-lstmn2-614",
@@ -20744,7 +21214,9 @@
     "sourceTypes": [
       "500_bowls",
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.63042,
+    "osmLng": 120.29362
   },
   {
     "id": "tw-spot-6ouxnt-618",
@@ -20770,7 +21242,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.66458,
+    "osmLng": 120.30474
   },
   {
     "id": "tw-spot-1bsl9du-619",
@@ -20796,7 +21270,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.66466,
+    "osmLng": 120.3019
   },
   {
     "id": "tw-spot-b89ouk-620",
@@ -20848,7 +21324,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62723,
+    "osmLng": 120.2808
   },
   {
     "id": "tw-spot-15mno9v-622",
@@ -20874,7 +21352,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62844,
+    "osmLng": 120.28378
   },
   {
     "id": "tw-spot-zsbgan-623",
@@ -20952,7 +21432,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.72675,
+    "osmLng": 120.30689
   },
   {
     "id": "tw-spot-koea8j-626",
@@ -20978,7 +21460,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.67024,
+    "osmLng": 120.4904
   },
   {
     "id": "tw-aroma-indian-cuisine-1vz48df-627",
@@ -21056,7 +21540,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.78691,
+    "osmLng": 120.56304
   },
   {
     "id": "tw-spot-1sef2ju-630",
@@ -21082,7 +21568,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.00408,
+    "osmLng": 120.74469
   },
   {
     "id": "tw-spot-1ex603a-631",
@@ -21350,7 +21838,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.82124,
+    "osmLng": 121.76983
   },
   {
     "id": "tw-spot-jk8dbn-641",
@@ -21376,7 +21866,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.75628,
+    "osmLng": 121.75324
   },
   {
     "id": "tw-spot-z6e3fq-642",
@@ -21592,7 +22084,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.7522,
+    "osmLng": 121.73989
   },
   {
     "id": "tw-spot-1p1elqc-650",
@@ -21644,7 +22138,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.75808,
+    "osmLng": 121.75157
   },
   {
     "id": "tw-spot-1c5ldid-652",
@@ -21834,7 +22330,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.7533,
+    "osmLng": 121.74578
   },
   {
     "id": "tw-spot-akdt19-658",
@@ -21980,7 +22478,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.33467,
+    "osmLng": 121.3171
   },
   {
     "id": "tw-spot-1nqzfrj-663",
@@ -22006,7 +22506,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.33389,
+    "osmLng": 121.31484
   },
   {
     "id": "tw-spot-1h9wdw7-664",
@@ -22058,7 +22560,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.33263,
+    "osmLng": 121.31449
   },
   {
     "id": "tw-spot-bbz6f8-666",
@@ -22084,7 +22588,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.98704,
+    "osmLng": 121.62199
   },
   {
     "id": "tw-spot-zlr5iu-667",
@@ -22110,7 +22616,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.97587,
+    "osmLng": 121.60546
   },
   {
     "id": "tw-spot-1orn1p9-668",
@@ -22144,7 +22652,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.10411,
+    "osmLng": 121.37849
   },
   {
     "id": "tw-spot-1md4zwx-669",
@@ -22170,7 +22680,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.75392,
+    "osmLng": 121.15009
   },
   {
     "id": "tw-spot-1l820b5-670",
@@ -22196,7 +22708,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.75178,
+    "osmLng": 121.15268
   },
   {
     "id": "tw-the-pig-out-1mm6mkg-671",
@@ -22300,7 +22814,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.11758,
+    "osmLng": 121.21377
   },
   {
     "id": "tw-g-day-caf-1y9kuo-675",
@@ -22352,7 +22868,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.87225,
+    "osmLng": 121.2264
   },
   {
     "id": "tw-spot-172hz85-677",
@@ -22378,7 +22896,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.12582,
+    "osmLng": 121.22112
   },
   {
     "id": "tw-like-k5b6eu-678",
@@ -22498,7 +23018,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.75213,
+    "osmLng": 121.15199
   },
   {
     "id": "tw-spot-1dxyvh4-682",
@@ -22602,7 +23124,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.56847,
+    "osmLng": 119.56715
   },
   {
     "id": "tw-spot-r2agkw-686",
@@ -22880,7 +23404,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.74478,
+    "osmLng": 121.46062
   },
   {
     "id": "tw-spot-1jjqgmy-696",
@@ -22906,7 +23432,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.13895,
+    "osmLng": 120.69524
   },
   {
     "id": "tw-spot-1fru16u-697",
@@ -22984,7 +23512,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.80461,
+    "osmLng": 120.96724
   },
   {
     "id": "tw-spot-xz8drq-700",
@@ -23010,7 +23540,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05655,
+    "osmLng": 121.51546
   },
   {
     "id": "tw-spot-10q6d5l-701",
@@ -23071,7 +23603,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02963,
+    "osmLng": 121.50034
   },
   {
     "id": "tw-spot-9kk7t1-703",
@@ -23253,7 +23787,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05323,
+    "osmLng": 121.54747
   },
   {
     "id": "tw-spot-q4ip7m-710",
@@ -23817,7 +24353,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.10868,
+    "osmLng": 121.84439
   },
   {
     "id": "yeh-list-90-the-stage-canteen",
@@ -23869,7 +24407,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.12994,
+    "osmLng": 121.73825
   },
   {
     "id": "yeh-list-92-空白服飾-金派甜點",
@@ -23921,7 +24461,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.13,
+    "osmLng": 121.74464
   },
   {
     "id": "yeh-list-96-丹丹香蔥油餅-晴光",
@@ -23973,7 +24515,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.99668,
+    "osmLng": 120.20329
   },
   {
     "id": "yeh-list-99-溫家台南米糕-虱目魚",
@@ -24060,7 +24604,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05734,
+    "osmLng": 121.56162
   },
   {
     "id": "yeh-list-102-5-quinto",
@@ -24138,7 +24684,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0427,
+    "osmLng": 121.54254
   },
   {
     "id": "yeh-list-108-ez5-live-house-音樂餐廳",
@@ -24190,7 +24738,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06387,
+    "osmLng": 121.58921
   },
   {
     "id": "yeh-list-110-天光日小吃青埔a19店",
@@ -24407,7 +24957,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04246,
+    "osmLng": 121.56284
   },
   {
     "id": "yeh-list-131-梁敘食堂-青埔店",
@@ -24962,7 +25514,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05842,
+    "osmLng": 121.5114
   },
   {
     "id": "yeh-list-171-mars-kitchen",
@@ -25040,7 +25594,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.08571,
+    "osmLng": 120.54431
   },
   {
     "id": "yeh-list-174-青島排骨便當",
@@ -25092,7 +25648,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0175,
+    "osmLng": 121.52467
   },
   {
     "id": "yeh-list-176-青島東路-基隆麵食館",
@@ -25144,7 +25702,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02834,
+    "osmLng": 121.54681
   },
   {
     "id": "yeh-list-179-the-lite-by-輕綠舍",
@@ -25222,7 +25782,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02732,
+    "osmLng": 121.5401
   },
   {
     "id": "yeh-list-182-nisarga-cafe",
@@ -25248,7 +25810,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03824,
+    "osmLng": 121.57407
   },
   {
     "id": "yeh-list-183-順福溫體牛肉湯-總店",
@@ -25309,7 +25873,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.036,
+    "osmLng": 121.54243
   },
   {
     "id": "yeh-list-186-屏東漁湯滷肉之家",
@@ -25361,7 +25927,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02908,
+    "osmLng": 121.52447
   },
   {
     "id": "yeh-list-188-無名麵線糊豆花",
@@ -25838,7 +26406,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03075,
+    "osmLng": 121.49308
   },
   {
     "id": "yeh-list-223-三小時涼麵",
@@ -25899,7 +26469,9 @@
     "sourceTypes": [
       "curator_map",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.08943,
+    "osmLng": 121.52633
   },
   {
     "id": "yeh-list-228-喜相逢麵館",
@@ -25986,7 +26558,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0235,
+    "osmLng": 121.54359
   },
   {
     "id": "yeh-list-231-呂-巷仔口麵食館",
@@ -26021,7 +26595,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02514,
+    "osmLng": 121.5392
   },
   {
     "id": "yeh-list-232-casabistro",
@@ -26047,7 +26623,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03617,
+    "osmLng": 121.54805
   },
   {
     "id": "yeh-list-233-酒泉傳統油飯",
@@ -26203,7 +26781,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.95678,
+    "osmLng": 121.2272
   },
   {
     "id": "yeh-list-243-猿古早味蛋餅",
@@ -26333,7 +26913,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.1548,
+    "osmLng": 120.73342
   },
   {
     "id": "yeh-list-253-alley-house-coffee",
@@ -26411,7 +26993,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.12884,
+    "osmLng": 121.74201
   },
   {
     "id": "yeh-list-256-秋香理髮廳-獅球珈琲部",
@@ -26437,7 +27021,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.12461,
+    "osmLng": 121.73741
   },
   {
     "id": "yeh-list-258-拾參巷蜜脆雞排-永吉店",
@@ -26602,7 +27188,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06413,
+    "osmLng": 121.51101
   },
   {
     "id": "yeh-list-265-黃家香腸",
@@ -26637,7 +27225,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02588,
+    "osmLng": 121.5135
   },
   {
     "id": "yeh-list-266-老街切仔麵",
@@ -26663,7 +27253,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.10413,
+    "osmLng": 121.522
   },
   {
     "id": "yeh-list-267-莊添喜小吃店蚵仔煎魷魚肉羹麵",
@@ -26819,7 +27411,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03304,
+    "osmLng": 121.52019
   },
   {
     "id": "yeh-list-276-yangs-noodles",
@@ -26932,7 +27526,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08152,
+    "osmLng": 121.38863
   },
   {
     "id": "yeh-list-282-內壢忠孝路水煎包",
@@ -27010,7 +27606,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.96449,
+    "osmLng": 121.25635
   },
   {
     "id": "yeh-list-285-mr-beans",
@@ -27123,7 +27721,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12807,
+    "osmLng": 121.74134
   },
   {
     "id": "yeh-list-290-三赫老麵燒餅",
@@ -27410,7 +28010,9 @@
     "sourceTypes": [
       "curator_map",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.96924,
+    "osmLng": 121.54182
   },
   {
     "id": "yeh-list-301-故鄉鵝肉",
@@ -27462,7 +28064,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02697,
+    "osmLng": 121.54323
   },
   {
     "id": "yeh-list-323-利隆餅店",
@@ -27488,7 +28092,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03525,
+    "osmLng": 121.52688
   },
   {
     "id": "yeh-list-324-cliff-s-pizza-義式薄皮披薩專賣店",
@@ -27514,7 +28120,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.999,
+    "osmLng": 121.51314
   },
   {
     "id": "yeh-list-325-上海小籠包",
@@ -27930,7 +28538,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.15056,
+    "osmLng": 120.62856
   },
   {
     "id": "yeh-list-343-柴公館直火料理餐廳",
@@ -28095,7 +28705,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06352,
+    "osmLng": 121.51128
   },
   {
     "id": "yeh-list-354-黃媽媽豆瓣麵",
@@ -28147,7 +28759,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.97412,
+    "osmLng": 121.25735
   },
   {
     "id": "yeh-list-358-牛吉燒肉",
@@ -28199,7 +28813,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.34586,
+    "osmLng": 120.62306
   },
   {
     "id": "yeh-list-360-寶島鹹酥雞",
@@ -28251,7 +28867,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.00056,
+    "osmLng": 121.48025
   },
   {
     "id": "yeh-list-362-陳記香菇肉粥",
@@ -28381,7 +28999,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03503,
+    "osmLng": 121.55619
   },
   {
     "id": "yeh-list-368-村亭咖啡",
@@ -28520,7 +29140,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.9567,
+    "osmLng": 120.57463
   },
   {
     "id": "yeh-list-386-江記排骨飯-jiang-ji-pork-ribs-rice",
@@ -28546,7 +29168,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08449,
+    "osmLng": 121.56152
   },
   {
     "id": "yeh-list-387-文昌小館",
@@ -28711,7 +29335,9 @@
     "sourceTypes": [
       "curator_map",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.06601,
+    "osmLng": 121.5303
   },
   {
     "id": "yeh-list-393-鄭姑媽雞排便當店",
@@ -28737,7 +29363,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04273,
+    "osmLng": 121.58321
   },
   {
     "id": "yeh-list-395-極-黑家-a-yi-腿庫飯",
@@ -28954,7 +29582,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03464,
+    "osmLng": 121.5278
   },
   {
     "id": "yeh-list-416-鴨公館-ya-gong-guan",
@@ -29015,7 +29645,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08708,
+    "osmLng": 121.50976
   },
   {
     "id": "yeh-list-418-金仙魯肉飯-松山店",
@@ -29050,7 +29682,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05206,
+    "osmLng": 121.55795
   },
   {
     "id": "yeh-list-419-小肥便當",
@@ -29102,7 +29736,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05468,
+    "osmLng": 121.61403
   },
   {
     "id": "yeh-list-421-zao-cafe",
@@ -29180,7 +29816,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04341,
+    "osmLng": 121.52687
   },
   {
     "id": "yeh-list-424-postman",
@@ -29232,7 +29870,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03627,
+    "osmLng": 121.52473
   },
   {
     "id": "yeh-list-427-小平水餃館-中正分店",
@@ -29310,7 +29950,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.17409,
+    "osmLng": 120.68872
   },
   {
     "id": "yeh-list-431-fra-italian-restaurant",
@@ -29579,7 +30221,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.7927,
+    "osmLng": 121.17537
   },
   {
     "id": "yeh-list-444-lilycoco莉莉可可",
@@ -29657,7 +30301,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.00086,
+    "osmLng": 121.5372
   },
   {
     "id": "yeh-list-447-kiosk",
@@ -29683,7 +30329,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0464,
+    "osmLng": 121.53127
   },
   {
     "id": "yeh-list-449-張家土雞城",
@@ -29735,7 +30383,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04508,
+    "osmLng": 121.51618
   },
   {
     "id": "yeh-list-451-南崁清燙牛肉湯",
@@ -29874,7 +30524,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03543,
+    "osmLng": 121.54316
   },
   {
     "id": "yeh-list-456-臺灣味-魯肉飯-米粉湯-士林華齡街37號",
@@ -29900,7 +30552,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08381,
+    "osmLng": 121.51931
   },
   {
     "id": "yeh-list-457-根來阿財鐵板燒",
@@ -29926,7 +30580,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08157,
+    "osmLng": 121.5208
   },
   {
     "id": "yeh-list-459-禾米便當社-阿三便當社",
@@ -30256,7 +30912,9 @@
     "sourceTypes": [
       "curator_map",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.15036,
+    "osmLng": 120.65521
   },
   {
     "id": "yeh-list-488-拾年咖啡-coffee-decade-沒有訂位-一組最多接待三人",
@@ -30282,7 +30940,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.14633,
+    "osmLng": 120.65831
   },
   {
     "id": "yeh-list-489-sishui-studio",
@@ -30412,7 +31072,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.16724,
+    "osmLng": 120.68184
   },
   {
     "id": "yeh-list-495-向上水餃-xiangshang-dumpling",
@@ -30438,7 +31100,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.14706,
+    "osmLng": 120.66016
   },
   {
     "id": "yeh-list-497-haritts-donuts-coffee",
@@ -30490,7 +31154,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.15689,
+    "osmLng": 120.66212
   },
   {
     "id": "yeh-list-500-科博館水煎包",
@@ -30750,7 +31416,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05333,
+    "osmLng": 121.5335
   },
   {
     "id": "yeh-list-511-頂粵吉品-din-yue-restaurant",
@@ -30785,7 +31453,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.15878,
+    "osmLng": 120.63145
   },
   {
     "id": "yeh-list-512-鬍鬚寬小籠包-厚皮小籠包",
@@ -30837,7 +31507,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08593,
+    "osmLng": 121.69838
   },
   {
     "id": "yeh-list-514-66小吃店-非當天訂位用餐者請加官方賴預約-謝謝",
@@ -30889,7 +31561,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08648,
+    "osmLng": 121.56662
   },
   {
     "id": "yeh-list-516-cheesecake1烘培坊",
@@ -30915,7 +31589,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.9891,
+    "osmLng": 120.1848
   },
   {
     "id": "yeh-list-517-臺灣番鴨牧場大江店",
@@ -30941,7 +31617,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.00696,
+    "osmLng": 121.23274
   },
   {
     "id": "yeh-list-518-牛肉火鍋板橋總店",
@@ -31106,7 +31784,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.10792,
+    "osmLng": 121.52927
   },
   {
     "id": "yeh-list-526-香港阿德燒臘快餐",
@@ -31132,7 +31812,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.10676,
+    "osmLng": 121.52544
   },
   {
     "id": "yeh-list-527-忠誠牛肉麵-zhongcheng-beef-noodle-res",
@@ -31236,7 +31918,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.16188,
+    "osmLng": 120.66784
   },
   {
     "id": "yeh-list-531-noon",
@@ -31392,7 +32076,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.15172,
+    "osmLng": 120.67354
   },
   {
     "id": "yeh-list-538-太初麵食-公益店",
@@ -31505,7 +32191,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05096,
+    "osmLng": 121.51469
   },
   {
     "id": "yeh-list-543-仲口味排骨便當",
@@ -31583,7 +32271,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04287,
+    "osmLng": 121.55569
   },
   {
     "id": "yeh-list-546-麥禾居小館",
@@ -31791,7 +32481,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06049,
+    "osmLng": 121.52887
   },
   {
     "id": "yeh-list-557-oasis-coffee-roasting-lab",
@@ -31869,7 +32561,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.95419,
+    "osmLng": 121.2203
   },
   {
     "id": "yeh-list-560-日初手工小籠包",
@@ -31982,7 +32676,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07343,
+    "osmLng": 121.51743
   },
   {
     "id": "yeh-list-573-一粒便當",
@@ -32138,7 +32834,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05601,
+    "osmLng": 121.54533
   },
   {
     "id": "yeh-list-608-幸福小館-快炒",
@@ -32416,7 +33114,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.985,
+    "osmLng": 121.56576
   },
   {
     "id": "yeh-list-619-二次会-nijikai",
@@ -32650,7 +33350,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05843,
+    "osmLng": 121.56611
   },
   {
     "id": "yeh-list-637-新東街廖家蚵仔煎-炒飯-炒麵",
@@ -32971,7 +33673,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99124,
+    "osmLng": 120.19374
   },
   {
     "id": "yeh-list-677-那個咖啡吧-營業時間請看最新動態",
@@ -33292,7 +33996,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02275,
+    "osmLng": 121.52755
   },
   {
     "id": "yeh-list-696-洋介小料理",
@@ -33422,7 +34128,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.85581,
+    "osmLng": 121.22218
   },
   {
     "id": "yeh-list-704-patty-addy-burger",
@@ -33526,7 +34234,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.1293,
+    "osmLng": 121.74176
   },
   {
     "id": "yeh-list-711-eddie-s-cafe-et-tiramisu",
@@ -33630,7 +34340,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04865,
+    "osmLng": 121.54201
   },
   {
     "id": "yeh-list-715-天東86牛肉麵-天母店",
@@ -33769,7 +34481,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.00606,
+    "osmLng": 121.21285
   },
   {
     "id": "yeh-list-720-日嚐海鮮鍋物",
@@ -33821,7 +34535,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02283,
+    "osmLng": 121.21883
   },
   {
     "id": "yeh-list-722-清香飲食店",
@@ -34168,7 +34884,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.86936,
+    "osmLng": 121.51034
   },
   {
     "id": "yeh-list-737-公園黑乾麵",
@@ -34376,7 +35094,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.98227,
+    "osmLng": 121.42117
   },
   {
     "id": "yeh-list-747-moonshine-coffee-roasters",
@@ -34541,7 +35261,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03569,
+    "osmLng": 121.57764
   },
   {
     "id": "yeh-list-754-豚骨蒼翔",
@@ -34749,7 +35471,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05229,
+    "osmLng": 121.55245
   },
   {
     "id": "yeh-list-775-愛弟豆花",
@@ -34775,7 +35499,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08,
+    "osmLng": 121.54776
   },
   {
     "id": "yeh-list-780-豪軒",
@@ -34992,7 +35718,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.98281,
+    "osmLng": 121.56581
   },
   {
     "id": "yeh-list-789-寶杏堂-手切滷肉飯-溫補羊肉湯",
@@ -35131,7 +35859,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.07338,
+    "osmLng": 121.60327
   },
   {
     "id": "yeh-list-797-北斗肉圓生-peitou-sheng-meatball",
@@ -35157,7 +35887,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.87318,
+    "osmLng": 120.52392
   },
   {
     "id": "yeh-list-798-禾豐自助餐",
@@ -35235,7 +35967,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.98901,
+    "osmLng": 121.1803
   },
   {
     "id": "yeh-list-803-福麻糬豆花-藝文店",
@@ -35365,7 +36099,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.07934,
+    "osmLng": 120.53943
   },
   {
     "id": "yeh-list-808-阿玉煎包煎餃煎餅",
@@ -35461,7 +36197,9 @@
       "500_bowls",
       "michelin_bib",
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.00152,
+    "osmLng": 120.20746
   },
   {
     "id": "yeh-list-811-進福炒鱔魚專家",
@@ -35496,7 +36234,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98905,
+    "osmLng": 120.20985
   },
   {
     "id": "yeh-list-812-sunny-bun",
@@ -35869,7 +36609,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02979,
+    "osmLng": 121.52845
   },
   {
     "id": "yeh-list-852-芳-覓靜-手作麵包-咖啡-早午餐",
@@ -35921,7 +36663,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03316,
+    "osmLng": 121.49255
   },
   {
     "id": "yeh-list-854-一級排骨",
@@ -36025,7 +36769,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03996,
+    "osmLng": 121.5222
   },
   {
     "id": "yeh-list-864-明豐烤肉飯-ming-feng-grilled-meat-ric",
@@ -36129,7 +36875,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.0617,
+    "osmLng": 121.51599
   },
   {
     "id": "yeh-list-873-永吉涼麵",
@@ -36311,7 +37059,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06021,
+    "osmLng": 121.52921
   },
   {
     "id": "yeh-list-894-葫蘆小郭鐵板燒",
@@ -36337,7 +37087,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06022,
+    "osmLng": 121.52966
   },
   {
     "id": "yeh-list-895-ten-thousand-林口長庚店",
@@ -36363,7 +37115,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05918,
+    "osmLng": 121.36892
   },
   {
     "id": "yeh-list-896-林口蔡家排骨-linkou-tsai",
@@ -36493,7 +37247,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08455,
+    "osmLng": 121.52249
   },
   {
     "id": "yeh-list-902-不老客家傳統麻糬-bulao-hakka-traditional",
@@ -36519,7 +37275,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.06109,
+    "osmLng": 121.53345
   },
   {
     "id": "yeh-list-903-東一排骨總店-dong-yi-pork-chop-main-st",
@@ -36623,7 +37381,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.08204,
+    "osmLng": 121.52341
   },
   {
     "id": "yeh-list-907-胖姐牛肉麵-pang-jie-beef-noodle-resta",
@@ -36675,7 +37435,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 22.61808,
+    "osmLng": 120.30251
   },
   {
     "id": "yeh-list-911-九如營養三明治-常一嚐",
@@ -36831,7 +37593,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.99773,
+    "osmLng": 121.30928
   },
   {
     "id": "yeh-list-923-阿村鵝肉店",
@@ -37005,7 +37769,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03052,
+    "osmLng": 121.52853
   },
   {
     "id": "yeh-list-934-牛一牛厚切牛排-內湖店",
@@ -37109,7 +37875,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.05044,
+    "osmLng": 121.53526
   },
   {
     "id": "yeh-list-938-summer-savage",
@@ -37317,7 +38085,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.97556,
+    "osmLng": 121.25532
   },
   {
     "id": "yeh-list-947-三洽水古早味鄉村餐廳",
@@ -37378,7 +38148,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06857,
+    "osmLng": 121.51107
   },
   {
     "id": "yeh-list-950-歸綏街當歸豬腳老店",
@@ -37439,7 +38211,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03631,
+    "osmLng": 121.49753
   },
   {
     "id": "yeh-list-957-thirtyeight-coffee",
@@ -37734,7 +38508,9 @@
     "sourceTypes": [
       "curator_map",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.14526,
+    "osmLng": 120.67653
   },
   {
     "id": "yeh-list-979-chichi-artisan-boulanger",
@@ -37899,7 +38675,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.90088,
+    "osmLng": 120.36768
   },
   {
     "id": "yeh-list-985-rufous-coffee",
@@ -38021,7 +38799,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02446,
+    "osmLng": 121.54283
   },
   {
     "id": "yeh-list-990-永福胡椒豬肚雞-竹北店",
@@ -38472,7 +39252,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.07656,
+    "osmLng": 121.57948
   },
   {
     "id": "yeh-list-1009-日海海鮮店",
@@ -38576,7 +39358,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 23.47694,
+    "osmLng": 120.45369
   },
   {
     "id": "yeh-list-1013-阿水師米糕-碗粿",
@@ -38637,7 +39421,9 @@
     "sourceTypes": [
       "curator_map",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.08537,
+    "osmLng": 120.54308
   },
   {
     "id": "yeh-list-1015-幸胡餐車-粉漿蛋餅-古早味油飯",
@@ -38715,7 +39501,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.99615,
+    "osmLng": 121.54724
   },
   {
     "id": "yeh-list-1019-gatewell-coffee-roasters",
@@ -38802,7 +39590,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.75808,
+    "osmLng": 121.75157
   },
   {
     "id": "yeh-list-1026-復興路炸醬麵-宜蘭",
@@ -38906,7 +39696,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.12172,
+    "osmLng": 121.46724
   },
   {
     "id": "yeh-list-1034-will-s-teppanyaki",
@@ -38967,7 +39759,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04828,
+    "osmLng": 121.53434
   },
   {
     "id": "yeh-list-1038-bouillon-布雍家",
@@ -39002,7 +39796,9 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04274,
+    "osmLng": 121.56729
   },
   {
     "id": "yeh-list-1039-song-jhao",
@@ -39332,7 +40128,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.03883,
+    "osmLng": 121.54506
   },
   {
     "id": "yeh-list-1058-大園香酥拉餅",
@@ -39532,7 +40330,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.00882,
+    "osmLng": 121.50773
   },
   {
     "id": "yeh-list-1070-光興腿庫",
@@ -39716,7 +40516,9 @@
       "500_bowls",
       "michelin_bib",
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.04038,
+    "osmLng": 121.50219
   },
   {
     "id": "yeh-list-1076-彰化肉圓",
@@ -39742,7 +40544,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 24.07934,
+    "osmLng": 120.53943
   },
   {
     "id": "yeh-list-1086-小舍河粉-竹北",
@@ -39846,7 +40650,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.01642,
+    "osmLng": 121.53047
   },
   {
     "id": "yeh-list-1092-the-folks",
@@ -39872,7 +40678,9 @@
     ],
     "sourceTypes": [
       "curator_map"
-    ]
+    ],
+    "osmLat": 25.02658,
+    "osmLng": 121.54771
   },
   {
     "id": "yeh-list-1094-界揚-古早味-蛋餅",
@@ -39950,7 +40758,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.87169,
+    "osmLng": 120.52199
   },
   {
     "id": "bowls2025-2-邱家小卷米粉",
@@ -39976,7 +40786,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99932,
+    "osmLng": 120.19958
   },
   {
     "id": "bowls2025-3-橋頭臭豆腐-玉里店-礁溪店",
@@ -40028,7 +40840,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12785,
+    "osmLng": 121.73735
   },
   {
     "id": "bowls2025-5-成功市場黑白炒咖哩麵",
@@ -40080,7 +40894,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.1309,
+    "osmLng": 121.73957
   },
   {
     "id": "bowls2025-7-圳記紅燒鰻",
@@ -40192,7 +41008,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04677,
+    "osmLng": 121.50403
   },
   {
     "id": "bowls2025-11-旗魚新竹米粉",
@@ -40218,7 +41036,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06732,
+    "osmLng": 121.51105
   },
   {
     "id": "bowls2025-14-麗園壽司",
@@ -40400,7 +41220,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47569,
+    "osmLng": 120.45881
   },
   {
     "id": "bowls2025-21-公園口紅燒土魠魚焿",
@@ -40796,7 +41618,7 @@
     "id": "bowls2026-415-1976道地香港美食-敦南本店",
     "name": "1976道地香港美食 敦南本店",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$60–250",
@@ -40824,7 +41646,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04048,
+    "osmLng": 121.54992
   },
   {
     "id": "bowls2025-39-一品山西刀削麵之家",
@@ -40850,7 +41674,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03169,
+    "osmLng": 121.5295
   },
   {
     "id": "bowls2025-40-十三香精緻麵食",
@@ -40928,7 +41754,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04273,
+    "osmLng": 121.51078
   },
   {
     "id": "bowls2025-43-士東市場137號米粉湯",
@@ -41032,7 +41860,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07958,
+    "osmLng": 121.59328
   },
   {
     "id": "bowls2025-47-大膽牛腩麵",
@@ -41058,7 +41888,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05641,
+    "osmLng": 121.54208
   },
   {
     "id": "bowls2025-48-小凱悅南村小吃店",
@@ -41110,7 +41942,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05675,
+    "osmLng": 121.51549
   },
   {
     "id": "bowls2025-50-川畝園麵食館",
@@ -41136,7 +41970,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05359,
+    "osmLng": 121.5189
   },
   {
     "id": "bowls2025-51-天天利",
@@ -41162,7 +41998,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04502,
+    "osmLng": 121.50761
   },
   {
     "id": "bowls2025-52-天母大頭鵝",
@@ -41214,7 +42052,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.99512,
+    "osmLng": 121.54537
   },
   {
     "id": "bowls2025-54-王記豆腐捲",
@@ -41240,7 +42080,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03098,
+    "osmLng": 121.55356
   },
   {
     "id": "bowls2025-55-王記府城肉粽",
@@ -41266,7 +42108,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04792,
+    "osmLng": 121.546
   },
   {
     "id": "bowls2025-56-史大華精緻麵食-和平店",
@@ -41344,7 +42188,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06595,
+    "osmLng": 121.51737
   },
   {
     "id": "bowls2025-59-可甜可鹹-x-豆花專賣店",
@@ -41448,7 +42294,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04795,
+    "osmLng": 121.54029
   },
   {
     "id": "bowls2025-63-合歡刀削麵館",
@@ -41500,7 +42348,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02296,
+    "osmLng": 121.52097
   },
   {
     "id": "bowls2025-65-好味老店",
@@ -41604,7 +42454,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01545,
+    "osmLng": 121.53727
   },
   {
     "id": "bowls2025-69-西門町阿添羊肉羹魷魚羹",
@@ -41708,7 +42560,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.985,
+    "osmLng": 121.56576
   },
   {
     "id": "bowls2025-73-味鼎-龍江-with-peace",
@@ -41786,7 +42640,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08788,
+    "osmLng": 121.52441
   },
   {
     "id": "bowls2025-76-昇冠雞排專賣店-崇德店",
@@ -41812,7 +42668,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06206,
+    "osmLng": 121.51602
   },
   {
     "id": "bowls2025-77-林良號潤餅",
@@ -41864,7 +42722,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05699,
+    "osmLng": 121.51637
   },
   {
     "id": "bowls2025-79-阿永小吃店",
@@ -41890,7 +42750,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05351,
+    "osmLng": 121.5239
   },
   {
     "id": "bowls2025-80-阿花魷魚羹-羊肉羹",
@@ -41916,7 +42778,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04612,
+    "osmLng": 121.57824
   },
   {
     "id": "bowls2025-81-阿春滷味",
@@ -41994,7 +42858,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04193,
+    "osmLng": 121.61762
   },
   {
     "id": "bowls2025-84-阿財虱目魚肚",
@@ -42020,7 +42886,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04168,
+    "osmLng": 121.50527
   },
   {
     "id": "bowls2025-85-阿富海鮮粥",
@@ -42046,7 +42914,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.09233,
+    "osmLng": 121.52557
   },
   {
     "id": "bowls2025-86-阿圖麻油雞",
@@ -42072,7 +42942,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04861,
+    "osmLng": 121.54224
   },
   {
     "id": "bowls2025-87-阿蕙古早味粗米粉湯",
@@ -42176,7 +43048,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04348,
+    "osmLng": 121.58103
   },
   {
     "id": "bowls2025-91-珍好呷越南河粉",
@@ -42228,7 +43102,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04785,
+    "osmLng": 121.54929
   },
   {
     "id": "bowls2025-93-胖都督中式精緻麵食",
@@ -42340,7 +43216,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04165,
+    "osmLng": 121.51054
   },
   {
     "id": "bowls2025-97-海產街蚵仔麵線-社子店",
@@ -42366,7 +43244,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01983,
+    "osmLng": 121.4984
   },
   {
     "id": "bowls2025-98-茗香園冰室-忠孝店",
@@ -42392,7 +43272,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04453,
+    "osmLng": 121.54615
   },
   {
     "id": "bowls2025-99-高家涼麵",
@@ -42418,7 +43300,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04248,
+    "osmLng": 121.53983
   },
   {
     "id": "bowls2025-100-啊興阿滷肉飯",
@@ -42470,7 +43354,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04108,
+    "osmLng": 121.54508
   },
   {
     "id": "bowls2025-102-張阿花香菇肉羹",
@@ -42600,7 +43486,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04764,
+    "osmLng": 121.57829
   },
   {
     "id": "bowls2025-107-莊添喜小吃店",
@@ -42652,7 +43540,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04181,
+    "osmLng": 121.54773
   },
   {
     "id": "bowls2025-109-頂級甜不辣",
@@ -42678,7 +43568,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03667,
+    "osmLng": 121.49766
   },
   {
     "id": "bowls2025-110-勝記油飯",
@@ -42704,7 +43596,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.12269,
+    "osmLng": 121.46718
   },
   {
     "id": "bowls2025-111-尊賢粥品蔥油餅中式麵點",
@@ -42756,7 +43650,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06473,
+    "osmLng": 121.52287
   },
   {
     "id": "bowls2025-113-温暖好家",
@@ -42808,7 +43704,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03602,
+    "osmLng": 121.50227
   },
   {
     "id": "bowls2025-115-雄記蔥抓餅",
@@ -42843,7 +43741,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.10507,
+    "osmLng": 121.52268
   },
   {
     "id": "bowls2025-116-雅口麻辣豆腐專賣",
@@ -42947,7 +43847,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05152,
+    "osmLng": 121.5216
   },
   {
     "id": "bowls2025-121-福州麵店",
@@ -42973,7 +43875,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05259,
+    "osmLng": 121.5105
   },
   {
     "id": "bowls2025-122-鳳城燒臘粵菜",
@@ -42999,7 +43903,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.11959,
+    "osmLng": 121.52627
   },
   {
     "id": "bowls2025-123-齊味餃子館",
@@ -43025,7 +43931,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.99734,
+    "osmLng": 121.54797
   },
   {
     "id": "bowls2025-124-劉記四神湯",
@@ -43077,7 +43985,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.11879,
+    "osmLng": 121.52958
   },
   {
     "id": "bowls2025-126-劍潭榮宗麵線",
@@ -43103,7 +44013,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08166,
+    "osmLng": 121.52058
   },
   {
     "id": "bowls2025-127-德記麻油雞麵線",
@@ -43207,7 +44119,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05874,
+    "osmLng": 121.56603
   },
   {
     "id": "bowls2025-131-遼寧街黑白切",
@@ -43311,7 +44225,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.10237,
+    "osmLng": 121.52461
   },
   {
     "id": "bowls2025-135-饞食坊",
@@ -43337,7 +44253,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03263,
+    "osmLng": 121.544
   },
   {
     "id": "bowls2025-136-bogart-s-smokehouse-taipei",
@@ -43372,7 +44290,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.0547,
+    "osmLng": 121.61009
   },
   {
     "id": "bowls2025-137-cosi-o-cosi-義大利餐廳",
@@ -43398,7 +44318,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.0805,
+    "osmLng": 121.55406
   },
   {
     "id": "bowls2025-138-creative-pasta-創義麵-士林店",
@@ -43736,7 +44658,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.01395,
+    "osmLng": 121.46016
   },
   {
     "id": "bowls2025-151-志明油飯麵線",
@@ -43788,7 +44712,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07092,
+    "osmLng": 121.6642
   },
   {
     "id": "bowls2025-153-林員肉圓",
@@ -43866,7 +44792,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.10049,
+    "osmLng": 121.4523
   },
   {
     "id": "bowls2025-156-阿榮切仔麵",
@@ -43944,7 +44872,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.97506,
+    "osmLng": 121.5367
   },
   {
     "id": "bowls2025-159-紅林包子舖-景平店",
@@ -44308,7 +45238,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.92742,
+    "osmLng": 121.25581
   },
   {
     "id": "bowls2025-173-阿桃的店",
@@ -44360,7 +45292,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.99598,
+    "osmLng": 121.31184
   },
   {
     "id": "bowls2025-175-井家",
@@ -44724,7 +45658,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.14984,
+    "osmLng": 120.63564
   },
   {
     "id": "bowls2025-189-六豊",
@@ -44776,7 +45712,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.17795,
+    "osmLng": 120.6701
   },
   {
     "id": "bowls2025-191-王塔米糕店",
@@ -44802,7 +45740,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.27143,
+    "osmLng": 120.57694
   },
   {
     "id": "bowls2025-192-台中肉員",
@@ -44863,7 +45803,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.16391,
+    "osmLng": 120.71503
   },
   {
     "id": "bowls2025-194-民生嘉義米糕",
@@ -45019,7 +45961,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.23353,
+    "osmLng": 120.55839
   },
   {
     "id": "bowls2025-200-東海蓮心冰-雞爪凍",
@@ -45045,7 +45989,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.18158,
+    "osmLng": 120.64515
   },
   {
     "id": "bowls2025-201-阿里郎迷你火鍋",
@@ -45175,7 +46121,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.30904,
+    "osmLng": 120.72626
   },
   {
     "id": "bowls2025-206-風鼓崎猪血湯老店",
@@ -45331,7 +46279,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.26993,
+    "osmLng": 120.57478
   },
   {
     "id": "bowls2025-212-許愿-無毒農產烘焙-飲食空間",
@@ -45427,7 +46377,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.14022,
+    "osmLng": 120.67825
   },
   {
     "id": "bowls2025-215-湖南味牛肉麵",
@@ -45505,7 +46457,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.17177,
+    "osmLng": 120.67445
   },
   {
     "id": "bowls2025-218-新豐源排骨麵店",
@@ -45531,7 +46485,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.15927,
+    "osmLng": 120.67886
   },
   {
     "id": "bowls2025-219-董媽涼麵",
@@ -45635,7 +46591,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.15022,
+    "osmLng": 120.72195
   },
   {
     "id": "bowls2025-223-鄭記上海蟹殼黃碳烤小酥餅",
@@ -45687,7 +46645,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.17205,
+    "osmLng": 120.67423
   },
   {
     "id": "bowls2025-225-羅家古早味",
@@ -45774,7 +46734,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.96846,
+    "osmLng": 120.97139
   },
   {
     "id": "bowls2025-228-吃溜麵館",
@@ -45800,7 +46762,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.94448,
+    "osmLng": 120.69507
   },
   {
     "id": "bowls2025-229-汶傳統米食坊",
@@ -45930,7 +46894,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.9667,
+    "osmLng": 120.96288
   },
   {
     "id": "bowls2025-234-feeling18生吐司",
@@ -45956,7 +46922,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.95748,
+    "osmLng": 120.97504
   },
   {
     "id": "bowls2025-235-天公壇素食麵",
@@ -46112,7 +47080,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.89994,
+    "osmLng": 120.36773
   },
   {
     "id": "bowls2025-241-肉粽大王",
@@ -46268,7 +47238,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.95933,
+    "osmLng": 120.47847
   },
   {
     "id": "bowls2025-247-宮後街臭豆腐",
@@ -46294,7 +47266,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.87404,
+    "osmLng": 120.52523
   },
   {
     "id": "bowls2025-248-魚市爌肉飯",
@@ -46320,7 +47294,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.07576,
+    "osmLng": 120.53629
   },
   {
     "id": "bowls2025-249-鹿港永香民俗小吃",
@@ -46398,7 +47374,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.07904,
+    "osmLng": 120.54388
   },
   {
     "id": "bowls2025-252-彰化燒肉圓",
@@ -46424,7 +47402,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.07688,
+    "osmLng": 120.54557
   },
   {
     "id": "bowls2025-253-斗南米糕甲-斗六店",
@@ -46450,7 +47430,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.70961,
+    "osmLng": 120.53921
   },
   {
     "id": "bowls2025-254-北港嘉義火雞肉飯",
@@ -46502,7 +47484,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.70813,
+    "osmLng": 120.54147
   },
   {
     "id": "bowls2025-256-虎尾美貞肉羹麵",
@@ -46580,7 +47564,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.70946,
+    "osmLng": 120.54468
   },
   {
     "id": "bowls2025-259-阿豐油飯麵線糊",
@@ -46814,7 +47800,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.48371,
+    "osmLng": 120.45902
   },
   {
     "id": "bowls2025-268-港記燒臘店-成仁街本店",
@@ -46840,7 +47828,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.49066,
+    "osmLng": 120.46826
   },
   {
     "id": "bowls2025-269-黃記涼麵涼圓",
@@ -46866,7 +47856,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47462,
+    "osmLng": 120.45181
   },
   {
     "id": "bowls2025-270-嘉義肉圓",
@@ -46892,7 +47884,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.48885,
+    "osmLng": 120.44636
   },
   {
     "id": "bowls2025-271-德記小吃部",
@@ -47048,7 +48042,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98908,
+    "osmLng": 120.20796
   },
   {
     "id": "bowls2025-277-天心軒素食喜餅",
@@ -47230,7 +48226,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99723,
+    "osmLng": 120.20173
   },
   {
     "id": "bowls2025-284-好地方蝦仁肉絲飯",
@@ -47308,7 +48306,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.97489,
+    "osmLng": 120.20077
   },
   {
     "id": "bowls2025-288-助仔碗粿",
@@ -47438,7 +48438,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99942,
+    "osmLng": 120.22766
   },
   {
     "id": "bowls2025-293-阿文米粿",
@@ -47473,7 +48475,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.99047,
+    "osmLng": 120.19612
   },
   {
     "id": "bowls2025-294-阿江鱔魚意麵",
@@ -47551,7 +48555,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99596,
+    "osmLng": 120.19966
   },
   {
     "id": "bowls2025-297-阿龍香腸熟肉",
@@ -47577,7 +48583,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99033,
+    "osmLng": 120.19697
   },
   {
     "id": "bowls2025-298-南門路無名早餐店",
@@ -47707,7 +48715,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99751,
+    "osmLng": 120.19901
   },
   {
     "id": "bowls2025-303-棠口水煎包",
@@ -47733,7 +48743,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99323,
+    "osmLng": 120.20292
   },
   {
     "id": "bowls2025-304-無名米糕",
@@ -47759,7 +48771,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99265,
+    "osmLng": 120.20602
   },
   {
     "id": "bowls2025-305-無名羊肉湯-大菜市",
@@ -47837,7 +48851,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98901,
+    "osmLng": 120.19524
   },
   {
     "id": "bowls2025-308-詹記-家常飯桌鮮魚湯",
@@ -47889,7 +48905,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98848,
+    "osmLng": 120.23464
   },
   {
     "id": "bowls2025-311-窩聚生活-衣食空間",
@@ -47967,7 +48985,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99132,
+    "osmLng": 120.21766
   },
   {
     "id": "bowls2025-314-潘家牛肉湯",
@@ -48045,7 +49065,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.00957,
+    "osmLng": 120.26543
   },
   {
     "id": "bowls2025-317-三郎麵包廠",
@@ -48149,7 +49171,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62413,
+    "osmLng": 120.30657
   },
   {
     "id": "bowls2025-321-吳記肉圓-建工店",
@@ -48201,7 +49225,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.61332,
+    "osmLng": 120.31382
   },
   {
     "id": "bowls2025-323-林記豆漿店",
@@ -48357,7 +49383,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62488,
+    "osmLng": 120.28257
   },
   {
     "id": "bowls2025-329-南台春捲",
@@ -48565,7 +49593,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.63063,
+    "osmLng": 120.30472
   },
   {
     "id": "bowls2025-338-鍾家高雄綠豆湯大王",
@@ -48591,7 +49621,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.6181,
+    "osmLng": 120.29628
   },
   {
     "id": "bowls2025-339-鐵盒保哥滷味",
@@ -48877,7 +49909,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.46522,
+    "osmLng": 120.45111
   },
   {
     "id": "bowls2025-350-阿卿姐飯湯",
@@ -48903,7 +49937,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.45952,
+    "osmLng": 120.45077
   },
   {
     "id": "bowls2025-351-屏東黃家肉圓",
@@ -48955,7 +49991,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.37003,
+    "osmLng": 120.62508
   },
   {
     "id": "bowls2025-353-美鳳鹹酥雞",
@@ -48981,7 +50019,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.63521,
+    "osmLng": 120.48189
   },
   {
     "id": "bowls2025-354-香港仔美食",
@@ -49137,7 +50177,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.66103,
+    "osmLng": 120.50669
   },
   {
     "id": "bowls2025-360-正好鮮肉小籠包-礁溪店",
@@ -49189,7 +50231,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.82603,
+    "osmLng": 121.77059
   },
   {
     "id": "bowls2025-362-吉祥鮮肉小籠包-頭城店",
@@ -49319,7 +50363,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.82671,
+    "osmLng": 121.77162
   },
   {
     "id": "bowls2025-367-湯城麵食",
@@ -49380,7 +50426,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.61393,
+    "osmLng": 121.82984
   },
   {
     "id": "bowls2025-369-嘟好燒",
@@ -49484,7 +50532,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.98524,
+    "osmLng": 121.62088
   },
   {
     "id": "bowls2025-373-福源海鮮",
@@ -49614,7 +50664,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.12204,
+    "osmLng": 121.21516
   },
   {
     "id": "bowls2025-378-幸福食堂",
@@ -49640,7 +50692,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.89304,
+    "osmLng": 121.24716
   },
   {
     "id": "bowls2025-379-明隆春捲專賣店",
@@ -49666,7 +50720,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.75719,
+    "osmLng": 121.1452
   },
   {
     "id": "bowls2025-380-秋香坊",
@@ -49796,7 +50852,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.87181,
+    "osmLng": 121.22646
   },
   {
     "id": "bowls2025-385-阿池現吃淡菜",
@@ -49848,7 +50906,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.14592,
+    "osmLng": 121.7394
   },
   {
     "id": "bowls2026-387-大橋頭老牌筒仔米糕",
@@ -49961,7 +51021,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03281,
+    "osmLng": 121.51848
   },
   {
     "id": "bowls2026-392-臨江街夜市-巷口無名麵店",
@@ -50091,7 +51153,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47769,
+    "osmLng": 120.45293
   },
   {
     "id": "bowls2026-397-阿明豬心金華店",
@@ -50195,7 +51259,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.63761,
+    "osmLng": 120.29419
   },
   {
     "id": "bowls2026-401-蒸餃阿姨",
@@ -50325,7 +51391,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.14462,
+    "osmLng": 121.73872
   },
   {
     "id": "bowls2026-406-巴基斯坦廚房-真愛咖哩",
@@ -50585,7 +51653,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13618,
+    "osmLng": 121.50382
   },
   {
     "id": "dishes2025-833-foldie-蔬食餐酒館",
@@ -50620,7 +51690,9 @@
     "sourceTypes": [
       "500_dishes",
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04441,
+    "osmLng": 121.56341
   },
   {
     "id": "bowls2026-418-hui-fu-teas-薈福村茶",
@@ -50776,7 +51848,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.10514,
+    "osmLng": 121.52278
   },
   {
     "id": "bowls2026-424-一幻拉麵-台北信義店",
@@ -50828,7 +51902,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.0029,
+    "osmLng": 121.53843
   },
   {
     "id": "bowls2026-426-大樹下古早麵",
@@ -50906,7 +51982,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02258,
+    "osmLng": 121.52416
   },
   {
     "id": "bowls2026-429-小紅莓石頭火鍋",
@@ -50984,7 +52062,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.025,
+    "osmLng": 121.54407
   },
   {
     "id": "bowls2026-432-小龍飲食",
@@ -51010,7 +52090,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.0479,
+    "osmLng": 121.55928
   },
   {
     "id": "bowls2026-433-五草車中華食館-南昌店",
@@ -51088,7 +52170,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.1121,
+    "osmLng": 121.53755
   },
   {
     "id": "bowls2026-436-古亭三六九包子",
@@ -51114,7 +52198,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02439,
+    "osmLng": 121.52203
   },
   {
     "id": "bowls2026-437-史大華精緻麵食安和店",
@@ -51218,7 +52304,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04974,
+    "osmLng": 121.54214
   },
   {
     "id": "bowls2026-441-合府小籠湯包",
@@ -51296,7 +52384,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05791,
+    "osmLng": 121.52479
   },
   {
     "id": "bowls2026-444-好時光披薩",
@@ -51400,7 +52490,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13629,
+    "osmLng": 121.49714
   },
   {
     "id": "bowls2026-448-吳記南京板鴨",
@@ -51426,7 +52518,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.02794,
+    "osmLng": 121.5215
   },
   {
     "id": "bowls2026-449-周家豆腐捲",
@@ -51452,7 +52546,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03641,
+    "osmLng": 121.56016
   },
   {
     "id": "bowls2026-450-夜串坊-kushiage-yoru",
@@ -51556,7 +52652,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04986,
+    "osmLng": 121.59403
   },
   {
     "id": "bowls2026-454-易易海南雞飯-士林夜市店",
@@ -51634,7 +52732,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05049,
+    "osmLng": 121.57485
   },
   {
     "id": "bowls2026-457-林東芳牛肉麵",
@@ -51660,7 +52760,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04722,
+    "osmLng": 121.54305
   },
   {
     "id": "bowls2026-458-金山鵝肉店",
@@ -51738,7 +52840,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04355,
+    "osmLng": 121.50584
   },
   {
     "id": "bowls2026-462-阿枝米粉湯",
@@ -51764,7 +52868,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08005,
+    "osmLng": 121.59215
   },
   {
     "id": "bowls2026-463-阿珍滷雞腳",
@@ -51790,7 +52896,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03668,
+    "osmLng": 121.49858
   },
   {
     "id": "bowls2026-464-阿德鵝肉店",
@@ -51816,7 +52924,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13054,
+    "osmLng": 121.50081
   },
   {
     "id": "bowls2026-465-屋伴餃子-woopan",
@@ -51877,7 +52987,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03689,
+    "osmLng": 121.51918
   },
   {
     "id": "bowls2026-467-紅昌吉豬血湯",
@@ -51903,7 +53015,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06577,
+    "osmLng": 121.51674
   },
   {
     "id": "bowls2026-468-美景紅油抄手",
@@ -52059,7 +53173,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04588,
+    "osmLng": 121.51231
   },
   {
     "id": "bowls2026-475-盛味豐炭烤燒餅",
@@ -52293,7 +53409,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.03551,
+    "osmLng": 121.49767
   },
   {
     "id": "bowls2026-484-黃家班水煎包",
@@ -52319,7 +53437,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08153,
+    "osmLng": 121.57133
   },
   {
     "id": "bowls2026-485-感謝您鹽酥雞",
@@ -52371,7 +53491,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05698,
+    "osmLng": 121.56337
   },
   {
     "id": "bowls2026-487-極之好味-港式燒臘飯館-台北大安店",
@@ -52397,7 +53519,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04441,
+    "osmLng": 121.54583
   },
   {
     "id": "bowls2026-488-矮仔財滷肉飯",
@@ -52423,7 +53547,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.13243,
+    "osmLng": 121.50283
   },
   {
     "id": "bowls2026-489-萬大蟹殼黃碳烤燒餅店",
@@ -52484,7 +53610,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03448,
+    "osmLng": 121.5462
   },
   {
     "id": "bowls2026-491-寧夏夜市-知高飯",
@@ -52588,7 +53716,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04773,
+    "osmLng": 121.51642
   },
   {
     "id": "bowls2026-495-艋舺大豐魚丸店",
@@ -52666,7 +53796,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.07981,
+    "osmLng": 121.52004
   },
   {
     "id": "bowls2026-498-廟口鵝肉",
@@ -52718,7 +53850,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.00035,
+    "osmLng": 121.53937
   },
   {
     "id": "bowls2026-500-醉翁漁港海鮮",
@@ -52744,7 +53878,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.04809,
+    "osmLng": 121.54474
   },
   {
     "id": "bowls2026-501-魷魚標",
@@ -52796,7 +53932,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.98691,
+    "osmLng": 121.56807
   },
   {
     "id": "bowls2026-503-龍記炒燴",
@@ -53169,7 +54307,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.09202,
+    "osmLng": 121.47335
   },
   {
     "id": "bowls2026-517-永和佳香豆漿",
@@ -53230,7 +54370,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.08771,
+    "osmLng": 121.47502
   },
   {
     "id": "bowls2026-520-金山阿滿姨油飯蘿蔔糕",
@@ -53282,7 +54424,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.10679,
+    "osmLng": 121.85172
   },
   {
     "id": "bowls2026-522-香川撈麵",
@@ -53386,7 +54530,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.0672,
+    "osmLng": 121.49824
   },
   {
     "id": "bowls2026-526-無名米粉湯",
@@ -53412,7 +54558,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.06467,
+    "osmLng": 121.49886
   },
   {
     "id": "bowls2026-527-飯聚-x-貓之回憶",
@@ -53620,7 +54768,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 25.05915,
+    "osmLng": 121.37024
   },
   {
     "id": "bowls2026-535-三廠麵店",
@@ -53724,7 +54874,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.80883,
+    "osmLng": 120.9605
   },
   {
     "id": "bowls2026-539-老陳家中央市場糯米水餃",
@@ -53828,7 +54980,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.80897,
+    "osmLng": 120.9698
   },
   {
     "id": "bowls2026-543-唐辰小籠包",
@@ -53854,7 +55008,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.79623,
+    "osmLng": 120.98299
   },
   {
     "id": "bowls2026-544-張家意麵",
@@ -53958,7 +55114,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.79758,
+    "osmLng": 120.99819
   },
   {
     "id": "bowls2026-548-黑皮驊魯肉飯happy-hwa",
@@ -54062,7 +55220,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.57433,
+    "osmLng": 120.82475
   },
   {
     "id": "bowls2026-552-三顧茅廬麻辣滷味-苗栗府前店",
@@ -54270,7 +55430,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.55123,
+    "osmLng": 120.81737
   },
   {
     "id": "bowls2026-560-曾記餡餅",
@@ -54530,7 +55692,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.13667,
+    "osmLng": 120.65998
   },
   {
     "id": "bowls2026-570-主觀廚房-subjective-taste",
@@ -54608,7 +55772,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.14079,
+    "osmLng": 120.69727
   },
   {
     "id": "bowls2026-573-北屯佳賓黑白切",
@@ -54660,7 +55826,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.263,
+    "osmLng": 120.82463
   },
   {
     "id": "bowls2026-575-東興市魯肉義",
@@ -54790,7 +55958,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.14241,
+    "osmLng": 120.63834
   },
   {
     "id": "bowls2026-580-品嘉茶餐廳",
@@ -54816,7 +55986,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.17466,
+    "osmLng": 120.68821
   },
   {
     "id": "bowls2026-581-炸粿生-三代老店",
@@ -55128,7 +56300,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.12572,
+    "osmLng": 120.67482
   },
   {
     "id": "bowls2026-593-正老牌豐原肉丸",
@@ -55154,7 +56328,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.25132,
+    "osmLng": 120.71921
   },
   {
     "id": "bowls2026-594-阿才竹筍粥",
@@ -55388,7 +56564,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.05842,
+    "osmLng": 120.43297
   },
   {
     "id": "bowls2026-603-吳頂釣魚場社口水煎包",
@@ -55648,7 +56826,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.95653,
+    "osmLng": 120.57234
   },
   {
     "id": "bowls2026-613-過溝仔肉圓王",
@@ -55830,7 +57010,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.70816,
+    "osmLng": 120.54467
   },
   {
     "id": "bowls2026-620-新營阿添鵝肉-斗六店",
@@ -55934,7 +57116,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47816,
+    "osmLng": 120.45238
   },
   {
     "id": "bowls2026-624-好口味包子-水晶餃",
@@ -55960,7 +57144,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.48094,
+    "osmLng": 120.45644
   },
   {
     "id": "bowls2026-625-延平國華米糕",
@@ -56064,7 +57250,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47556,
+    "osmLng": 120.45606
   },
   {
     "id": "bowls2026-629-阿榮火雞肉飯",
@@ -56142,7 +57330,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47656,
+    "osmLng": 120.45744
   },
   {
     "id": "bowls2026-632-崇文錦魯麵",
@@ -56168,7 +57358,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.47194,
+    "osmLng": 120.45344
   },
   {
     "id": "bowls2026-633-眼鏡火雞肉飯",
@@ -56220,7 +57412,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.45918,
+    "osmLng": 120.44355
   },
   {
     "id": "bowls2026-635-劉里長火雞肉飯",
@@ -56402,7 +57596,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99885,
+    "osmLng": 120.23804
   },
   {
     "id": "bowls2026-642-水仙宮古早味鍋燒麵",
@@ -56480,7 +57676,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99006,
+    "osmLng": 120.19815
   },
   {
     "id": "bowls2026-645-正宗榨菜肉絲麵-東區直營店",
@@ -56532,7 +57730,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.00556,
+    "osmLng": 120.25803
   },
   {
     "id": "bowls2026-647-你我他之家",
@@ -56662,7 +57862,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98905,
+    "osmLng": 120.20985
   },
   {
     "id": "bowls2026-652-芳仔香腸熟肉",
@@ -56740,7 +57942,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.93777,
+    "osmLng": 120.24779
   },
   {
     "id": "bowls2026-655-阿助麻豆碗粿",
@@ -56766,7 +57970,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.18566,
+    "osmLng": 120.24819
   },
   {
     "id": "bowls2026-656-阿財牛肉湯",
@@ -56801,7 +58007,9 @@
     "sourceTypes": [
       "500_bowls",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.99938,
+    "osmLng": 120.16153
   },
   {
     "id": "bowls2026-657-阿義米粿",
@@ -56879,7 +58087,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.93777,
+    "osmLng": 120.24779
   },
   {
     "id": "bowls2026-660-海安牛肉食堂",
@@ -56931,7 +58141,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.98764,
+    "osmLng": 120.19507
   },
   {
     "id": "bowls2026-662-許記小館-榮譽店",
@@ -57200,7 +58412,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.99693,
+    "osmLng": 120.20188
   },
   {
     "id": "bowls2026-672-353汕頭香q麵",
@@ -57226,7 +58440,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.65951,
+    "osmLng": 120.30862
   },
   {
     "id": "bowls2026-673-55年老店豬血湯",
@@ -57382,7 +58598,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.61865,
+    "osmLng": 120.29763
   },
   {
     "id": "bowls2026-679-下一鍋水煎包",
@@ -57408,7 +58626,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62074,
+    "osmLng": 120.28674
   },
   {
     "id": "bowls2026-680-于家水餃大王",
@@ -57694,7 +58914,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.7132,
+    "osmLng": 120.28976
   },
   {
     "id": "bowls2026-691-全鵝肉海鮮",
@@ -57781,7 +59003,9 @@
     "sourceTypes": [
       "500_bowls",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.6284,
+    "osmLng": 120.3106
   },
   {
     "id": "bowls2026-694-老紀牛肉館",
@@ -57833,7 +59057,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62746,
+    "osmLng": 120.28391
   },
   {
     "id": "bowls2026-696-君腳庫飯",
@@ -57885,7 +59111,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.63544,
+    "osmLng": 120.2893
   },
   {
     "id": "bowls2026-698-和合樂屋日式蔬食",
@@ -58171,7 +59399,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.63179,
+    "osmLng": 120.30826
   },
   {
     "id": "bowls2026-709-阿蘭古早味",
@@ -58197,7 +59427,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.91806,
+    "osmLng": 120.45446
   },
   {
     "id": "bowls2026-710-前金廟切仔担",
@@ -58275,7 +59507,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.85445,
+    "osmLng": 120.26401
   },
   {
     "id": "bowls2026-713-高雄清真潮州牛雜餐廳",
@@ -58379,7 +59613,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.62963,
+    "osmLng": 120.31014
   },
   {
     "id": "bowls2026-717-郭海產",
@@ -58613,7 +59849,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.88035,
+    "osmLng": 120.49481
   },
   {
     "id": "bowls2026-726-爵士冰城-大連店",
@@ -58899,7 +60137,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 22.66266,
+    "osmLng": 120.50507
   },
   {
     "id": "bowls2026-737-高樹26年蔥油餅第二代",
@@ -59133,7 +60373,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.67059,
+    "osmLng": 121.76865
   },
   {
     "id": "bowls2026-746-宜蘭湯城麵食",
@@ -59211,7 +60453,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.81856,
+    "osmLng": 121.76859
   },
   {
     "id": "bowls2026-749-阿宏魯肉飯",
@@ -59289,7 +60533,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.85795,
+    "osmLng": 121.82286
   },
   {
     "id": "bowls2026-752-春捲伯頭城店",
@@ -59341,7 +60587,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.67844,
+    "osmLng": 121.77108
   },
   {
     "id": "bowls2026-754-彭蔥油餅",
@@ -59367,7 +60615,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.82671,
+    "osmLng": 121.77162
   },
   {
     "id": "bowls2026-755-復興路炸醬麵",
@@ -59445,7 +60695,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 24.67292,
+    "osmLng": 121.76915
   },
   {
     "id": "bowls2026-758-889養生抓餅鍋貼",
@@ -59575,7 +60827,9 @@
     ],
     "sourceTypes": [
       "500_bowls"
-    ]
+    ],
+    "osmLat": 23.99716,
+    "osmLng": 121.57195
   },
   {
     "id": "bowls2026-763-八九九天婦羅店",
@@ -59887,7 +61141,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03913,
+    "osmLng": 121.55066
   },
   {
     "id": "dishes2025-778-tipsy-sparrow",
@@ -59913,7 +61169,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03767,
+    "osmLng": 121.56802
   },
   {
     "id": "dishes2025-780-赤綠",
@@ -59991,7 +61249,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03992,
+    "osmLng": 121.55469
   },
   {
     "id": "dishes2025-784-貳零捌公館",
@@ -60225,7 +61485,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04076,
+    "osmLng": 121.546
   },
   {
     "id": "dishes2025-794-salt-stone",
@@ -60467,7 +61729,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03291,
+    "osmLng": 121.55462
   },
   {
     "id": "dishes2025-804-南村-私廚-小酒棧",
@@ -60571,7 +61835,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.0276,
+    "osmLng": 121.54953
   },
   {
     "id": "dishes2025-809-凜割烹",
@@ -60597,7 +61863,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05539,
+    "osmLng": 121.53251
   },
   {
     "id": "dishes2025-810-鮨崤",
@@ -60675,7 +61943,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.12417,
+    "osmLng": 121.91306
   },
   {
     "id": "dishes2025-813-与玥樓頂級粵菜餐廳",
@@ -60935,7 +62205,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03811,
+    "osmLng": 121.55479
   },
   {
     "id": "dishes2025-823-apr-s",
@@ -61091,7 +62363,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.00106,
+    "osmLng": 121.54007
   },
   {
     "id": "dishes2025-829-domani-義式餐廳",
@@ -61117,7 +62391,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04408,
+    "osmLng": 121.53786
   },
   {
     "id": "dishes2025-831-extension-1-by-橘色",
@@ -61221,7 +62497,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.08041,
+    "osmLng": 121.55958
   },
   {
     "id": "dishes2025-837-jarana",
@@ -61403,7 +62681,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05292,
+    "osmLng": 121.6073
   },
   {
     "id": "dishes2025-845-mark-s-teppanyaki-台北萬豪酒店",
@@ -61429,7 +62709,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.08041,
+    "osmLng": 121.55958
   },
   {
     "id": "dishes2025-847-pastaio-noodle-cafe",
@@ -61533,7 +62815,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03673,
+    "osmLng": 121.54426
   },
   {
     "id": "dishes2025-851-popina",
@@ -61923,7 +63207,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03506,
+    "osmLng": 121.5078
   },
   {
     "id": "dishes2025-870-允壽司",
@@ -62001,7 +63287,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.0339,
+    "osmLng": 121.53338
   },
   {
     "id": "dishes2025-873-太春小館-民生店",
@@ -62079,7 +63367,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05202,
+    "osmLng": 121.52227
   },
   {
     "id": "dishes2025-876-牛壽司",
@@ -62391,7 +63681,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04768,
+    "osmLng": 121.54936
   },
   {
     "id": "dishes2025-889-如嬌花膠雞-鍋物-民權一店",
@@ -62443,7 +63735,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05303,
+    "osmLng": 121.53492
   },
   {
     "id": "dishes2025-891-百年台菜-豐-辦桌",
@@ -62547,7 +63841,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.11407,
+    "osmLng": 121.52795
   },
   {
     "id": "dishes2025-895-秀蘭小館",
@@ -62573,7 +63869,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03307,
+    "osmLng": 121.53046
   },
   {
     "id": "dishes2025-896-私-犇",
@@ -62945,7 +64243,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.17634,
+    "osmLng": 121.53971
   },
   {
     "id": "dishes2025-910-品湯-白色麻辣鍋專賣店-信義市府店",
@@ -62997,7 +64297,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03849,
+    "osmLng": 121.55615
   },
   {
     "id": "dishes2025-912-春韭-晴光店",
@@ -63049,7 +64351,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03628,
+    "osmLng": 121.54698
   },
   {
     "id": "dishes2025-914-紅皇后-川酒",
@@ -63101,7 +64405,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05356,
+    "osmLng": 121.5456
   },
   {
     "id": "dishes2025-916-香港茶水攤-延吉店",
@@ -63127,7 +64433,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04273,
+    "osmLng": 121.5476
   },
   {
     "id": "dishes2025-917-夏花餐室",
@@ -63205,7 +64513,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02914,
+    "osmLng": 121.51722
   },
   {
     "id": "dishes2025-920-都鮨蘭奢待-日法小料亭",
@@ -63283,7 +64593,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04941,
+    "osmLng": 121.5362
   },
   {
     "id": "dishes2025-923-圍爐酸菜白肉火鍋",
@@ -63673,7 +64985,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05282,
+    "osmLng": 121.53279
   },
   {
     "id": "dishes2025-938-橋頭麻辣鍋",
@@ -63725,7 +65039,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05159,
+    "osmLng": 121.52543
   },
   {
     "id": "dishes2025-940-貓空山水客景觀茶館",
@@ -63855,7 +65171,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04742,
+    "osmLng": 121.51648
   },
   {
     "id": "bib2026-9-雙月食品-青島東路",
@@ -63890,7 +65208,9 @@
     "sourceTypes": [
       "michelin_bib",
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04368,
+    "osmLng": 121.52203
   },
   {
     "id": "dishes2025-946-麵屋壹-穴-ichi",
@@ -63916,7 +65236,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02221,
+    "osmLng": 121.54319
   },
   {
     "id": "dishes2025-947-wild-donkey-野驢小餐館-台北-台中",
@@ -64384,7 +65706,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.18844,
+    "osmLng": 120.69013
   },
   {
     "id": "dishes2025-966-皮諾可可",
@@ -64410,7 +65734,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.15056,
+    "osmLng": 120.62856
   },
   {
     "id": "dishes2025-967-好菜",
@@ -64471,7 +65797,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.13946,
+    "osmLng": 120.68272
   },
   {
     "id": "dishes2025-969-沐明鍋物",
@@ -64523,7 +65851,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.15055,
+    "osmLng": 120.64574
   },
   {
     "id": "dishes2025-971-春日宴-粵菜喜宴",
@@ -64601,7 +65931,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.15102,
+    "osmLng": 120.65641
   },
   {
     "id": "dishes2025-974-梅子活海鮮餐廳",
@@ -64653,7 +65985,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.16547,
+    "osmLng": 120.69172
   },
   {
     "id": "dishes2025-977-醉月樓台灣菜",
@@ -64731,7 +66065,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.9942,
+    "osmLng": 120.20528
   },
   {
     "id": "dishes2025-980-mo",
@@ -64809,7 +66145,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.99407,
+    "osmLng": 120.20359
   },
   {
     "id": "dishes2025-983-梅鑫海產",
@@ -65225,7 +66563,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.63412,
+    "osmLng": 120.29221
   },
   {
     "id": "dishes2025-999-潮台菜-衛武營店",
@@ -65355,7 +66695,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.69989,
+    "osmLng": 120.64741
   },
   {
     "id": "dishes2025-1004-land",
@@ -65407,7 +66749,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.77625,
+    "osmLng": 121.77945
   },
   {
     "id": "dishes2025-1006-元町活海鮮",
@@ -66083,7 +67427,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03451,
+    "osmLng": 121.56723
   },
   {
     "id": "dishes2026-1035-spc-秘密披薩俱樂部",
@@ -66421,7 +67767,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03724,
+    "osmLng": 121.56104
   },
   {
     "id": "dishes2026-1049-寒舍食譜",
@@ -66447,7 +67795,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03771,
+    "osmLng": 121.56784
   },
   {
     "id": "dishes2026-1050-游壽司-金華店",
@@ -66473,7 +67823,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03006,
+    "osmLng": 121.52818
   },
   {
     "id": "dishes2026-1051-華西街台南担仔麵",
@@ -66577,7 +67929,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04096,
+    "osmLng": 121.53143
   },
   {
     "id": "dishes2026-1055-ab-house",
@@ -66603,7 +67957,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02821,
+    "osmLng": 121.53036
   },
   {
     "id": "dishes2026-1056-antico-forno",
@@ -66629,7 +67985,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02672,
+    "osmLng": 121.53969
   },
   {
     "id": "dishes2026-1057-bar-domani",
@@ -66655,7 +68013,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04408,
+    "osmLng": 121.53786
   },
   {
     "id": "dishes2026-1058-botega-del-vin",
@@ -66681,7 +68041,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04001,
+    "osmLng": 121.55151
   },
   {
     "id": "dishes2026-1059-cava-baja-taipei",
@@ -66811,7 +68173,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.97994,
+    "osmLng": 121.55642
   },
   {
     "id": "dishes2026-1064-ka-bistro-vin",
@@ -66941,7 +68305,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.10473,
+    "osmLng": 121.52308
   },
   {
     "id": "dishes2026-1071-nabiya韓式",
@@ -66967,7 +68333,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03324,
+    "osmLng": 121.52853
   },
   {
     "id": "dishes2026-1072-nabo-ulv",
@@ -67071,7 +68439,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05597,
+    "osmLng": 121.54614
   },
   {
     "id": "dishes2026-1076-pico-pico",
@@ -67097,7 +68467,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03426,
+    "osmLng": 121.55031
   },
   {
     "id": "dishes2026-1077-pj-s-pastrami",
@@ -67175,7 +68547,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03617,
+    "osmLng": 121.54805
   },
   {
     "id": "dishes2026-1080-saffron-46-番紅花四十六",
@@ -67201,7 +68575,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03442,
+    "osmLng": 121.56723
   },
   {
     "id": "dishes2026-1081-season-artisan-p-tissier",
@@ -67227,7 +68603,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.0354,
+    "osmLng": 121.55009
   },
   {
     "id": "dishes2026-1083-sugar-pea",
@@ -67357,7 +68735,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04411,
+    "osmLng": 121.51615
   },
   {
     "id": "dishes2026-1090-八號極品海鮮",
@@ -67383,7 +68763,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05103,
+    "osmLng": 121.56331
   },
   {
     "id": "dishes2026-1091-三花日式料理",
@@ -67409,7 +68791,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05344,
+    "osmLng": 121.53724
   },
   {
     "id": "dishes2026-1092-大三元酒樓",
@@ -67435,7 +68819,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04215,
+    "osmLng": 121.51225
   },
   {
     "id": "dishes2026-1093-天下三絕",
@@ -67470,7 +68856,9 @@
     "sourceTypes": [
       "500_dishes",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.03892,
+    "osmLng": 121.5453
   },
   {
     "id": "dishes2026-1094-天玉麵",
@@ -67600,7 +68988,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.06614,
+    "osmLng": 121.5303
   },
   {
     "id": "dishes2026-1099-北平上園樓",
@@ -67626,7 +69016,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04411,
+    "osmLng": 121.52302
   },
   {
     "id": "dishes2026-1100-台北w飯店-紫艷中餐廳",
@@ -67756,7 +69148,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04718,
+    "osmLng": 121.55934
   },
   {
     "id": "dishes2026-1105-玉喜飯店",
@@ -67782,7 +69176,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04161,
+    "osmLng": 121.55474
   },
   {
     "id": "dishes2026-1106-玉瀧谷",
@@ -67808,7 +69204,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.1635,
+    "osmLng": 121.536
   },
   {
     "id": "dishes2026-1107-吉甘槑喆",
@@ -67964,7 +69362,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.06111,
+    "osmLng": 121.54736
   },
   {
     "id": "dishes2026-1114-采源",
@@ -68016,7 +69416,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.06783,
+    "osmLng": 121.53621
   },
   {
     "id": "dishes2026-1116-巷子龍家常菜",
@@ -68051,7 +69453,9 @@
     "sourceTypes": [
       "500_dishes",
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.03547,
+    "osmLng": 121.54819
   },
   {
     "id": "dishes2026-1117-星龍鳳",
@@ -68233,7 +69637,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05649,
+    "osmLng": 121.55274
   },
   {
     "id": "dishes2026-1127-敦南會館",
@@ -68311,7 +69717,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.04132,
+    "osmLng": 121.54115
   },
   {
     "id": "dishes2026-1130-黑武士特色老火鍋-信義a9店",
@@ -68467,7 +69875,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.02973,
+    "osmLng": 121.52229
   },
   {
     "id": "dishes2026-1136-樂埔薈所",
@@ -68545,7 +69955,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.03873,
+    "osmLng": 121.54761
   },
   {
     "id": "dishes2026-1139-潮粵坊",
@@ -68571,7 +69983,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.08051,
+    "osmLng": 121.55363
   },
   {
     "id": "dishes2026-1140-蔬慕",
@@ -68675,7 +70089,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.05434,
+    "osmLng": 121.55262
   },
   {
     "id": "dishes2026-1144-蘇杭365上海餐酒館-北護店",
@@ -68918,7 +70334,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 25.08713,
+    "osmLng": 121.45954
   },
   {
     "id": "dishes2026-1153-栗-木",
@@ -69265,7 +70683,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.10546,
+    "osmLng": 120.67989
   },
   {
     "id": "dishes2026-1167-菩薩寺-維摩舍",
@@ -69369,7 +70789,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 24.14106,
+    "osmLng": 120.66064
   },
   {
     "id": "dishes2026-1172-ama-labo",
@@ -69499,7 +70921,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.99601,
+    "osmLng": 120.20455
   },
   {
     "id": "dishes2026-1177-葉陶楊坊人文餐廳",
@@ -69837,7 +71261,9 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "osmLat": 22.64963,
+    "osmLng": 120.28837
   },
   {
     "id": "dishes2026-1190-花愛現小酒館",
@@ -70201,7 +71627,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.04345,
+    "osmLng": 121.50575
   },
   {
     "id": "bib2026-8-杭州小籠湯包-大安",
@@ -70227,7 +71655,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.03408,
+    "osmLng": 121.52375
   },
   {
     "id": "bib2026-10-祥和蔬食-中正",
@@ -70331,7 +71761,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.04746,
+    "osmLng": 121.54975
   },
   {
     "id": "bib2026-30-金賞軒",
@@ -70383,7 +71815,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.11779,
+    "osmLng": 121.53314
   },
   {
     "id": "bib2026-37-松竹園",
@@ -70409,7 +71843,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.13986,
+    "osmLng": 121.56781
   },
   {
     "id": "bib2026-39-阿爸-芋圓",
@@ -70461,7 +71897,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 25.0202,
+    "osmLng": 121.48133
   },
   {
     "id": "bib2026-45-三姐妹農家樂",
@@ -70773,7 +72211,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.80507,
+    "osmLng": 120.96886
   },
   {
     "id": "bib2026-62-九添福牛肉麵館",
@@ -70981,7 +72421,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.15749,
+    "osmLng": 120.64895
   },
   {
     "id": "bib2026-81-滬舍餘味-南屯",
@@ -71007,7 +72449,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.1512,
+    "osmLng": 120.63581
   },
   {
     "id": "bib2026-84-馨苑-西區",
@@ -71059,7 +72503,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.1431,
+    "osmLng": 120.68247
   },
   {
     "id": "bib2026-89-范記金之園-中區",
@@ -71085,7 +72531,9 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 24.14135,
+    "osmLng": 120.68246
   },
   {
     "id": "bib2026-90-醉月樓",
@@ -71475,6 +72923,8 @@
     ],
     "sourceTypes": [
       "michelin_bib"
-    ]
+    ],
+    "osmLat": 22.89351,
+    "osmLng": 120.51392
   }
 ]

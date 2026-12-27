@@ -28,6 +28,8 @@ export interface CuratedRestaurant {
   googlePlaceId?: string;
   mapsVerifiedStatus?: string;
   mapsVerifiedAt?: string;
+  osmLat?: number;
+  osmLng?: number;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isSeeded: boolean;
@@ -80,6 +82,8 @@ export interface MergedRestaurant {
   googlePlaceId?: string;
   mapsVerifiedStatus?: string;
   mapsVerifiedAt?: string;
+  osmLat?: number;
+  osmLng?: number;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isCommunitySubmission?: boolean;

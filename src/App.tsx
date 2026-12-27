@@ -149,6 +149,8 @@ export default function App() {
       googlePlaceId: data.googlePlaceId ? String(data.googlePlaceId) : '',
       mapsVerifiedStatus: data.mapsVerifiedStatus ? String(data.mapsVerifiedStatus) : '',
       mapsVerifiedAt: data.mapsVerifiedAt ? String(data.mapsVerifiedAt) : '',
+      osmLat: typeof data.osmLat === 'number' ? data.osmLat : undefined,
+      osmLng: typeof data.osmLng === 'number' ? data.osmLng : undefined,
       sources: Array.isArray(data.sources) ? (data.sources as CuratedRestaurant['sources']) : [],
       sourceTypes: Array.isArray(data.sourceTypes)
         ? (data.sourceTypes as CuratedRestaurant['sourceTypes'])
@@ -716,6 +718,8 @@ export default function App() {
         googlePlaceId: c.googlePlaceId,
         mapsVerifiedStatus: c.mapsVerifiedStatus,
         mapsVerifiedAt: c.mapsVerifiedAt,
+        osmLat: c.osmLat,
+        osmLng: c.osmLng,
         sources: [...c.sources],
         sourceTypes: [...c.sourceTypes],
         isCommunitySubmission: !c.isSeeded,

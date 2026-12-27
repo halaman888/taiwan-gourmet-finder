@@ -7,9 +7,12 @@ import {
   InfoWindow,
   useMap,
 } from '@vis.gl/react-google-maps';
-import { ExternalLink, Star } from 'lucide-react';
+import { ExternalLink, Globe, MapPin, Star } from 'lucide-react';
 import type { MergedRestaurant } from '../types';
 import { getCityCenter } from '../data/taiwanRegions';
+import { LeafletOverviewMap } from './LeafletOverviewMap';
+
+type MapEngineMode = 'leaflet' | 'google';
 
 interface TaiwanFoodMapProps {
   restaurants: MergedRestaurant[];
@@ -73,6 +76,7 @@ export function TaiwanFoodMap({
 }: TaiwanFoodMapProps) {
   const apiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY || '';
   const mapId = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || 'DEMO_MAP_ID';
+  const [engineMode, setEngineMode] = useState<MapEngineMode>('leaflet');
   const [authError, setAuthError] = useState<string | null>(null);
   const [activePin, setActivePin] = useState<MergedRestaurant | null>(null);
 
@@ -86,38 +90,71 @@ export function TaiwanFoodMap({
     };
   }, []);
 
+  const osmMappedCount = restaurants.filter(
+    (r) => !r.isLiveDiscoveryOnly && typeof r.osmLat === 'number' && typeof r.osmLng === 'number'
+  ).length;
   const mappedItems = restaurants.filter((r) => Boolean(r.liveGoogle?.location));
   const defaultCenter = selectedCity
     ? getCityCenter(selectedCity)
     : { lat: 23.97565, lng: 120.9738819 };
   const defaultZoom = selectedCity ? 12 : 8;
 
-  if (!apiKey || authError) {
-    return (
-      <div className="map-alert" role="alert">
-        <strong>地圖載入異常</strong>
-        <p>{authError || '尚未設定 Google Maps 瀏覽器金鑰（VITE_GOOGLE_MAPS_API_KEY）。'}</p>
-      </div>
-    );
-  }
-
   return (
     <div className="map-shell">
-      <div className="map-toolbar">
-        <div className="map-legend">
-          <span className="legend-dot legend-crimson" /> 米其林
-          <span className="legend-dot legend-forest" /> 葉穎儒清單
-          <span className="legend-dot legend-amber" /> 500盤／500碗
-          <span className="legend-dot legend-slate" /> Google 探索
-        </div>
-        <span className="map-count">
-          已定位 {mappedItems.length} 間餐廳
-          {mappedItems.length === 0 ? '（點擊「即時查詢該區 Google 評分」或任一餐廳即可標記座標）' : ''}
-        </span>
+      <div className="map-engine-bar" role="tablist" aria-label="地圖模式切換">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={engineMode === 'leaflet'}
+          className={`map-engine-tab ${engineMode === 'leaflet' ? 'active' : ''}`}
+          onClick={() => setEngineMode('leaflet')}
+        >
+          <Globe size={14} />
+          <span>免費收錄總覽 (Leaflet)</span>
+          <span className="map-engine-count">{osmMappedCount}</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={engineMode === 'google'}
+          className={`map-engine-tab ${engineMode === 'google' ? 'active' : ''}`}
+          onClick={() => setEngineMode('google')}
+        >
+          <MapPin size={14} />
+          <span>Google 即時地圖</span>
+          <span className="map-engine-count">{mappedItems.length}</span>
+        </button>
       </div>
 
-      <APIProvider apiKey={apiKey} language="zh-TW" region="TW">
-        <div className="map-canvas">
+      {engineMode === 'leaflet' ? (
+        <LeafletOverviewMap
+          restaurants={restaurants}
+          selectedCity={selectedCity}
+          selectedKey={selectedKey}
+          onSelectRestaurant={onSelectRestaurant}
+        />
+      ) : !apiKey || authError ? (
+        <div className="map-alert" role="alert">
+          <strong>Google 地圖載入異常</strong>
+          <p>{authError || '尚未設定 Google Maps 瀏覽器金鑰（VITE_GOOGLE_MAPS_API_KEY）。'}</p>
+        </div>
+      ) : (
+        <>
+          <div className="map-toolbar">
+            <div className="map-legend">
+              <span className="legend-dot legend-crimson" /> 米其林
+              <span className="legend-dot legend-forest" /> 葉穎儒清單
+              <span className="legend-dot legend-amber" /> 500盤／500碗
+              <span className="legend-dot legend-slate" /> Google 探索
+            </div>
+            <span className="map-count">
+              已定位 {mappedItems.length} 間餐廳
+              {mappedItems.length === 0 ? '（點擊「即時查詢該區 Google 評分」或任一餐廳即可標記座標）' : ''}
+            </span>
+          </div>
+
+          <APIProvider apiKey={apiKey} language="zh-TW" region="TW">
+            <div className="map-canvas">
           <GoogleMap
             defaultCenter={defaultCenter}
             defaultZoom={defaultZoom}
@@ -202,6 +239,8 @@ export function TaiwanFoodMap({
           </GoogleMap>
         </div>
       </APIProvider>
+        </>
+      )}
     </div>
   );
 }
