@@ -11,6 +11,7 @@ type ThemeKey =
   | 'japanese'
   | 'french'
   | 'italian'
+  | 'asian_spice'
   | 'steak_bbq'
   | 'hotpot'
   | 'seafood'
@@ -54,6 +55,14 @@ const THEMES: Record<ThemeKey, ThemeConfig> = {
     accent: '#E2C088',
     stroke: '#FAF0E1',
     motif: 'italian',
+  },
+  asian_spice: {
+    label: '南洋',
+    bgFrom: '#4B2819',
+    bgTo: '#7D4226',
+    accent: '#E9C88B',
+    stroke: '#FDF3E3',
+    motif: 'asian_spice',
   },
   steak_bbq: {
     label: '炙烤',
@@ -133,14 +142,17 @@ function detectTheme(
   item: Pick<MergedRestaurant, 'name' | 'cuisine' | 'sourceTypes' | 'priceTier'>
 ): ThemeConfig {
   const text = `${item.cuisine || ''} ${item.name || ''}`;
-  if (/壽司|鮨|割烹|懷石|天婦羅|日本|日式|拉麵|燒鳥|居酒屋|鰻魚|丼|居酒屋|烏龍|蕎麥|居酒屋/i.test(text)) {
+  if (/壽司|鮨|割烹|懷石|天婦羅|日本|日式|拉麵|燒鳥|居酒屋|鰻魚|丼|烏龍|蕎麥/i.test(text)) {
     return THEMES.japanese;
   }
   if (/法式|法國|French|Bistro|餐酒|歐陸|當代料理/i.test(text)) {
     return THEMES.french;
   }
-  if (/義式|義大利|披薩|Pizza|Pasta|地中海|西班牙|土耳其/i.test(text)) {
+  if (/義式|義大利|披薩|Pizza|Pasta|地中海|西班牙|土耳其|葡萄牙|美式|西式|漢堡/i.test(text)) {
     return THEMES.italian;
+  }
+  if (/泰式|泰國|Thai|SUKHOTHAI|蘇可泰|越南|印尼|馬來|新加坡|肉骨茶|南洋|印度|韓式|韓國|韓食堂|咖哩/i.test(text)) {
+    return THEMES.asian_spice;
   }
   if (/牛排|Steak|燒肉|和牛|炭烤|鐵板燒|煙燻|烤肉|Grill/i.test(text)) {
     return THEMES.steak_bbq;
@@ -151,22 +163,33 @@ function detectTheme(
   if (/海鮮|海產|蟳|蟹|漁|魚丸|虱目魚|蚵|生魚片/i.test(text)) {
     return THEMES.seafood;
   }
-  if (/粵菜|港式|港點|川菜|湘菜|江浙|京菜|中菜|中式|點心|小籠包|私廚|北京烤鴨/i.test(text)) {
+  if (/粵菜|潮粵|港式|港點|茶餐廳|川菜|湘菜|江浙|京菜|中菜|中式|點心|小籠包|私廚|北京烤鴨|烤鴨|陝西|上海/i.test(text)) {
     return THEMES.chinese_cantonese;
   }
   if (/蔬食|素食|素/i.test(text)) {
     return THEMES.vegetarian;
   }
-  if (/甜點|甜品|咖啡|烘焙|麵包|冰|豆花|芋圓|麻糬|茶|蛋糕|派/i.test(text)) {
+  if (/甜點|甜品|咖啡|Café|Cafe|Coffee|烘焙|麵包|冰|豆花|芋圓|麻糬|茶館|茶樓|蛋糕|派/i.test(text)) {
     return THEMES.cafe_dessert;
   }
   if (/台菜|客家|酒家菜|熱炒|家常菜|台灣料理/i.test(text)) {
     return THEMES.taiwanese;
   }
-  if (/小吃|麵|飯|粥|肉圓|湯|刈包|黑輪|滷肉|肉燥|鵝肉|鴨肉|雞肉|豬腳|潤餅|臭豆腐/i.test(text)) {
+  // Only classify as street food when it matches real street/noodle terms (never matching "飯店" or upscale T3/T4 venues)
+  const textWithoutHotel = text.replace(/(大飯店|飯店|酒店)/g, '');
+  if (
+    item.priceTier <= 2 &&
+    /小吃|牛肉麵|陽春麵|意麵|切仔麵|乾麵|拉麵|麵線|麵店|麵攤|滷肉飯|肉燥飯|魯肉飯|鴨肉飯|雞肉飯|控肉飯|焢肉飯|排骨飯|燒肉飯|油飯|炒飯|便當|清粥|鹹粥|肉圓|牛肉湯|米粉湯|魚湯|湯圓|刈包|黑輪|鵝肉|鴨肉|豬腳|豬心|潤餅|臭豆腐|水煎包|香腸|雞排|鹽酥雞|紅燒肉|米糕|碗粿|水餃|鍋貼|包子|饅頭|蛋餅|蔥油餅|涼麵/i.test(
+      textWithoutHotel
+    )
+  ) {
     return THEMES.street_noodle;
   }
-  if (item.sourceTypes.includes('michelin_star') || item.priceTier >= 4) {
+  if (
+    item.sourceTypes.includes('michelin_star') ||
+    item.priceTier >= 3 ||
+    /大飯店|酒店|精緻料理|特色餐館|精選餐廳/.test(text)
+  ) {
     return THEMES.fine_dining;
   }
   return THEMES.taiwanese;
@@ -205,6 +228,16 @@ function renderMotif(motif: ThemeKey, stroke: string, accent: string) {
           <path d="M25.5 24.5h13" stroke={accent} />
           <line x1="32" y1="33.5" x2="32" y2="46" />
           <line x1="25" y1="46" x2="39" y2="46" stroke={accent} />
+        </g>
+      );
+    case 'asian_spice':
+      // Southeast Asian lotus / aromatic spice bowl
+      return (
+        <g stroke={stroke} strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M32 16c-3 4-4 8 0 12 4-4 3-8 0-12Z" stroke={accent} />
+          <path d="M24 21c-1 4 1.5 7 6 8M40 21c1 4-1.5 7-6 8" stroke={accent} strokeWidth="1.2" />
+          <path d="M16 32h32c0 7.5-6.5 13-16 13s-16-5.5-16-13Z" />
+          <line x1="23" y1="47.5" x2="41" y2="47.5" stroke={accent} />
         </g>
       );
     case 'steak_bbq':
