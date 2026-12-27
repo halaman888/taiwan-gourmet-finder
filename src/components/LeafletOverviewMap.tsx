@@ -145,13 +145,33 @@ export function LeafletOverviewMap({
       scrollWheelZoom: true,
     });
 
-    // CartoDB Voyager: crisp, warm Fine Dining-compatible open map tiles
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-      attribution:
-        '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO</a>',
-      subdomains: 'abcd',
-      maxZoom: 19,
-    }).addTo(map);
+    // Taiwan NLSC Official Electronic Map (free, no API key, 100% Traditional Chinese MRT & street labels)
+    const nlscLayer = L.tileLayer(
+      'https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}/{y}/{x}',
+      {
+        attribution:
+          '圖資：<a href="https://maps.nlsc.gov.tw/" target="_blank" rel="noopener noreferrer">內政部國土測繪中心</a> · 點位：&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>',
+        maxZoom: 19,
+        minZoom: 6,
+      }
+    );
+
+    let fallbackAttached = false;
+    let errorCount = 0;
+    nlscLayer.on('tileerror', () => {
+      errorCount += 1;
+      if (!fallbackAttached && errorCount >= 4) {
+        fallbackAttached = true;
+        map.removeLayer(nlscLayer);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
+          maxZoom: 19,
+        }).addTo(map);
+      }
+    });
+
+    nlscLayer.addTo(map);
 
     const group = L.layerGroup().addTo(map);
     mapRef.current = map;

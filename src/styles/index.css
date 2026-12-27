@@ -1350,6 +1350,10 @@ a.recommender-tag:hover {
   background: #EFEBE2;
 }
 
+.leaflet-canvas .leaflet-tile-pane {
+  filter: saturate(0.84) sepia(0.06) contrast(0.99);
+}
+
 .lf-pin-wrapper {
   background: transparent;
   border: none;
