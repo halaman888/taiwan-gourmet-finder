@@ -995,19 +995,48 @@ export default function App() {
   const activeAdvancedFilterCount =
     selectedSources.length + (selectedYear !== 'all' ? 1 : 0);
 
+  const handleGoHome = () => {
+    setSelectedCity('');
+    setSelectedDistrict('');
+    setIncludeUnspecifiedDistrict(false);
+    setSelectedPrices([]);
+    setSelectedSources([]);
+    setShowLiveDiscovery(true);
+    setSelectedYear('all');
+    setKeyword('');
+    setSortBy('rating_desc');
+    setViewMode('grid');
+    setShowBookmarksOnly(false);
+    setShowAdvancedFilters(false);
+    setDisplayLimit(36);
+    setSelectedDetailKey(null);
+    setIsSubmitModalOpen(false);
+    setIsRouletteOpen(false);
+    if (window.location.hash) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <div className="app-root">
       <header className="site-header">
         <div className="header-inner">
-          <div className="brand-block">
+          <button
+            type="button"
+            className="brand-block brand-home-btn"
+            onClick={handleGoHome}
+            aria-label="回到尋味台灣首頁"
+            title="回到首頁（重置篩選）"
+          >
             <div className="brand-mark">
               <BrandLogo />
             </div>
-            <div>
+            <div className="brand-text">
               <div className="brand-title">尋味台灣</div>
               <div className="brand-sub">TAIWAN GASTRONOMY GUIDE</div>
             </div>
-          </div>
+          </button>
 
           <div className="header-actions">
             <button

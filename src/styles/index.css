@@ -101,6 +101,35 @@ textarea {
   min-width: 0;
 }
 
+.brand-home-btn {
+  border: none;
+  background: transparent;
+  padding: 2px 6px 2px 2px;
+  margin: -2px -6px -2px -2px;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: opacity 0.18s ease;
+}
+
+.brand-home-btn:hover .brand-mark {
+  transform: translateY(-1px);
+  filter: drop-shadow(0 6px 14px rgba(24, 21, 19, 0.26));
+}
+
+.brand-home-btn:hover .brand-title {
+  color: var(--crimson);
+}
+
+.brand-home-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.brand-text {
+  min-width: 0;
+}
+
 .brand-mark {
   width: 44px;
   height: 44px;
