@@ -58,8 +58,16 @@ body {
 }
 
 ::selection {
-  background: rgba(122, 31, 43, 0.14);
-  color: var(--ink-primary);
+  background: #E8D5AE;
+  color: #1C1917;
+}
+
+.drawer-header ::selection,
+.site-footer ::selection,
+.roulette-modal ::selection,
+.map-engine-bar ::selection {
+  background: #D7BC84;
+  color: #181513;
 }
 
 a {
@@ -1645,6 +1653,13 @@ a.recommender-tag:hover {
   margin-bottom: 5px;
 }
 
+.drawer-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .drawer-title {
   margin: 0;
   font-family: var(--font-serif);
@@ -1653,6 +1668,34 @@ a.recommender-tag:hover {
   letter-spacing: 0.04em;
   line-height: 1.3;
   color: #fffdfa;
+}
+
+.drawer-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(215, 188, 132, 0.3);
+  background: rgba(255, 253, 250, 0.08);
+  color: #e6dbc9;
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  flex-shrink: 0;
+}
+
+.drawer-copy-btn:hover {
+  border-color: var(--gold-light);
+  color: var(--gold-light);
+  background: rgba(215, 188, 132, 0.16);
+}
+
+.drawer-copy-btn.copied {
+  border-color: #6EE7B7;
+  color: #A7F3D0;
+  background: rgba(16, 185, 129, 0.18);
 }
 
 .drawer-header-actions {

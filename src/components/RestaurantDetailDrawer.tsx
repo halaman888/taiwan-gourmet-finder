@@ -3,8 +3,10 @@ import {
   AlertCircle,
   Award,
   Bookmark,
+  Check,
   ChevronDown,
   Clock,
+  Copy,
   ExternalLink,
   Globe,
   Info,
@@ -67,6 +69,7 @@ export function RestaurantDetailDrawer({
   const [showHours, setShowHours] = useState(false);
   const [showUserReviews, setShowUserReviews] = useState(false);
   const [fetchedTimeLabel, setFetchedTimeLabel] = useState<string | null>(null);
+  const [copiedName, setCopiedName] = useState(false);
 
   useEffect(() => {
     if (!restaurant) return;
@@ -75,6 +78,7 @@ export function RestaurantDetailDrawer({
     setShowHours(false);
     setShowUserReviews(false);
     setFetchedTimeLabel(null);
+    setCopiedName(false);
   }, [restaurant?.key]);
 
   if (!restaurant) return null;
@@ -82,6 +86,28 @@ export function RestaurantDetailDrawer({
   const live = restaurant.liveGoogle;
   const effectiveTier = live?.priceTier || restaurant.priceTier;
   const priceDisplay = live?.priceRangeText || restaurant.estimatedPriceRange;
+
+  const handleCopyName = async () => {
+    try {
+      await navigator.clipboard.writeText(restaurant.name);
+      setCopiedName(true);
+      window.setTimeout(() => setCopiedName(false), 1800);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = restaurant.name;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        setCopiedName(true);
+        window.setTimeout(() => setCopiedName(false), 1800);
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+  };
 
   const handleFetchLiveDetails = async (forceRetry = false) => {
     setError(null);
@@ -123,9 +149,21 @@ export function RestaurantDetailDrawer({
                 {restaurant.city}
                 {restaurant.district ? ` · ${restaurant.district}` : ''} · {restaurant.cuisine}
               </div>
-              <h2 id="drawer-restaurant-title" className="drawer-title">
-                {restaurant.name}
-              </h2>
+              <div className="drawer-title-row">
+                <h2 id="drawer-restaurant-title" className="drawer-title">
+                  {restaurant.name}
+                </h2>
+                <button
+                  type="button"
+                  className={`drawer-copy-btn ${copiedName ? 'copied' : ''}`}
+                  onClick={handleCopyName}
+                  title="一鍵複製餐廳名稱"
+                  aria-label="複製餐廳名稱"
+                >
+                  {copiedName ? <Check size={13} /> : <Copy size={13} />}
+                  <span>{copiedName ? '已複製' : '複製'}</span>
+                </button>
+              </div>
             </div>
           </div>
 
