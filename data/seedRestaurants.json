@@ -16,10 +16,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "蟬聯《臺灣米其林指南 2026》三星肯定，以精湛粵菜火候與經典點心著稱。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（5盤）",
+        "year": "2025–2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（6盤）。"
       }
     ],
     "sourceTypes": [
-      "michelin_star"
+      "michelin_star",
+      "500_dishes"
     ],
     "googlePlaceId": "ChIJr4YudW2pQjQR6s2rQHF7d5A",
     "mapsVerifiedStatus": "OPERATIONAL",
@@ -4541,6 +4550,14 @@
         "year": "2026",
         "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
         "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（4盤）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2025》第五屆得獎名單",
+        "badge": "500盤（7盤）",
+        "year": "2025",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
+        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（7盤）。"
       }
     ],
     "sourceTypes": [
@@ -4570,10 +4587,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "《臺灣米其林指南 2026》一星餐廳。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
       }
     ],
     "sourceTypes": [
-      "michelin_star"
+      "michelin_star",
+      "500_dishes"
     ]
   },
   {
@@ -6116,7 +6142,7 @@
     "id": "tw-robin-s-lbmfi7-83",
     "name": "Robin's 鐵板燒",
     "city": "台北市",
-    "district": "",
+    "district": "中山區",
     "cuisine": "頂級鐵板燒",
     "priceTier": 4,
     "estimatedPriceRange": "約 NT$3,000 以上",
@@ -6591,10 +6617,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "入選《臺灣米其林指南 2026》推薦餐廳名單。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
       }
     ],
     "sourceTypes": [
-      "michelin_selected"
+      "michelin_selected",
+      "500_dishes"
     ]
   },
   {
@@ -6643,10 +6678,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "入選《臺灣米其林指南 2026》推薦餐廳名單。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
       }
     ],
     "sourceTypes": [
-      "michelin_selected"
+      "michelin_selected",
+      "500_dishes"
     ],
     "osmLat": 25.0448,
     "osmLng": 121.52218
@@ -61057,32 +61101,6 @@
     "osmLng": 119.95526
   },
   {
-    "id": "dishes2025-765-台北喜來登大飯店-請客樓",
-    "name": "台北喜來登大飯店 請客樓",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 4,
-    "estimatedPriceRange": "約 NT$2,000–5,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2025》第五屆得獎名單",
-        "badge": "500盤（7盤）",
-        "year": "2025",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（7盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-766-牡丹-極上-天",
     "name": "牡丹．極上 天ぷら",
     "city": "台北市",
@@ -61109,37 +61127,11 @@
     ]
   },
   {
-    "id": "dishes2025-768-頤宮中餐廳",
-    "name": "頤宮中餐廳",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 4,
-    "estimatedPriceRange": "約 NT$2,000–5,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（5盤）",
-        "year": "2025–2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（6盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2025-769-鄒記食舖",
     "name": "鄒記食舖",
     "city": "台北市",
     "district": "松山區",
-    "cuisine": "精緻料理／名店",
+    "cuisine": "中式私廚料理",
     "priceTier": 4,
     "estimatedPriceRange": "約 NT$2,000–5,000",
     "signatureDish": "",
@@ -61154,6 +61146,14 @@
         "year": "2025",
         "proofUrl": "https://500times.udn.com/wtimes/story/122412/9007797",
         "reason": "入選《500盤 2025》第五屆台灣在地觀點美食評鑑（6盤）。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（3盤）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（3盤）。"
       }
     ],
     "sourceTypes": [
@@ -61190,10 +61190,10 @@
     "id": "dishes2025-771-國賓中餐廳",
     "name": "國賓中餐廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中山區",
+    "cuisine": "川粵料理",
     "priceTier": 4,
-    "estimatedPriceRange": "約 NT$2,000–5,000",
+    "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -61854,12 +61854,12 @@
   },
   {
     "id": "dishes2025-801-台北喜來登大飯店-sukhothai-泰式餐廳",
-    "name": "台北喜來登大飯店 SUKHOTHAI 泰式餐廳",
+    "name": "台北喜來登大飯店 蘇可泰 SUKHOTHAI 泰式餐廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中正區",
+    "cuisine": "精緻泰式料理",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "estimatedPriceRange": "約 NT$1,000–2,000",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -63602,10 +63602,10 @@
     "id": "dishes2025-878-兄弟飯店-蘭花廳",
     "name": "兄弟飯店 蘭花廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "松山區",
+    "cuisine": "台菜料理",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "estimatedPriceRange": "約 NT$800–1,500",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -63680,10 +63680,10 @@
     "id": "dishes2025-881-台北美福大飯店-潮粵坊港潮餐廳",
     "name": "台北美福大飯店 潮粵坊港潮餐廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中山區",
+    "cuisine": "潮粵料理",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "estimatedPriceRange": "約 NT$1,200–2,000",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -63706,10 +63706,10 @@
     "id": "dishes2025-882-台北喜來登大飯店-比薩屋",
     "name": "台北喜來登大飯店 比薩屋",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中正區",
+    "cuisine": "義式料理／披薩",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "estimatedPriceRange": "約 NT$800–1,500",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -63732,10 +63732,10 @@
     "id": "dishes2025-883-台北晶華酒店-上庭酒廊",
     "name": "台北晶華酒店 上庭酒廊",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中山區",
+    "cuisine": "西式餐酒／早午餐",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "estimatedPriceRange": "約 NT$1,000–1,800",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -63758,10 +63758,10 @@
     "id": "dishes2025-884-台北晶華酒店-robin-s-牛排屋",
     "name": "台北晶華酒店 ROBIN'S 牛排屋",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "district": "中山區",
+    "cuisine": "頂級牛排館",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,500 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -65010,10 +65010,10 @@
     "id": "dishes2025-932-漢來名人坊-台北世貿店",
     "name": "漢來名人坊（台北世貿店）",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
+    "district": "信義區",
+    "cuisine": "精緻粵菜",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -66984,8 +66984,8 @@
     "id": "dishes2025-1008-花蓮潔西艾美酒店-至寶軒",
     "name": "花蓮潔西艾美酒店 至寶軒",
     "city": "花蓮縣",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "花蓮市",
+    "cuisine": "精緻中菜",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–2,200",
     "signatureDish": "",
@@ -67483,32 +67483,6 @@
     ]
   },
   {
-    "id": "dishes2026-1030-鄒記食鋪",
-    "name": "鄒記食鋪",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 4,
-    "estimatedPriceRange": "約 NT$2,000–4,800",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（3盤）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（3盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2026-1031-拾捌粵",
     "name": "拾捌粵",
     "city": "台北市",
@@ -67538,10 +67512,10 @@
     "id": "dishes2026-1032-漢來名人坊",
     "name": "漢來名人坊",
     "city": "高雄市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "前金區",
+    "cuisine": "精緻粵菜",
     "priceTier": 4,
-    "estimatedPriceRange": "約 NT$2,000–4,800",
+    "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -67745,65 +67719,13 @@
     ]
   },
   {
-    "id": "dishes2026-1041-台北亞都麗緻大飯店天香樓",
-    "name": "台北亞都麗緻大飯店天香樓",
-    "city": "台北市",
-    "district": "中山區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$1,000–2,500",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
     "id": "dishes2026-1042-台北喜來登大飯店安東廳",
     "name": "台北喜來登大飯店安東廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$1,000–2,500",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1043-台北喜來登大飯店辰園",
-    "name": "台北喜來登大飯店辰園",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$1,000–2,500",
+    "district": "中正區",
+    "cuisine": "頂級牛排館",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,500 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -68040,8 +67962,8 @@
     "id": "dishes2026-1052-煙波大飯店新竹湖濱館滿月樓",
     "name": "煙波大飯店新竹湖濱館滿月樓",
     "city": "新竹市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "東區",
+    "cuisine": "精緻中菜",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$1,000–2,500",
     "signatureDish": "",
@@ -69207,10 +69129,10 @@
     "id": "dishes2026-1100-台北w飯店-紫艷中餐廳",
     "name": "台北W飯店 紫艷中餐廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
+    "district": "信義區",
+    "cuisine": "精緻粵菜",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -69233,10 +69155,10 @@
     "id": "dishes2026-1101-台北喜來登大飯店-桃山",
     "name": "台北喜來登大飯店 桃山",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
+    "district": "中正區",
+    "cuisine": "日本料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,000 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -69259,36 +69181,10 @@
     "id": "dishes2026-1102-台北晶華酒店-蘭亭",
     "name": "台北晶華酒店 蘭亭",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中山區",
+    "cuisine": "精緻中菜",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "入選《500盤 2026》第六屆台灣在地觀點美食評鑑。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
-  },
-  {
-    "id": "dishes2026-1103-台北萬豪酒店-天婦羅-杉村",
-    "name": "台北萬豪酒店 天婦羅 杉村",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
+    "estimatedPriceRange": "約 NT$1,200–2,000",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -69934,10 +69830,10 @@
     "id": "dishes2026-1131-圓山大飯店-金龍餐廳",
     "name": "圓山大飯店 金龍餐廳",
     "city": "台北市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "中山區",
+    "cuisine": "精緻粵菜",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
+    "estimatedPriceRange": "約 NT$1,200–2,000",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
@@ -71376,8 +71272,8 @@
     "id": "dishes2026-1187-漢來蔬食-高雄佛館店",
     "name": "漢來蔬食 高雄佛館店",
     "city": "高雄市",
-    "district": "",
-    "cuisine": "精緻料理／名店",
+    "district": "大樹區",
+    "cuisine": "精緻蔬食",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–650",
     "signatureDish": "",
@@ -71508,10 +71404,10 @@
     "id": "dishes2026-1192-凱渡廣場酒店-archi-藝廚",
     "name": "凱渡廣場酒店 Archi 藝廚",
     "city": "宜蘭縣",
-    "district": "",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,000",
+    "district": "頭城鎮",
+    "cuisine": "義式當代料理",
+    "priceTier": 4,
+    "estimatedPriceRange": "約 NT$2,500 以上",
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
