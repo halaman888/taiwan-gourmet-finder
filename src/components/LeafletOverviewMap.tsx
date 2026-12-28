@@ -237,17 +237,31 @@ export function LeafletOverviewMap({
     }
   }, [osmItems, selectedCity, selectedKey]);
 
+  const totalCurated = restaurants.filter((r) => !r.isLiveDiscoveryOnly).length;
+
   return (
     <div className="leaflet-map-wrapper">
       <div className="map-toolbar">
         <div className="map-legend">
-          <span className="legend-dot legend-crimson" /> 米其林星級
-          <span className="legend-dot legend-terracotta" /> 必比登／入選
-          <span className="legend-dot legend-forest" /> 葉穎儒清單
-          <span className="legend-dot legend-amber" /> 500盤／500碗
+          <span className="legend-item">
+            <span className="legend-dot legend-crimson" />
+            米其林星級
+          </span>
+          <span className="legend-item">
+            <span className="legend-dot legend-terracotta" />
+            必比登／入選
+          </span>
+          <span className="legend-item">
+            <span className="legend-dot legend-forest" />
+            葉穎儒清單
+          </span>
+          <span className="legend-item">
+            <span className="legend-dot legend-amber" />
+            500盤／500碗
+          </span>
         </div>
         <span className="map-count">
-          免費開放地圖已標記 <strong>{osmItems.length}</strong> / {restaurants.filter((r) => !r.isLiveDiscoveryOnly).length} 間收錄名店（0 Google API 額度；點擊圖釘可開啟詳情查即時星等）
+          已標記 <strong>{osmItems.length.toLocaleString()}</strong> / {totalCurated.toLocaleString()} 間名店・點擊圖釘查看詳情與星等
         </span>
       </div>
       <div ref={containerRef} className="map-canvas leaflet-canvas" />
