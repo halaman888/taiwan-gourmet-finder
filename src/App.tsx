@@ -152,6 +152,7 @@ export default function App() {
       osmLat: typeof data.osmLat === 'number' ? data.osmLat : undefined,
       osmLng: typeof data.osmLng === 'number' ? data.osmLng : undefined,
       imageUrl: data.imageUrl ? String(data.imageUrl) : '',
+      address: data.address ? String(data.address) : '',
       sources: Array.isArray(data.sources) ? (data.sources as CuratedRestaurant['sources']) : [],
       sourceTypes: Array.isArray(data.sourceTypes)
         ? (data.sourceTypes as CuratedRestaurant['sourceTypes'])
@@ -722,6 +723,7 @@ export default function App() {
         osmLat: c.osmLat,
         osmLng: c.osmLng,
         imageUrl: c.imageUrl,
+        address: c.address,
         sources: [...c.sources],
         sourceTypes: [...c.sourceTypes],
         isCommunitySubmission: !c.isSeeded,

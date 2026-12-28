@@ -70,6 +70,7 @@ export function RestaurantDetailDrawer({
   const [showUserReviews, setShowUserReviews] = useState(false);
   const [fetchedTimeLabel, setFetchedTimeLabel] = useState<string | null>(null);
   const [copiedName, setCopiedName] = useState(false);
+  const [copiedAddress, setCopiedAddress] = useState(false);
 
   useEffect(() => {
     if (!restaurant) return;
@@ -79,6 +80,7 @@ export function RestaurantDetailDrawer({
     setShowUserReviews(false);
     setFetchedTimeLabel(null);
     setCopiedName(false);
+    setCopiedAddress(false);
   }, [restaurant?.key]);
 
   if (!restaurant) return null;
@@ -86,27 +88,41 @@ export function RestaurantDetailDrawer({
   const live = restaurant.liveGoogle;
   const effectiveTier = live?.priceTier || restaurant.priceTier;
   const priceDisplay = live?.priceRangeText || restaurant.estimatedPriceRange;
+  const effectiveAddress = live?.formattedAddress || restaurant.address || '';
 
-  const handleCopyName = async () => {
+  const copyToClipboard = async (text: string, onSuccess: () => void) => {
     try {
-      await navigator.clipboard.writeText(restaurant.name);
-      setCopiedName(true);
-      window.setTimeout(() => setCopiedName(false), 1800);
+      await navigator.clipboard.writeText(text);
+      onSuccess();
     } catch {
       const ta = document.createElement('textarea');
-      ta.value = restaurant.name;
+      ta.value = text;
       ta.style.position = 'fixed';
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
       try {
         document.execCommand('copy');
-        setCopiedName(true);
-        window.setTimeout(() => setCopiedName(false), 1800);
+        onSuccess();
       } finally {
         document.body.removeChild(ta);
       }
     }
+  };
+
+  const handleCopyName = () => {
+    void copyToClipboard(restaurant.name, () => {
+      setCopiedName(true);
+      window.setTimeout(() => setCopiedName(false), 1800);
+    });
+  };
+
+  const handleCopyAddress = () => {
+    if (!effectiveAddress) return;
+    void copyToClipboard(effectiveAddress, () => {
+      setCopiedAddress(true);
+      window.setTimeout(() => setCopiedAddress(false), 2000);
+    });
   };
 
   const handleFetchLiveDetails = async (forceRetry = false) => {
@@ -287,12 +303,26 @@ export function RestaurantDetailDrawer({
             )}
 
             <div className="drawer-info-list">
-              {live?.formattedAddress && (
-                <div className="info-row">
-                  <MapPin size={15} />
-                  <span>{live.formattedAddress}</span>
+              {effectiveAddress ? (
+                <div className="drawer-address-card">
+                  <div className="drawer-address-head">
+                    <span className="drawer-address-label">
+                      <MapPin size={14} />
+                      餐廳地址
+                    </span>
+                    <button
+                      type="button"
+                      className={`address-copy-pill ${copiedAddress ? 'copied' : ''}`}
+                      onClick={handleCopyAddress}
+                      title="複製餐廳地址"
+                    >
+                      {copiedAddress ? <Check size={12} /> : <Copy size={12} />}
+                      <span>{copiedAddress ? '已複製' : '複製地址'}</span>
+                    </button>
+                  </div>
+                  <p className="drawer-address-text">{effectiveAddress}</p>
                 </div>
-              )}
+              ) : null}
               {live?.nationalPhoneNumber && (
                 <div className="info-row">
                   <Phone size={15} />

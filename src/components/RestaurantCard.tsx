@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import {
   Bookmark,
+  Check,
   ChevronDown,
   ChevronRight,
+  Copy,
   ExternalLink,
   Loader2,
   MapPin,
@@ -62,6 +64,7 @@ export function RestaurantCard({
   onDeleteReview,
 }: RestaurantCardProps) {
   const [showComments, setShowComments] = useState(false);
+  const [copiedAddr, setCopiedAddr] = useState(false);
   const effectivePriceTier = item.liveGoogle?.priceTier || item.priceTier;
   const isUnverifiedPrice =
     !item.liveGoogle?.priceTier &&
@@ -69,6 +72,31 @@ export function RestaurantCard({
     item.estimatedPriceRange === '均消依現場／Google 為準';
   const priceSymbol = '$'.repeat(effectivePriceTier);
   const priceDisplay = item.liveGoogle?.priceRangeText || item.estimatedPriceRange;
+  const effectiveAddress = item.liveGoogle?.formattedAddress || item.address || '';
+
+  const handleCopyCardAddress = async (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (!effectiveAddress) return;
+    try {
+      await navigator.clipboard.writeText(effectiveAddress);
+      setCopiedAddr(true);
+      window.setTimeout(() => setCopiedAddr(false), 1800);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = effectiveAddress;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        setCopiedAddr(true);
+        window.setTimeout(() => setCopiedAddr(false), 1800);
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+  };
 
   return (
     <article className="restaurant-card card-compact">
@@ -181,6 +209,26 @@ export function RestaurantCard({
         <p className="card-signature-compact" title={item.signatureDish}>
           {item.signatureDish}
         </p>
+      )}
+
+      {/* Compact One-Click Copyable Address Row */}
+      {effectiveAddress && (
+        <div className="card-address-row">
+          <MapPin size={12} className="card-address-icon" />
+          <span className="card-address-text" title={effectiveAddress}>
+            {effectiveAddress}
+          </span>
+          <button
+            type="button"
+            className={`card-address-copy-btn ${copiedAddr ? 'copied' : ''}`}
+            onClick={handleCopyCardAddress}
+            title="複製地址"
+            aria-label={`複製 ${item.name} 地址`}
+          >
+            {copiedAddr ? <Check size={11} /> : <Copy size={11} />}
+            <span>{copiedAddr ? '已複製' : '複製地址'}</span>
+          </button>
+        </div>
       )}
 
       {/* Compact Footer: Live Google Rating + Collapsible User Comments + Detail Action */}

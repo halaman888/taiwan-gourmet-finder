@@ -31,6 +31,7 @@ export interface CuratedRestaurant {
   osmLat?: number;
   osmLng?: number;
   imageUrl?: string;
+  address?: string;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isSeeded: boolean;
@@ -86,6 +87,7 @@ export interface MergedRestaurant {
   osmLat?: number;
   osmLng?: number;
   imageUrl?: string;
+  address?: string;
   sources: RecommendationSource[];
   sourceTypes: SourceType[];
   isCommunitySubmission?: boolean;
