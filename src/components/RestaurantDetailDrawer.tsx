@@ -71,6 +71,14 @@ export function RestaurantDetailDrawer({
   const [fetchedTimeLabel, setFetchedTimeLabel] = useState<string | null>(null);
   const [copiedName, setCopiedName] = useState(false);
   const [copiedAddress, setCopiedAddress] = useState(false);
+  const [failedPhotoNames, setFailedPhotoNames] = useState<Record<string, boolean>>({});
+  const [staticHeroFailed, setStaticHeroFailed] = useState(false);
+  const [lightboxPhoto, setLightboxPhoto] = useState<{
+    src: string;
+    caption: string;
+    authorName?: string;
+    authorUri?: string;
+  } | null>(null);
 
   useEffect(() => {
     if (!restaurant) return;
@@ -81,6 +89,9 @@ export function RestaurantDetailDrawer({
     setFetchedTimeLabel(null);
     setCopiedName(false);
     setCopiedAddress(false);
+    setFailedPhotoNames({});
+    setStaticHeroFailed(false);
+    setLightboxPhoto(null);
   }, [restaurant?.key]);
 
   if (!restaurant) return null;
@@ -199,6 +210,97 @@ export function RestaurantDetailDrawer({
         </div>
 
         <div className="drawer-body">
+          {/* Live Google Real Photos Gallery (on-demand, never stored) OR Verified Static Public Cover Photo */}
+          {(() => {
+            const livePhotos = (live?.photos || []).filter((ph) => !failedPhotoNames[ph.name]);
+            if (livePhotos.length > 0) {
+              return (
+                <section className="drawer-photo-gallery" aria-label="Google 實拍照片">
+                  <div className="drawer-photo-header">
+                    <span className="drawer-photo-title">Google 即時環境與料理實拍</span>
+                    <span className="drawer-photo-count">{livePhotos.length} 張實拍</span>
+                  </div>
+                  <div className="drawer-photo-strip">
+                    {livePhotos.map((ph, idx) => {
+                      const src = `/api/places/photo?name=${encodeURIComponent(ph.name)}&w=800`;
+                      return (
+                        <figure key={ph.name} className="drawer-photo-card">
+                          <button
+                            type="button"
+                            className="drawer-photo-btn"
+                            onClick={() =>
+                              setLightboxPhoto({
+                                src,
+                                caption: `${restaurant.name}（Google 實拍 #${idx + 1}）`,
+                                authorName: ph.authorName,
+                                authorUri: ph.authorUri,
+                              })
+                            }
+                            aria-label={`放大查看 ${restaurant.name} 第 ${idx + 1} 張照片`}
+                          >
+                            <img
+                              src={src}
+                              alt={`${restaurant.name} 實拍照片 ${idx + 1}`}
+                              loading="lazy"
+                              decoding="async"
+                              onError={() =>
+                                setFailedPhotoNames((prev) => ({ ...prev, [ph.name]: true }))
+                              }
+                            />
+                          </button>
+                          {ph.authorName && (
+                            <figcaption className="drawer-photo-credit">
+                              {ph.authorUri ? (
+                                <a
+                                  href={ph.authorUri}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                >
+                                  攝影：{ph.authorName}
+                                </a>
+                              ) : (
+                                <span>攝影：{ph.authorName}</span>
+                              )}
+                            </figcaption>
+                          )}
+                        </figure>
+                      );
+                    })}
+                  </div>
+                </section>
+              );
+            }
+            if (restaurant.imageUrl && !staticHeroFailed) {
+              return (
+                <section className="drawer-photo-gallery" aria-label="餐廳實景封面">
+                  <div className="drawer-hero-photo">
+                    <button
+                      type="button"
+                      className="drawer-photo-btn"
+                      onClick={() =>
+                        setLightboxPhoto({
+                          src: restaurant.imageUrl!,
+                          caption: `${restaurant.name}（官方／開放資料實景照）`,
+                        })
+                      }
+                      aria-label={`放大查看 ${restaurant.name} 實景照`}
+                    >
+                      <img
+                        src={restaurant.imageUrl}
+                        alt={restaurant.name}
+                        loading="lazy"
+                        decoding="async"
+                        onError={() => setStaticHeroFailed(true)}
+                      />
+                    </button>
+                    <span className="drawer-hero-badge">官方／開放實景照</span>
+                  </div>
+                </section>
+              );
+            }
+            return null;
+          })()}
+
           {/* Soft Info / Error Banner */}
           {error && (
             <div className="inline-alert inline-alert-info" role="status">
@@ -371,7 +473,7 @@ export function RestaurantDetailDrawer({
                     </>
                   ) : (
                     <>
-                      <RefreshCw size={14} /> 查詢即時星等・電話・營業時間
+                      <RefreshCw size={14} /> 查詢即時星等・照片・營業時間
                     </>
                   )}
                 </button>
@@ -533,6 +635,49 @@ export function RestaurantDetailDrawer({
           )}
         </div>
       </aside>
+
+      {lightboxPhoto && (
+        <div
+          className="photo-lightbox-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={lightboxPhoto.caption}
+          onClick={(e) => {
+            e.stopPropagation();
+            setLightboxPhoto(null);
+          }}
+        >
+          <div className="photo-lightbox-inner" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="photo-lightbox-close"
+              onClick={() => setLightboxPhoto(null)}
+              aria-label="關閉照片預覽"
+            >
+              <X size={20} />
+            </button>
+            <img src={lightboxPhoto.src} alt={lightboxPhoto.caption} className="photo-lightbox-img" />
+            <div className="photo-lightbox-caption">
+              <span>{lightboxPhoto.caption}</span>
+              {lightboxPhoto.authorName && (
+                <span>
+                  {lightboxPhoto.authorUri ? (
+                    <a
+                      href={lightboxPhoto.authorUri}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      攝影：{lightboxPhoto.authorName}
+                    </a>
+                  ) : (
+                    `攝影：${lightboxPhoto.authorName}`
+                  )}
+                </span>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

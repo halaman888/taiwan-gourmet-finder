@@ -23,6 +23,7 @@ const DETAILS_FIELD_MASK = [
   'regularOpeningHours.weekdayDescriptions',
   'editorialSummary',
   'reviews',
+  'photos',
 ].join(',');
 
 export async function onRequestPost({ request, env }) {
@@ -82,6 +83,7 @@ export async function onRequestPost({ request, env }) {
       'places.regularOpeningHours.weekdayDescriptions',
       'places.editorialSummary',
       'places.reviews',
+      'places.photos',
     ].join(','),
     body: {
       textQuery: query,

@@ -229,6 +229,22 @@ function mapPlacePayload(p, includeDetails = false) {
       : undefined,
     editorialSummary: p.editorialSummary?.text || undefined,
     reviews,
+    photos: Array.isArray(p.photos)
+      ? p.photos
+          .filter(
+            (ph) =>
+              typeof ph?.name === 'string' &&
+              /^places\/[A-Za-z0-9_-]{1,256}\/photos\/[A-Za-z0-9_-]{1,512}$/.test(ph.name)
+          )
+          .slice(0, 4)
+          .map((ph) => ({
+            name: ph.name,
+            widthPx: typeof ph.widthPx === 'number' ? ph.widthPx : undefined,
+            heightPx: typeof ph.heightPx === 'number' ? ph.heightPx : undefined,
+            authorName: ph.authorAttributions?.[0]?.displayName || undefined,
+            authorUri: ph.authorAttributions?.[0]?.uri || undefined,
+          }))
+      : undefined,
     loadedDetails: includeDetails,
   };
 }
@@ -396,6 +412,7 @@ app.post('/api/places/enrich', async (req, res) => {
         'regularOpeningHours.weekdayDescriptions',
         'editorialSummary',
         'reviews',
+        'photos',
       ].join(','),
     });
 
@@ -434,6 +451,7 @@ app.post('/api/places/enrich', async (req, res) => {
       'places.regularOpeningHours.weekdayDescriptions',
       'places.editorialSummary',
       'places.reviews',
+      'places.photos',
     ].join(','),
     body: {
       textQuery: query,
@@ -455,6 +473,42 @@ app.post('/api/places/enrich', async (req, res) => {
     setCached(`details:${mapped.placeId}`, mapped);
   }
   return res.status(200).json({ place: mapped, cached: false });
+});
+
+app.get('/api/places/photo', async (req, res) => {
+  const apiKey = process.env.GOOGLE_MAPS_API_KEY;
+  if (!apiKey) {
+    return res.status(503).json({ error: '伺服器尚未設定 Google Places API 金鑰。' });
+  }
+  const rawName = typeof req.query?.name === 'string' ? req.query.name.trim() : '';
+  if (!/^places\/[A-Za-z0-9_-]{1,256}\/photos\/[A-Za-z0-9_-]{1,512}$/.test(rawName)) {
+    return res.status(400).json({ error: '無效的 Google Photo 參考路徑。' });
+  }
+  const requestedW = Number(req.query?.w || 800);
+  const maxWidthPx = Number.isFinite(requestedW)
+    ? Math.max(320, Math.min(1000, Math.round(requestedW)))
+    : 800;
+
+  try {
+    const resp = await fetch(
+      `https://places.googleapis.com/v1/${rawName}/media?maxWidthPx=${maxWidthPx}`,
+      {
+        method: 'GET',
+        headers: { 'X-Goog-Api-Key': apiKey },
+        redirect: 'follow',
+      }
+    );
+    if (!resp.ok) {
+      return res.status(resp.status).json({ error: '目前無法載入該張 Google 實拍照片。' });
+    }
+    const contentType = resp.headers.get('content-type') || 'image/jpeg';
+    const buf = Buffer.from(await resp.arrayBuffer());
+    res.setHeader('Content-Type', contentType);
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    return res.status(200).send(buf);
+  } catch {
+    return res.status(502).json({ error: '連線 Google 照片服務失敗。' });
+  }
 });
 
 app.get('/api/places/:placeId', async (req, res) => {
@@ -491,6 +545,7 @@ app.get('/api/places/:placeId', async (req, res) => {
       'regularOpeningHours.weekdayDescriptions',
       'editorialSummary',
       'reviews',
+      'photos',
     ].join(','),
   });
 

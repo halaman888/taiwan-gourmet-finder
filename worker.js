@@ -2,6 +2,7 @@ import { onRequestGet as handleHealth } from './functions/api/health.js';
 import { onRequestGet as handleMoodContext } from './functions/api/mood-context.js';
 import { onRequestPost as handleDiscover } from './functions/api/places/discover.js';
 import { onRequestPost as handleEnrich } from './functions/api/places/enrich.js';
+import { onRequestGet as handlePlacePhoto } from './functions/api/places/photo.js';
 import { onRequestGet as handlePlaceDetails } from './functions/api/places/[placeId].js';
 import { jsonResponse } from './functions/_lib/places.js';
 
@@ -21,6 +22,9 @@ export default {
     }
     if (pathname === '/api/places/enrich' && request.method === 'POST') {
       return handleEnrich({ request, env });
+    }
+    if (pathname === '/api/places/photo' && request.method === 'GET') {
+      return handlePlacePhoto({ request, env });
     }
     if (pathname.startsWith('/api/places/') && request.method === 'GET') {
       const placeId = decodeURIComponent(pathname.slice('/api/places/'.length));

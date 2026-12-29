@@ -1,4 +1,5 @@
 export const PLACE_ID_RE = /^[A-Za-z0-9_-]{1,256}$/;
+export const PHOTO_NAME_RE = /^places\/[A-Za-z0-9_-]{1,256}\/photos\/[A-Za-z0-9_-]{1,512}$/;
 
 export const ALLOWED_PRICE_LEVELS = new Set([
   'PRICE_LEVEL_INEXPENSIVE',
@@ -99,6 +100,18 @@ export function mapPlacePayload(p, includeDetails = false) {
       : undefined,
     editorialSummary: p.editorialSummary?.text || undefined,
     reviews,
+    photos: Array.isArray(p.photos)
+      ? p.photos
+          .filter((ph) => typeof ph?.name === 'string' && PHOTO_NAME_RE.test(ph.name))
+          .slice(0, 4)
+          .map((ph) => ({
+            name: ph.name,
+            widthPx: typeof ph.widthPx === 'number' ? ph.widthPx : undefined,
+            heightPx: typeof ph.heightPx === 'number' ? ph.heightPx : undefined,
+            authorName: ph.authorAttributions?.[0]?.displayName || undefined,
+            authorUri: ph.authorAttributions?.[0]?.uri || undefined,
+          }))
+      : undefined,
     loadedDetails: includeDetails,
   };
 }

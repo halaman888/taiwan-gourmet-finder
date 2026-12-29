@@ -49,6 +49,14 @@ export interface GoogleReview {
   publishTime?: string;
 }
 
+export interface GooglePlacePhoto {
+  name: string;
+  widthPx?: number;
+  heightPx?: number;
+  authorName?: string;
+  authorUri?: string;
+}
+
 export interface LiveGooglePlaceData {
   placeId: string;
   displayName: string;
@@ -68,6 +76,7 @@ export interface LiveGooglePlaceData {
   weekdayDescriptions?: string[];
   editorialSummary?: string;
   reviews?: GoogleReview[];
+  photos?: GooglePlacePhoto[];
   loadedDetails?: boolean;
 }
 

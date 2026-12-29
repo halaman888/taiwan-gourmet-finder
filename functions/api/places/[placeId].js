@@ -36,6 +36,7 @@ export async function onRequestGet({ params, env }) {
       'regularOpeningHours.weekdayDescriptions',
       'editorialSummary',
       'reviews',
+      'photos',
     ].join(','),
   });
 

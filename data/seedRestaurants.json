@@ -78,7 +78,8 @@
     "mapsVerifiedAt": "2026-12-28",
     "osmLat": 25.08278,
     "osmLng": 121.55925,
-    "address": "台北市中山區樂群三路299號六樓"
+    "address": "台北市中山區樂群三路299號六樓",
+    "imageUrl": "https://img.labspace.com.tw/tairroir/assets/images/share_n.jpg"
   },
   {
     "id": "tw-taipei-nobuo",
@@ -192,7 +193,8 @@
     ],
     "googlePlaceId": "ChIJNWCqhOGrQjQR_4bJNRZ8uM0",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-28"
+    "mapsVerifiedAt": "2026-12-28",
+    "imageUrl": "https://inline.imgix.net/companies/c12ed273-b801-45a0-b164-221b605e29a5.jpg"
   },
   {
     "id": "tw-taipei-ming-sushi",
@@ -281,7 +283,8 @@
     ],
     "googlePlaceId": "ChIJ5ymH9mipQjQRvCXzKzCR3OI",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-28"
+    "mapsVerifiedAt": "2026-12-28",
+    "imageUrl": "https://inline.imgix.net/branch/-LXWtnNpJAgPmZq2_IuG:inline-live-2a466--LXWtnhb7OZRZR9J9Yat-46586b6b-c237-4b5d-b2e9-17af943d85f2.jpg"
   },
   {
     "id": "tw-taipei-mume",
@@ -382,7 +385,8 @@
     "mapsVerifiedAt": "2026-12-28",
     "osmLat": 25.038,
     "osmLng": 121.53137,
-    "address": "台北市中正區仁愛路二段94號"
+    "address": "台北市中正區仁愛路二段94號",
+    "imageUrl": "https://inline.imgix.net/branch/-LOEGOiuX6eKriFBx6i2:inline-live-2a466--LOEGOjuv4YoLm5tNnI--32f41832-50f7-4b35-b77b-2455cbcb12e4.JPG"
   },
   {
     "id": "tw-taipei-golden-formosa",
@@ -2427,7 +2431,8 @@
     "mapsVerifiedAt": "2026-12-27",
     "osmLat": 25.03929,
     "osmLng": 121.4986,
-    "address": "台北市萬華區華西街17-4號"
+    "address": "台北市萬華區華西街17-4號",
+    "imageUrl": "https://www.shop1688.com.tw/aom20210429032/item.jpg"
   },
   {
     "id": "tw-taipei-shijia-sesame",
@@ -2956,7 +2961,8 @@
     "mapsVerifiedAt": "2026-12-29",
     "osmLat": 24.15168,
     "osmLng": 120.66232,
-    "address": "台中市西區美村路一段133巷16號"
+    "address": "台中市西區美村路一段133巷16號",
+    "imageUrl": "https://www.surcuisine.com/minimal/images/fbShareImg.jpg"
   },
   {
     "id": "tw-taichung-atelier-par-yao",
@@ -4741,7 +4747,8 @@
     "sourceTypes": [
       "michelin_star",
       "500_dishes"
-    ]
+    ],
+    "imageUrl": "https://media.ffycdn.net/eu/mandarin-oriental-hotel-group/oy6E3rsLkt5vaNhNAcTM.jpg"
   },
   {
     "id": "tw-zea-e98th3-35",
@@ -5149,7 +5156,8 @@
       "michelin_selected",
       "500_dishes"
     ],
-    "address": "台北市信義區基隆路1段333號3樓"
+    "address": "台北市信義區基隆路1段333號3樓",
+    "imageUrl": "https://www.85td-101.com/images/og-cover.jpg"
   },
   {
     "id": "tw-spot-eshrdb-47",
@@ -6509,7 +6517,8 @@
       "500_dishes"
     ],
     "osmLat": 25.06653,
-    "osmLng": 121.52419
+    "osmLng": 121.52419,
+    "imageUrl": "https://inline.imgix.net/branch/-Ksq_zKmqbP-1vmdhETc:inline-live-shinyeh-null-9de98112-2fbe-4d7c-a232-232bc2af607f_%E6%AC%A3%E8%91%89_%E5%B0%81%E9%9D%A2%E7%85%A7.jpg"
   },
   {
     "id": "tw-spot-11ua02h-92",
@@ -7388,7 +7397,8 @@
     ],
     "osmLat": 24.20903,
     "osmLng": 120.78522,
-    "address": "台中市新社區中興嶺街一段111號1樓"
+    "address": "台中市新社區中興嶺街一段111號1樓",
+    "imageUrl": "https://inline.imgix.net/companies/a3e310e6-e94e-4a9b-b53d-1f6ed0db53b7_4CF2E0FA-6D40-4273-8FA1-20FA61F257E8.jpeg"
   },
   {
     "id": "tw-spot-1mfz7bq-121",
@@ -9983,7 +9993,8 @@
     ],
     "osmLat": 25.12775,
     "osmLng": 121.6255,
-    "address": "新北市汐止區汐萬路三段366巷6號"
+    "address": "新北市汐止區汐萬路三段366巷6號",
+    "imageUrl": "https://shi-yang.com/wp-content/uploads/2026/05/bg1.jpg"
   },
   {
     "id": "tw-spot-iq663c-211",
@@ -13390,7 +13401,8 @@
       "michelin_bib"
     ],
     "osmLat": 25.03347,
-    "osmLng": 121.56452
+    "osmLng": 121.56452,
+    "imageUrl": "https://inline.imgix.net/branch/-KNf3CgtuFU5cea5_nVg-null-63db16a9-c1bc-4050-8c57-1dd552035209.jpg"
   },
   {
     "id": "tw-spot-1nper13-336",
@@ -16116,7 +16128,8 @@
     ],
     "osmLat": 25.05063,
     "osmLng": 121.53046,
-    "address": "台北市中山區松江路90巷19號"
+    "address": "台北市中山區松江路90巷19號",
+    "imageUrl": "https://ucarecdn.com/b85505d4-1627-4960-9f33-b80ff0c449ca/-/crop/398x398/0,14/-/preview/"
   },
   {
     "id": "tw-spot-7slj9p-427",
@@ -38052,7 +38065,8 @@
     ],
     "osmLat": 24.99773,
     "osmLng": 121.30928,
-    "address": "桃園市桃園區中正路328號"
+    "address": "桃園市桃園區中正路328號",
+    "imageUrl": "https://www.oldsc.com.tw/templates/cache/42440/images/system/og.jpg"
   },
   {
     "id": "yeh-list-923-阿村鵝肉店",
@@ -38336,7 +38350,8 @@
     ],
     "osmLat": 25.05044,
     "osmLng": 121.53526,
-    "address": "台北市中山區伊通街33號"
+    "address": "台北市中山區伊通街33號",
+    "imageUrl": "https://img.shoplineapp.com/media/image_clips/5c8b169e6b9cd9003b92aeab/original.png?1552619166"
   },
   {
     "id": "yeh-list-938-summer-savage",
@@ -46300,7 +46315,8 @@
     ],
     "osmLat": 24.27143,
     "osmLng": 120.57694,
-    "address": "台中市清水區中興街30-1號"
+    "address": "台中市清水區中興街30-1號",
+    "imageUrl": "https://i0.wp.com/tw.tranews.com/tranews/wp-content/uploads/2024/04/001-43.jpg?fit=800%2C600&ssl=1"
   },
   {
     "id": "bowls2025-192-台中肉員",
@@ -53660,7 +53676,8 @@
     ],
     "osmLat": 25.03689,
     "osmLng": 121.51918,
-    "address": "台北市中正區中山南路21-1號"
+    "address": "台北市中正區中山南路21-1號",
+    "imageUrl": "https://www.chunshuitang.com.tw/upload/base_fb_img/twL_01ns_web_base_23L29_fgOqMNReb2.jpg"
   },
   {
     "id": "bowls2026-467-紅昌吉豬血湯",
@@ -61792,7 +61809,8 @@
     ],
     "sourceTypes": [
       "500_dishes"
-    ]
+    ],
+    "imageUrl": "https://inline.imgix.net/branch/-NWefFEmfAI9IZ5SCse3:inline-live-3-null-af10aaf5-e937-4534-9f50-2afdd5ed6621.jpg"
   },
   {
     "id": "dishes2025-773-知名李",
@@ -66923,7 +66941,8 @@
     ],
     "osmLat": 22.99407,
     "osmLng": 120.20359,
-    "address": "台南市中西區忠義路二段84巷7號"
+    "address": "台南市中西區忠義路二段84巷7號",
+    "imageUrl": "https://inline.imgix.net/branch/-LiQzfyxUS-Qw5wEqsrT:inline-live-1-null-2a00a31b-a6eb-4679-ac99-9c8edc721626.jpg"
   },
   {
     "id": "dishes2025-983-梅鑫海產",
@@ -69550,7 +69569,8 @@
     ],
     "osmLat": 25.04215,
     "osmLng": 121.51225,
-    "address": "台北市中正區衡陽路46號"
+    "address": "台北市中正區衡陽路46號",
+    "imageUrl": "https://www.3coins.com.tw/upload/base_fb_img/twL_01ns_web_base_24F06_P4zkCFDJn9.png"
   },
   {
     "id": "dishes2026-1093-天下三絕",
@@ -71512,7 +71532,8 @@
     ],
     "osmLat": 24.14106,
     "osmLng": 120.66064,
-    "address": "台中市西區存中街21號"
+    "address": "台中市西區存中街21號",
+    "imageUrl": "https://img.shoplineapp.com/media/image_clips/6879d9d69ed63c0014aea3c6/original.png?1752816086"
   },
   {
     "id": "dishes2026-1172-ama-labo",
@@ -73723,6 +73744,7 @@
       "community"
     ],
     "osmLat": 24.84946,
-    "osmLng": 121.2065
+    "osmLng": 121.2065,
+    "imageUrl": "https://inline.imgix.net/branch/-MposoCH9-dBGIylVoo0:inline-live-2--MposoP6XtVKCh5isdPM-6b694bb1-2192-428e-b2fe-8f510a230d1a_2.jpeg"
   }
 ]
