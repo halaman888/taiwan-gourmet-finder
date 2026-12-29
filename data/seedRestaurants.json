@@ -1285,7 +1285,7 @@
     ],
     "googlePlaceId": "ChIJN8xZCmc9aTQRvRLjwnUFnKw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taichung-dongmu",
@@ -1320,7 +1320,7 @@
     ],
     "googlePlaceId": "ChIJK5at3Hk9aTQRmevsCA8LOx4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-changhua-quan-braised-pork",
@@ -1354,7 +1354,7 @@
     ],
     "googlePlaceId": "ChIJW9I93pA4aTQR3qef2kWPv8Q",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "imageUrl": "https://tourism.chcg.gov.tw/upload/28/2023120114595285056.jpg",
     "osmLat": 24.08025,
     "osmLng": 120.5417,
@@ -1393,7 +1393,7 @@
     ],
     "googlePlaceId": "ChIJ3TodK1F1bjQRCbXXahcYHJc",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-tainan-mie-mutton",
@@ -1419,7 +1419,7 @@
     ],
     "googlePlaceId": "ChIJncdagRR1bjQRvO-Cu5_dgiw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 22.92436,
     "osmLng": 120.18426,
     "address": "台南市南區興南街36號"
@@ -1457,7 +1457,7 @@
     ],
     "googlePlaceId": "ChIJBxyzx4l2bjQRWkYl5OdTg40",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "address": "台南市中西區中山路47號1樓"
   },
   {
@@ -1502,7 +1502,7 @@
     ],
     "googlePlaceId": "ChIJTUDx43p2bjQR7Sms7Ecs97U",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 22.99046,
     "osmLng": 120.19619,
     "address": "台南市中西區保安路72號"
@@ -1540,7 +1540,7 @@
     ],
     "googlePlaceId": "ChIJz6N8OQlzbjQRwwtEcVi8ZTo",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-tainan-aming-eel",
@@ -1565,7 +1565,7 @@
     ],
     "googlePlaceId": "ChIJ0x44X3arQjQRgVFdCFXm0dw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-kaohsiung-habu",
@@ -1591,7 +1591,7 @@
     ],
     "googlePlaceId": "ChIJJc6N51oDbjQR7fCZLP94bwc",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-kaohsiung-nibbon",
@@ -1626,7 +1626,7 @@
     ],
     "googlePlaceId": "ChIJhZXWyJsFbjQRgP5sAcEVl9c",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-kaohsiung-haili",
@@ -1669,7 +1669,7 @@
     ],
     "googlePlaceId": "ChIJv3iEzJgFbjQRS0w55A4zZYE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-kaohsiung-bohong",
@@ -1704,7 +1704,7 @@
     ],
     "googlePlaceId": "ChIJt-BwxIQEbjQRf-m_zXHr0hk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-kaohsiung-laoxin",
@@ -1748,7 +1748,7 @@
     ],
     "googlePlaceId": "ChIJk6uoPfIEbjQRJUV7tWQEflM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 22.64069,
     "osmLng": 120.30748,
     "address": "高雄市三民區九如二路227號"
@@ -1785,7 +1785,7 @@
     ],
     "googlePlaceId": "ChIJ2aopfoThcTQRUhtbr3suY38",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-jen-ho-yuan",
@@ -1819,7 +1819,7 @@
     ],
     "googlePlaceId": "ChIJ5zRYGEOpQjQRVbzt4SRfUY4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.06071,
     "osmLng": 121.52274
   },
@@ -1865,7 +1865,7 @@
     ],
     "googlePlaceId": "ChIJHZH-7dCrQjQRw6QdtI-grOE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.0399,
     "osmLng": 121.54473,
     "address": "台北市大安區大安路一段116巷17號"
@@ -1912,7 +1912,7 @@
     ],
     "googlePlaceId": "ChIJ0aRZ3GepQjQRc_WIUd_mZiY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.05501,
     "osmLng": 121.52617,
     "address": "台北市中山區長春路55號一樓"
@@ -1959,7 +1959,7 @@
     ],
     "googlePlaceId": "ChIJEfV83ESpQjQR3vn1gz8qbKY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "address": "台北市中山區中山北路2段183巷28號"
   },
   {
@@ -2012,7 +2012,7 @@
     ],
     "googlePlaceId": "ChIJg5CffQqpQjQRGC-w8J-69mg",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.06431,
     "osmLng": 121.53404
   },
@@ -2057,7 +2057,7 @@
     ],
     "googlePlaceId": "ChIJI-uHec6rQjQRolls8XbSbdY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-sulaichuan",
@@ -2083,7 +2083,7 @@
     ],
     "googlePlaceId": "ChIJAfyChVypQjQRByrS2ASVSts",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-yunchuan",
@@ -2117,7 +2117,7 @@
     ],
     "googlePlaceId": "ChIJu4WdyiOrQjQRAhfyZ_FXs-k",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-maimian-yanzai",
@@ -2185,7 +2185,7 @@
     ],
     "googlePlaceId": "ChIJ93f2Fz6pQjQRm_xbWngyakM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.06099,
     "osmLng": 121.50981
   },
@@ -2222,7 +2222,7 @@
     ],
     "googlePlaceId": "ChIJff6pZXCpQjQRHi3vcbjQip8",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.04421,
     "osmLng": 121.52477,
     "address": "台北市中正區忠孝東路一段108號"
@@ -2259,7 +2259,7 @@
     ],
     "googlePlaceId": "ChIJ2YOCv1mrQjQRfAe-vgR0q9Q",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "address": "台北市南港區忠孝東路7段602號1樓"
   },
   {
@@ -2294,7 +2294,7 @@
     ],
     "googlePlaceId": "ChIJKzMAgKKpQjQRdiK9f4G0EQU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.03023,
     "osmLng": 121.51411
   },
@@ -2330,7 +2330,7 @@
     ],
     "googlePlaceId": "ChIJychLQ7ypQjQRo_0d6cmouac",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.02756,
     "osmLng": 121.51345,
     "address": "台北市中正區三元街225號"
@@ -2367,7 +2367,7 @@
     ],
     "googlePlaceId": "ChIJtcnRU2upQjQRGVSLiVLRQmk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-caishen-danzai",
@@ -2393,7 +2393,7 @@
     ],
     "googlePlaceId": "ChIJq5RB6JWrQjQRV9atBcnfljk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27"
+    "mapsVerifiedAt": "2026-12-30"
   },
   {
     "id": "tw-taipei-xiaowang-zhugua",
@@ -2428,7 +2428,7 @@
     ],
     "googlePlaceId": "ChIJGaiHCqmpQjQReQD8Dmqjdvk",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.03929,
     "osmLng": 121.4986,
     "address": "台北市萬華區華西街17-4號",
@@ -2475,7 +2475,7 @@
     ],
     "googlePlaceId": "ChIJiyprvqarQjQRTfcexsZn-6w",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "osmLat": 25.03775,
     "osmLng": 121.57794
   },
@@ -2628,11 +2628,20 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-2026-bib-gourmand-list",
         "reason": "入選《臺灣米其林指南 2026》必比登推介（新北市・麵食）。"
+      },
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖收藏清單）",
+        "badge": "葉穎儒精選",
+        "year": "2026",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.4★）。"
       }
     ],
     "sourceTypes": [
       "500_bowls",
-      "michelin_bib"
+      "michelin_bib",
+      "curator_map"
     ],
     "googlePlaceId": "ChIJ6VWF3wcCaDQRg1JIwfKAxTE",
     "mapsVerifiedStatus": "OPERATIONAL",
@@ -5028,7 +5037,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJTxC5lqU9aTQRmaoehq6Gcfg",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5107,7 +5116,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJLRi9xvirQjQRVDi9XqRV4RQ",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5170,7 +5179,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJUcEGgSmqQjQRYCaPCUjkuHo",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5222,7 +5231,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJmd5Mp-irQjQRDdakY2jb_IA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5257,7 +5266,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJn7_tdfWpQjQR9NbngiUoBCc",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5292,7 +5301,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJf9zlMKupQjQRlAXoWyJc5mw",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5318,7 +5327,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ_WPmRQCrQjQRV740cm9ceos",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5442,7 +5451,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJk7IivEOrQjQRm2kRNfGASSM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5506,7 +5515,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJVz_ue6irQjQRy-4XQHpKqhQ",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5532,7 +5541,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJpfZabJqrQjQR2bzES-1a1ow",
     "mapsVerifiedStatus": "CLOSED_TEMPORARILY",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5596,7 +5605,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJsT_iAUirQjQRag6V-ok5AuM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -5631,7 +5640,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJPzoQ34GpQjQRqvsYw1SAsZs",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-27",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_selected",
@@ -6306,10 +6315,19 @@
         "year": "2026",
         "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
         "reason": "入選《臺灣米其林指南 2026》推薦餐廳名單。"
+      },
+      {
+        "sourceType": "curator_map",
+        "recommender": "葉穎儒（Google 地圖收藏清單）",
+        "badge": "葉穎儒精選",
+        "year": "2026",
+        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
+        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.6★）。"
       }
     ],
     "sourceTypes": [
-      "michelin_selected"
+      "michelin_selected",
+      "curator_map"
     ]
   },
   {
@@ -11273,7 +11291,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ_2AoIGo9aTQRBSjdBAvU1Ac",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -11461,7 +11479,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJdReTBd_UbTQRXzbKcMeVt6s",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -11516,7 +11534,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJbeHweRXYbTQRKeLnzSbRpAs",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -11569,7 +11587,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJHc5pfnp2bjQRoKTHxprC0io",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -11709,7 +11727,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJsW5tZnB2bjQRzbg_ZbxJ_WA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12403,7 +12421,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJU3ugBpQDbjQRBriBHdN0aqg",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12487,7 +12505,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJAfCuuaWrQjQRGIvzcsEuvHM",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12513,7 +12531,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ3Z4HxHurQjQRnx4_tgoRhjU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12585,7 +12603,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJr226Sjl3bjQRwvxFVvo5tNY",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12611,7 +12629,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJjQdF36AFbjQRLs-Cavfa1Pg",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12717,7 +12735,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJs-r9gfWrQjQRlJBK9ImcCYI",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -12743,7 +12761,7 @@
     "signatureDish": "",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "2026-12-29",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -29759,15 +29777,15 @@
   {
     "id": "yeh-list-395-極-黑家-a-yi-腿庫飯",
     "name": "極 黑家 A Yi 腿庫飯",
-    "city": "台灣",
-    "district": "",
+    "city": "新北市",
+    "district": "樹林區",
     "cuisine": "台灣料理",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ8UV7MD8daDQRedJTTwll8BY",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -29785,15 +29803,15 @@
   {
     "id": "yeh-list-399-不需要名字的拉麵店",
     "name": "不需要名字的拉麵店",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "桃園區",
     "cuisine": "拉麵",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJgYbyXwAfaDQRWAcyjNXeN7Q",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -29811,15 +29829,15 @@
   {
     "id": "yeh-list-400-恆心咖啡工作室-rta-coffee-roaster",
     "name": "恆心咖啡工作室 RTA coffee roaster",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "中壢區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJt_yYxFwhaDQRzjshAygfJcI",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -29863,15 +29881,15 @@
   {
     "id": "yeh-list-404-fuyuan-hot-pot",
     "name": "Fuyuan Hot Pot",
-    "city": "台北市",
-    "district": "",
+    "city": "新北市",
+    "district": "金山區",
     "cuisine": "鍋物料理",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–1,800",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJr4LsEFVLXTQRT19wcj8qSGc",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -29978,15 +29996,15 @@
   {
     "id": "yeh-list-416-鴨公館-ya-gong-guan",
     "name": "鴨公館 Ya Gong Guan",
-    "city": "台北市",
-    "district": "",
+    "city": "新竹縣",
+    "district": "竹北市",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ_9DYqg83aDQRbyN39I95zM8",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30079,15 +30097,15 @@
   {
     "id": "yeh-list-419-小肥便當",
     "name": "小肥便當",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "松山區",
     "cuisine": "台式便當",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJB8lgmparQjQR7D3TbiHpOsY",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30135,14 +30153,14 @@
     "id": "yeh-list-421-zao-cafe",
     "name": "Zao Cafe",
     "city": "台北市",
-    "district": "",
+    "district": "北投區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJIzAxSgCvQjQRP4kH_C8T2Ac",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30160,15 +30178,15 @@
   {
     "id": "yeh-list-422-一志雞排",
     "name": "一志雞排",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "中正區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJE58dRHGpQjQR9B9gGs82zIw",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30214,15 +30232,15 @@
   {
     "id": "yeh-list-424-postman",
     "name": "Postman",
-    "city": "台北市",
-    "district": "",
+    "city": "桃園市",
+    "district": "中壢區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJe3am5TYiaDQRjJLa8xMJgvY",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30296,14 +30314,14 @@
     "id": "yeh-list-428-dora-bakery-shop",
     "name": "Dora bakery shop",
     "city": "桃園市",
-    "district": "",
+    "district": "桃園區",
     "cuisine": "烘焙甜點",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$120–300",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJEQmAxrkfaDQRzdBV9LQBWMU",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30349,15 +30367,15 @@
   {
     "id": "yeh-list-431-fra-italian-restaurant",
     "name": "Fra Italian Restaurant",
-    "city": "台北市",
-    "district": "",
+    "city": "桃園市",
+    "district": "桃園區",
     "cuisine": "義式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJlQWkcPEfaDQR87bXeyN1vzw",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30401,15 +30419,15 @@
   {
     "id": "yeh-list-433-叁-咖啡",
     "name": "叁 咖啡",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "大園區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJxYbLtMAhaDQRB5UlFysWDwk",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30506,15 +30524,15 @@
   {
     "id": "yeh-list-437-鼎味豬腳飯",
     "name": "鼎味豬腳飯",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "蘆竹區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJT4ZP0XWgQjQR3dMcvvXYar8",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30532,15 +30550,15 @@
   {
     "id": "yeh-list-438-老江湖大腸包小腸",
     "name": "老江湖大腸包小腸",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "蘆竹區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$60–120",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ4_6HfAChQjQRbJanT96zZrg",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30559,14 +30577,14 @@
     "id": "yeh-list-439-綾-割烹",
     "name": "綾 割烹",
     "city": "台北市",
-    "district": "",
+    "district": "中山區",
     "cuisine": "日式料理",
     "priceTier": 4,
     "estimatedPriceRange": "約 NT$2,500–5,500",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJD7qGVgCpQjQR6rkNrWmAgRc",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30622,15 +30640,15 @@
   {
     "id": "yeh-list-444-lilycoco莉莉可可",
     "name": "LilyCoco莉莉可可",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "松山區",
     "cuisine": "早午餐／西式",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJj8DwaemrQjQRrELR7iBJxXI",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30648,15 +30666,15 @@
   {
     "id": "yeh-list-445-小藜-本丸",
     "name": "小藜ㄇㄞˋ本丸",
-    "city": "台灣",
-    "district": "",
+    "city": "新竹縣",
+    "district": "竹北市",
     "cuisine": "台式早餐",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ5U6rH2g3aDQRUIfbAhUqXm0",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -30816,15 +30834,15 @@
   {
     "id": "yeh-list-452-晴粵軒-港式茶餐廳",
     "name": "晴粵軒 港式茶餐廳",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "桃園區",
     "cuisine": "港式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ8wwcwk0faDQR9Fm61f_8l34",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31020,14 +31038,14 @@
     "id": "yeh-list-463-夙席",
     "name": "夙席",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "日式居酒屋",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–1,800",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJmRloGZSrQjQRjt3j4zkFPqY",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31081,14 +31099,14 @@
     "id": "yeh-list-465-na-restaurant",
     "name": "Na Restaurant",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "鐵板燒",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–1,800",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJPxomFACrQjQRJ8yHhBtdSzk",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31133,14 +31151,14 @@
     "id": "yeh-list-468-china-pie-scallion-pancakes",
     "name": "China Pie Scallion Pancakes",
     "city": "台北市",
-    "district": "",
+    "district": "大同區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJpVqai0mpQjQR0iJ1D5Gn8h4",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31210,15 +31228,15 @@
   {
     "id": "yeh-list-471-光生-mitsuo",
     "name": "光生 MITSUO",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大同區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJP1Ftx1-pQjQRj1jxNrNocNM",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31262,15 +31280,15 @@
   {
     "id": "yeh-list-486-郭冰-傳統古早味冰品",
     "name": "郭冰-傳統古早味冰品",
-    "city": "台灣",
-    "district": "",
+    "city": "台中市",
+    "district": "西區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
+    "googlePlaceId": "ChIJ64aOCpw9aTQRcZDlkGb4HDc",
     "mapsVerifiedStatus": "CLOSED_TEMPORARILY",
-    "mapsVerifiedAt": "",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31356,14 +31374,14 @@
     "id": "yeh-list-489-sishui-studio",
     "name": "SISHUI STUDIO",
     "city": "台中市",
-    "district": "",
+    "district": "西區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJnQ3Oz949aTQRR3nT5rk69uE",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31381,15 +31399,15 @@
   {
     "id": "yeh-list-490-阿隆麵攤",
     "name": "阿隆麵攤",
-    "city": "台灣",
-    "district": "",
+    "city": "台中市",
+    "district": "西區",
     "cuisine": "麵食小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJB2qsv5g9aTQRpuibD6GpU2Y",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31597,15 +31615,15 @@
   {
     "id": "yeh-list-501-戽斗魯肉飯",
     "name": "戽斗魯肉飯",
-    "city": "台灣",
-    "district": "",
+    "city": "新竹市",
+    "district": "北區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJseQqE781aDQRx1VCPXImxN8",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31623,15 +31641,15 @@
   {
     "id": "yeh-list-502-秀蘭台達辣麵",
     "name": "秀蘭台達辣麵",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "中壢區",
     "cuisine": "麵食小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJve3DSIYiaDQRtlbn3WTAfl8",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31649,15 +31667,15 @@
   {
     "id": "yeh-list-503-甲奔-jiabun",
     "name": "甲奔 jiabun",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "蘆竹區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJZ3gYweYfaDQRsK2n-dAdPWg",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31702,15 +31720,15 @@
   {
     "id": "yeh-list-505-tai-kai-breakfast-restaurant",
     "name": "Tai Kai Breakfast Restaurant",
-    "city": "台中市",
-    "district": "",
+    "city": "台北市",
+    "district": "大同區",
     "cuisine": "早午餐／西式",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ-z6MQ0mpQjQRe1qPdaZWn90",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31754,15 +31772,15 @@
   {
     "id": "yeh-list-507-嶼燒燒肉",
     "name": "嶼燒燒肉",
-    "city": "台灣",
-    "district": "",
+    "city": "新竹縣",
+    "district": "竹北市",
     "cuisine": "燒肉料理",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$800–1,800",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJZ228T2o3aDQRRs4YRGZvyGE",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31873,15 +31891,15 @@
   {
     "id": "yeh-list-512-鬍鬚寬小籠包-厚皮小籠包",
     "name": "鬍鬚寬小籠包-厚皮小籠包",
-    "city": "台灣",
-    "district": "",
+    "city": "苗栗縣",
+    "district": "頭份市",
     "cuisine": "台灣小吃／小籠包",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–220",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJfzcGWK5NaDQRVGU2NdNEJHw",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -31927,15 +31945,15 @@
   {
     "id": "yeh-list-514-66小吃店-非當天訂位用餐者請加官方賴預約-謝謝",
     "name": "66小吃店 ❗️非當天訂位用餐者請加官方賴預約 ，謝謝❗️",
-    "city": "台灣",
-    "district": "",
+    "city": "新北市",
+    "district": "瑞芳區",
     "cuisine": "台式小吃／熱炒",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–600",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ37RsYOdPXTQREC5BaI1HCsY",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32064,15 +32082,15 @@
   {
     "id": "yeh-list-520-帥哥滷肉飯-a-handsome-guy",
     "name": "帥哥滷肉飯 A Handsome Guy",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "中山區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ39M2o4OrQjQRyMsMYL6UL0g",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32090,15 +32108,15 @@
   {
     "id": "yeh-list-521-張記韭菜水煎包",
     "name": "張記韭菜水煎包",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "萬華區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJE2_XFqepQjQRpp_tUVmLju0",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32263,15 +32281,15 @@
   {
     "id": "yeh-list-528-圓環魯肉飯",
     "name": "圓環魯肉飯",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "士林區",
     "cuisine": "台灣料理",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ34R-H5uuQjQR63KcC-GkI-s",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32290,14 +32308,14 @@
     "id": "yeh-list-529-hong-kong-street-restaurant",
     "name": "Hong Kong Street Restaurant",
     "city": "台北市",
-    "district": "",
+    "district": "松山區",
     "cuisine": "港式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJdx2Gj5KrQjQR9VT9CxGZENU",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32422,15 +32440,15 @@
   {
     "id": "yeh-list-535-陸光小館",
     "name": "陸光小館",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "松山區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ9TjtLgCrQjQRpyCHskGb5BQ",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32448,15 +32466,15 @@
   {
     "id": "yeh-list-536-六和堂水餃",
     "name": "六和堂水餃",
-    "city": "台灣",
-    "district": "",
+    "city": "台中市",
+    "district": "大雅區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ-ak0IvcWaTQRLATJaPhS41E",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32563,15 +32581,15 @@
   {
     "id": "yeh-list-540-大光明福溢麵攤",
     "name": "大光明福溢麵攤",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大同區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ3TGNTQSpQjQRHc3Ns9HnXtU",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32618,15 +32636,15 @@
   {
     "id": "yeh-list-543-仲口味排骨便當",
     "name": "仲口味排骨便當",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大同區",
     "cuisine": "台灣料理",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJUcIQ5VCpQjQR8Yrb4u7ir3o",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32644,15 +32662,15 @@
   {
     "id": "yeh-list-544-藥燉排骨滷肉飯",
     "name": "藥燉排骨滷肉飯",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "新屋區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ2RDfn_MvaDQRLudCkyauCOM",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32778,15 +32796,15 @@
   {
     "id": "yeh-list-549-袁家筒仔米糕排骨酥",
     "name": "袁家筒仔米糕排骨酥",
-    "city": "台灣",
-    "district": "",
+    "city": "嘉義市",
+    "district": "東區",
     "cuisine": "台灣小吃／米糕",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$80–180",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ79ZtozaUbjQRa2Sfcibeg7s",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32831,14 +32849,14 @@
     "id": "yeh-list-551-melt-coffee-bar",
     "name": "Melt coffee Bar",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJnxJGIwCrQjQRAXUJ1T-Thd0",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -32991,15 +33009,15 @@
   {
     "id": "yeh-list-560-日初手工小籠包",
     "name": "日初手工小籠包",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大安區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJiyJB5mKrQjQR6se9Z3G60LI",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33017,15 +33035,15 @@
   {
     "id": "yeh-list-568-巷子口食堂",
     "name": "巷子口食堂",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大安區",
     "cuisine": "台灣料理",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJOVviX8yrQjQRO1W-X8lg0JA",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33134,15 +33152,15 @@
   {
     "id": "yeh-list-574-阿芳傳統小吃",
     "name": "阿芳傳統小吃",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "大園區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJDUdqqRwhaDQRS3nYRVoMIhA",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33161,14 +33179,14 @@
     "id": "yeh-list-575-noon-turnip-cake",
     "name": "Noon Turnip Cake",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "台式早午餐／蘿蔔糕",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–250",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJKwLW-2-rQjQREMTkGo_klr0",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33213,14 +33231,14 @@
     "id": "yeh-list-578-carr-pain-de-mie",
     "name": "Carré Pain de Mie",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "烘焙甜點",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$120–300",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJr_lolWmpQjQRecVqY5EyWGs",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33267,15 +33285,15 @@
   {
     "id": "yeh-list-608-幸福小館-快炒",
     "name": "幸福小館(快炒)",
-    "city": "台灣",
-    "district": "",
+    "city": "台中市",
+    "district": "東區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ-4JAb1s9aTQRMDyrQIY_Bw8",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33293,15 +33311,15 @@
   {
     "id": "yeh-list-609-極緻餐舖",
     "name": "極緻餐舖",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "大園區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJf0fr_IufQjQRMFzukRRwWdE",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33319,15 +33337,15 @@
   {
     "id": "yeh-list-610-土地公小吃",
     "name": "土地公小吃",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "中壢區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJo9KFlhohaDQRGEfmEOKbc14",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33397,15 +33415,15 @@
   {
     "id": "yeh-list-613-喫水餃",
     "name": "喫水餃",
-    "city": "台灣",
-    "district": "",
+    "city": "新北市",
+    "district": "新店區",
     "cuisine": "麵點湯包",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ7zwNsmABaDQRDVdFPA31AEA",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33494,15 +33512,15 @@
   {
     "id": "yeh-list-617-三條路油飯-排骨酥湯",
     "name": "三條路油飯＆排骨酥湯",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "萬華區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJcY9yIE2oQjQRnKb_d4EFohI",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33518,45 +33536,17 @@
     ]
   },
   {
-    "id": "yeh-list-618-蔡家牛肉麵-cai-jia-beef-noodle-restau",
-    "name": "蔡家牛肉麵 Cai Jia Beef Noodle Restaurant",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "麵食小吃",
-    "priceTier": 1,
-    "estimatedPriceRange": "約 NT$100–280",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖收藏清單）",
-        "badge": "葉穎儒精選",
-        "year": "2026",
-        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.4★）。"
-      }
-    ],
-    "sourceTypes": [
-      "curator_map"
-    ],
-    "osmLat": 24.985,
-    "osmLng": 121.56576
-  },
-  {
     "id": "yeh-list-619-二次会-nijikai",
     "name": "二次会 NIJIKAI",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "信義區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJPdvlHXurQjQRCV2w8W1hk4Q",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33574,15 +33564,15 @@
   {
     "id": "yeh-list-624-天橋下王記早點-醬燒炒麵-香菇油飯-手工蛋餅-古早鹹粥",
     "name": "天橋下王記早點{醬燒炒麵、香菇油飯、手工蛋餅、古早鹹粥}",
-    "city": "台灣",
-    "district": "",
+    "city": "桃園市",
+    "district": "龍潭區",
     "cuisine": "台式早餐",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJKdEEDrM9aDQRc_ESiqiGpdc",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33626,15 +33616,15 @@
   {
     "id": "yeh-list-627-yokoso-coffee-stand-台北駅店",
     "name": "Yokoso coffee stand 台北駅店",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "大同區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJI35pYACpQjQR8k8PtMnu65o",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33678,15 +33668,15 @@
   {
     "id": "yeh-list-630-掌櫃食譜",
     "name": "掌櫃食譜",
-    "city": "台灣",
-    "district": "",
+    "city": "宜蘭縣",
+    "district": "羅東鎮",
     "cuisine": "台灣料理",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJQd-vqdblZzQRdqoVSwfvz5s",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33812,14 +33802,14 @@
     "id": "yeh-list-640-nan-bei",
     "name": "Nan Bei",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "中式料理",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ0_ua_cWrQjQRIbUBC-UUu_E",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33838,14 +33828,14 @@
     "id": "yeh-list-641-seeddown-please-cafe",
     "name": "SeedDown Please Cafe",
     "city": "台北市",
-    "district": "",
+    "district": "松山區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJnUJpFVqrQjQRQo9VOu4PS7A",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33891,14 +33881,14 @@
     "id": "yeh-list-651-紅棉-red-cotton",
     "name": "紅棉 Red Cotton",
     "city": "台北市",
-    "district": "",
+    "district": "松山區",
     "cuisine": "精緻粵菜",
     "priceTier": 3,
     "estimatedPriceRange": "約 NT$1,000–2,000",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJw54cN2SrQjQRWUdzC5WYjbQ",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33933,15 +33923,15 @@
   {
     "id": "yeh-list-654-味香珍九層塔蔥油餅",
     "name": "味香珍九層塔蔥油餅",
-    "city": "台灣",
-    "district": "",
+    "city": "新北市",
+    "district": "三重區",
     "cuisine": "台灣小吃",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$100–280",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJjX-SeVqpQjQRa7NQg5nb1T0",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33960,14 +33950,14 @@
     "id": "yeh-list-655-kokoya-brunch",
     "name": "KOKOYA Brunch",
     "city": "桃園市",
-    "district": "",
+    "district": "中壢區",
     "cuisine": "早午餐／西式",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–750",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJjbTGN70haDQRroALC5-Dvy4",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -33986,14 +33976,14 @@
     "id": "yeh-list-656-食堂-平浪peacewave",
     "name": "食堂 平浪PEACEWAVE",
     "city": "台北市",
-    "district": "",
+    "district": "大安區",
     "cuisine": "餐酒館",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–650",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJY2Zf-AyrQjQRuUzB7kjKrxA",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -34015,32 +34005,6 @@
     "sourceTypes": [
       "curator_map",
       "500_dishes"
-    ]
-  },
-  {
-    "id": "yeh-list-664-rong-cuisine",
-    "name": "Rong Cuisine",
-    "city": "台北市",
-    "district": "",
-    "cuisine": "精選餐廳",
-    "priceTier": 2,
-    "estimatedPriceRange": "約 NT$300–700",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "curator_map",
-        "recommender": "葉穎儒（Google 地圖收藏清單）",
-        "badge": "葉穎儒精選",
-        "year": "2026",
-        "proofUrl": "https://www.google.com/maps/@/data=!3m1!4b1!4m2!11m1!2s1_7zpX4MdzAzI7ReB3TW64xIOXM_7Q!18m1!1e1",
-        "reason": "收錄於葉穎儒 1,097 間 Google 地圖美食收藏清單（清單顯示 4.6★）。"
-      }
-    ],
-    "sourceTypes": [
-      "curator_map"
     ]
   },
   {
@@ -34111,15 +34075,15 @@
   {
     "id": "yeh-list-677-那個咖啡吧-營業時間請看最新動態",
     "name": "那個咖啡吧(營業時間請看最新動態）",
-    "city": "台灣",
-    "district": "",
+    "city": "新北市",
+    "district": "坪林區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJNcPzidQwCSkRShxHSk8MTWI",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -34137,15 +34101,15 @@
   {
     "id": "yeh-list-678-阿公店冰沙",
     "name": "阿公店冰沙",
-    "city": "台灣",
-    "district": "",
+    "city": "新竹縣",
+    "district": "橫山鄉",
     "cuisine": "烘焙甜點",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$120–300",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJ8RfdlQhHaDQRTLHygLchTpo",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -34163,15 +34127,15 @@
   {
     "id": "yeh-list-680-發哥筍湯包",
     "name": "發哥筍湯包",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "松山區",
     "cuisine": "精品咖啡",
     "priceTier": 1,
     "estimatedPriceRange": "約 NT$150–320",
     "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
+    "googlePlaceId": "ChIJxZ6ufparQjQRH6R-THjnJNk",
+    "mapsVerifiedStatus": "OPERATIONAL",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -34215,15 +34179,15 @@
   {
     "id": "yeh-list-688-咖狗咖啡-recycle-cargo-coffee",
     "name": "咖狗咖啡 Recycle Cargo Coffee",
-    "city": "台灣",
-    "district": "",
+    "city": "台北市",
+    "district": "信義區",
     "cuisine": "精選餐廳",
     "priceTier": 2,
     "estimatedPriceRange": "約 NT$300–700",
     "signatureDish": "",
-    "googlePlaceId": "",
+    "googlePlaceId": "ChIJYV90DACpQjQRyQpRzJHx7vk",
     "mapsVerifiedStatus": "CLOSED_TEMPORARILY",
-    "mapsVerifiedAt": "",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "curator_map",
@@ -46329,7 +46293,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJc1OUoAU9aTQRoiRrunp3FDU",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "500_bowls",
@@ -70970,7 +70934,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJUzP_O-GpQjQRx6eg6q6pzfA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "500_dishes",
@@ -71137,7 +71101,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJbW83wTNJaDQRhD5qdRfXqr0",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "500_dishes",
@@ -72319,7 +72283,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ56-COrupQjQRggNd7rtSK1U",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72455,7 +72419,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJK5VjEnSpQjQRi-nEK9-k92U",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72536,7 +72500,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJqRf5r5CrQjQRCwBCLDO4Mys",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72618,7 +72582,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJaSiY_9ypQjQRFpJ-BCmLrVE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72754,7 +72718,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJDbeb1B4CaDQR09_3NBlR3UA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72834,7 +72798,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ_Z-fVMc1aDQRT3hEKm0RQH8",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72860,7 +72824,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ_8VTWwA1aDQR5F5Ix7-dd6w",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72886,7 +72850,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJRU8ga8Q1aDQRtHRng5DN6V4",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72912,7 +72876,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJvZU_Teo1aDQRbwKXyGAfAXA",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -72938,7 +72902,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJ21Hs6Zo1aDQRY6gqjBvK5Gc",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -73019,7 +72983,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJU9JOjv5HaDQRTZYMIHTMeVE",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
@@ -73048,7 +73012,7 @@
     "signatureDish": "",
     "googlePlaceId": "ChIJOfP3M8mrQjQR203-5WyM9ww",
     "mapsVerifiedStatus": "OPERATIONAL",
-    "mapsVerifiedAt": "2026-12-26",
+    "mapsVerifiedAt": "2026-12-30",
     "sources": [
       {
         "sourceType": "michelin_bib",
