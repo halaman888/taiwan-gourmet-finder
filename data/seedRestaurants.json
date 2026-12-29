@@ -73698,5 +73698,31 @@
     "osmLat": 22.89351,
     "osmLng": 120.51392,
     "address": "高雄市美濃區中山路二段635號"
+  },
+  {
+    "id": "tw-taoyuan-corks-bistro",
+    "name": "軟木塞義法小館",
+    "city": "桃園市",
+    "district": "龍潭區",
+    "cuisine": "義法料理／餐酒館",
+    "priceTier": 2,
+    "estimatedPriceRange": "約 NT$500–900",
+    "signatureDish": "油封鴨腿白酒奶油燉飯、牛雜牛頰肉醬手工寬帶麵、海鮮蝦膏燉飯、蒜味油封蝦",
+    "address": "桃園市龍潭區中豐路上林段295號",
+    "sources": [
+      {
+        "sourceType": "community",
+        "recommender": "Annie Liao",
+        "badge": "Annie Liao 推薦",
+        "year": "2026",
+        "proofUrl": "https://www.google.com/maps?q=325,+Taoyuan+City,+Longtan+District,+Shanglin+Village,+%E4%B8%AD%E8%B1%90%E8%B7%AF%E4%B8%8A%E6%9E%97%E6%AE%B5295%E8%99%9F%E8%BB%9F%E6%9C%A8%E5%A1%9E%E7%BE%A9%E6%B3%95%E5%B0%8F%E9%A4%A8&ftid=0x34683cf74e5d5c6b:0xf911a910bf716cb2",
+        "reason": "Annie Liao 推薦桃園龍潭高人氣義法餐酒小館，主打在地食材結合義法料理手法，附免費停車場，適合聚餐約會。"
+      }
+    ],
+    "sourceTypes": [
+      "community"
+    ],
+    "osmLat": 24.84946,
+    "osmLng": 121.2065
   }
 ]
