@@ -65222,17 +65222,33 @@
   },
   {
     "id": "dishes2025-928-華西街台南担仔麵",
-    "name": "華西街台南担仔麵",
+    "name": "華西街台南担仔麵（T.T.T.M. Seafood）",
     "city": "台北市",
-    "district": "大同區",
-    "cuisine": "精緻料理／名店",
+    "district": "萬華區",
+    "cuisine": "台式海鮮／經典老店",
     "priceTier": 3,
-    "estimatedPriceRange": "約 NT$800–2,200",
-    "signatureDish": "",
+    "estimatedPriceRange": "約 NT$1,000–2,500",
+    "signatureDish": "古早味担仔麵、現流活海鮮料理、清蒸龍蝦、鮮蝦捲",
     "googlePlaceId": "",
     "mapsVerifiedStatus": "",
     "mapsVerifiedAt": "",
     "sources": [
+      {
+        "sourceType": "michelin_selected",
+        "recommender": "《臺灣米其林指南 2026》",
+        "badge": "米其林入選餐廳",
+        "year": "2022、2025、2026",
+        "proofUrl": "https://guide.michelin.com/tw/zh_TW/article/michelin-guide-ceremony/taiwan-full-list",
+        "reason": "創立於 1958 年的華西街經典台式海鮮名店，入選《臺灣米其林指南》（2022、2025、2026），以現流活海鮮與古早味担仔麵聞名。"
+      },
+      {
+        "sourceType": "500_dishes",
+        "recommender": "《500盤 2026》第六屆得獎名單",
+        "badge": "500盤（2盤）",
+        "year": "2026",
+        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
+        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
+      },
       {
         "sourceType": "500_dishes",
         "recommender": "《500盤 2025》第五屆得獎名單",
@@ -65243,8 +65259,12 @@
       }
     ],
     "sourceTypes": [
+      "michelin_selected",
       "500_dishes"
-    ]
+    ],
+    "address": "台北市萬華區華西街31號",
+    "osmLat": 25.03724,
+    "osmLng": 121.49839
   },
   {
     "id": "dishes2025-929-雲川水月亞洲蔬食餐酒館",
@@ -68278,32 +68298,6 @@
     ],
     "osmLat": 25.03006,
     "osmLng": 121.52818
-  },
-  {
-    "id": "dishes2026-1051-華西街台南担仔麵",
-    "name": "華西街台南担仔麵",
-    "city": "台南市",
-    "district": "新營區",
-    "cuisine": "精緻料理／名店",
-    "priceTier": 3,
-    "estimatedPriceRange": "約 NT$1,000–2,500",
-    "signatureDish": "",
-    "googlePlaceId": "",
-    "mapsVerifiedStatus": "",
-    "mapsVerifiedAt": "",
-    "sources": [
-      {
-        "sourceType": "500_dishes",
-        "recommender": "《500盤 2026》第六屆得獎名單",
-        "badge": "500盤（2盤）",
-        "year": "2026",
-        "proofUrl": "https://500times.udn.com/wtimes/story/122412/9754110",
-        "reason": "榮獲《500盤 2026》第六屆台灣在地觀點美食評鑑（2盤）。"
-      }
-    ],
-    "sourceTypes": [
-      "500_dishes"
-    ]
   },
   {
     "id": "dishes2026-1052-煙波大飯店新竹湖濱館滿月樓",

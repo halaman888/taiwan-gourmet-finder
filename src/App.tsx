@@ -69,6 +69,22 @@ function normalizeNameForMatch(str: string): string {
     .replace(/台北|臺北|台中|臺中|台南|臺南|高雄|新北|新竹/g, '');
 }
 
+function normalizeSearchText(str: string): string {
+  return str
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/臺/g, '台')
+    .replace(/担/g, '擔')
+    .replace(/舖/g, '鋪')
+    .replace(/峯/g, '峰')
+    .replace(/[麺麪]/g, '麵')
+    .replace(/鷄/g, '雞')
+    .replace(/舘/g, '館')
+    .replace(/魯/g, '滷')
+    .replace(/裏/g, '裡');
+}
+
 function extractCityDistrictFromAddress(
   address: string,
   fallbackCity: string,
@@ -782,7 +798,7 @@ export default function App() {
 
   // Filter & sort merged restaurants
   const visibleRestaurants = useMemo(() => {
-    const kw = keyword.trim().toLowerCase();
+    const kw = normalizeSearchText(keyword.trim());
 
     const matchesSelectedYear = (item: MergedRestaurant, targetYear: string) => {
       if (targetYear === 'all') return true;
@@ -854,16 +870,17 @@ export default function App() {
       }
 
       if (kw) {
-        const haystack = [
-          item.name,
-          item.city,
-          item.district,
-          item.cuisine,
-          item.signatureDish || '',
-          ...item.sources.map((s) => `${s.recommender} ${s.badge} ${s.year || ''} ${s.reason}`),
-        ]
-          .join(' ')
-          .toLowerCase();
+        const haystack = normalizeSearchText(
+          [
+            item.name,
+            item.city,
+            item.district,
+            item.address || '',
+            item.cuisine,
+            item.signatureDish || '',
+            ...item.sources.map((s) => `${s.recommender} ${s.badge} ${s.year || ''} ${s.reason}`),
+          ].join(' ')
+        );
         if (!haystack.includes(kw)) return false;
       }
 
